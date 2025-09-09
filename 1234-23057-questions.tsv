@@ -1,0 +1,99 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	fe64710d-63f0-498f-a7e2-7c06126593a6	False	Question tests the upcoming objective of applying rectangle-area formula, not a prerequisite skill.	"<>{/* storyAreaRectangleAU */}<Text>Wilbur starts a rectangular vegetable patch next to his house. The long side of the vegetable patch lines up with the wall of his house, which is <Latex expression=""9""/> metres long, while the short side extends <Latex expression=""4""/> metres out from the wall.</Text><Text>What is the area of Wilbur's vegetable patch?</Text></>"	{}
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	849f4316-d91d-4db1-ab28-68f39def4315	False	Directly tests upcoming learning objective (finding area of squares) rather than prerequisite knowledge.	"<>{/* areaRectangleAU */}<Image path=""/owl-dq-images/compare-lengths/compareLengths-3.svg?versionId=jIla4_QcZ6.5dE4mYhnWukf_4CrRr22d"" width={260} height={160} accessibilityDescription=""A square with a side length of 8 centimeters."" /><Text>What is the area of this square?</Text></>"	{}
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	602a8c8b-a799-4ffc-a926-a27bc1f21c08	False	Directly tests upcoming objective (calculate rectangle area), not prior prerequisite knowledge.	"<>{/* areaRectangleAU */}<Image path=""/owl-dq-images/compare-lengths/compareLengths-2.svg?versionId=Ma0KRta2L.wFUEDXdGjdiuPPX7.etzu0"" width={260} height={160} accessibilityDescription=""A rectangle with a length of 9 centimeters and a width of 7 centimeters."" /><Text>What is the area of this rectangle?</Text></>"	{}
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	afdc4da3-4a2a-44f5-8312-5afe664abe11	False	Directly assesses an upcoming objective (find area of rectangles) rather than prerequisite knowledge.	"<>{/* areaRectangleAU */}<Image path=""/owl-dq-images/compare-lengths/compareLengths-1.svg?versionId=mQ_a65N2jKwyC5aiJ3QdWeJ7QGXGmGsV"" width={260} height={160} accessibilityDescription=""A rectangle with a length of 6 centimeters and a width of 3 centimeters."" /><Text>What is the area of this rectangle?</Text></>"	{}
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	5ba83be9-6d4e-48c7-bd71-096d5ccdd708	False	Question directly tests finding the area of a rectangle, which is one of this topic’s target objectives, not prior knowledge.	"<>{/* storyAreaRectangleAU */}<Text>A rectangle is twice as long as it is wide. If the rectangle is <Latex expression=""6 \text{ mm}""/> wide, what is its area?</Text></>"	"{""<><Latex expression=\""12 \\text{ mm}^2\""/>{/* Doubled the width as area (instead of as length) */}</>"",""<><Latex expression=\""18 \\text{ mm}^2\""/>{/* Used 6 mm as length instead of width */}</>"",""<><Latex expression=\""60 \\text{ mm}^2\""/>{/* Multiplied 6x10 or 5x12 instead of 6x12 */}</>"",""<><Latex expression=\""72 \\text{ mm}^2\""/>{/* Correct response */}</>""}"
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	b96c5619-cd64-486a-899a-6289b69bbab9	False	Directly tests learning objective: applying rectangle perimeter formula, not prior prerequisite skill.	"<>
+  <Text>
+    The perimeter, <Latex expression=""P"" />, of a rectangle is given by the
+    formula:
+    <Latex displayMode expression=""P = 2(L + W)"" />
+  </Text>
+  <Text>
+    Initially, let <Latex expression=""L = 5 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""W = 3 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression="" P = 16 \operatorname{cm}"" text=""."" />
+  </Text>
+
+  <Text>
+    If <Latex expression=""L"" /> increases to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> while <Latex expression=""W"" />{' '}
+    remains at <LatexTextAtom expression=""3 \operatorname{cm}"" text="","" /> what
+    is the new perimeter?
+  </Text>
+</>"	{}
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	f993ddbe-c720-4b1d-9f6b-78322f6690e2	False	Directly addresses LO 12.05 (calculate triangle area), so not a prerequisite check.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a triangle is given by the formula:{' '}
+  </Text>
+  <Latex displayMode expression=""A = \dfrac{1}{2} \times b \times h"" />
+  <Text>
+    First, let <Latex expression=""b = 8 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 20 \operatorname{cm}^2"" text=""."" />{' '}
+  </Text>
+  <Text>
+    If <Latex expression=""b"" /> is doubled from{' '}
+    <Latex expression=""8 \operatorname{cm}"" /> to{' '}
+    <Latex expression=""16 \operatorname{cm}"" /> while <Latex expression=""h"" />{' '}
+    remains <LatexTextAtom expression=""5 \operatorname{cm}"" text="","" /> what is
+    the new area?
+  </Text>
+</>"	{}
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	ce3530ae-d626-42af-bc79-064448ca71fe	False	Computing the area of a rectangle matches subtopic 12.04’s learning objective itself, not a prerequisite skill, so it should not appear on a readiness pre-test.	"<>{/* areaRectangleAU */}<Text>Find the area of the rectangle shown.</Text><Image path=""/owl-dq-images/perimeter-and-area-rectangles/perimeterAndAreaRectangles-4.svg?versionId=IbeyqXNvuZpukjF.l8MUcIElD0NtA48L"" width={260} height={160} accessibilityDescription="" A rectangle with a length of 8 centimeters and a width of 4 centimeters. "" /></>"	{}
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	bdd4551c-d464-4995-a88e-1d9138894382	True	Length & area topic – LOs require using area formulas (e.g., A=bh, A=½bh). Item checks prerequisite skill of substituting given values into a multi-variable area formula and computing the result, essential before applying simpler area formulas.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a trapezium is given by:
+    <Latex displayMode expression="" A =\dfrac{1}{2} \times (a + b) \times h"" />
+    where <Latex expression=""a"" /> and <Latex expression=""b"" /> are the lengths
+    of the parallel sides, and <Latex expression=""h"" /> is the vertical height.
+    Suppose <LatexTextAtom expression=""a = 6 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""b = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 25 \operatorname{cm}^2"" text=""."" />
+  </Text>
+  <Text>
+    {' '}
+    If <Latex expression=""b"" /> is increased by <Latex expression=""2"" /> (making{' '}
+    <Latex expression=""b = 6 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""a"" /> and <Latex expression=""h"" /> remain the same, what
+    is the new area?
+  </Text>
+</>"	{}
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	153fa72a-9c70-447e-80a5-6248cc24c1bb	False	Question focuses on volume and scaling in three-dimensional formula; upcoming topic needs only substitution and multiplication for 2-D area/perimeter, not understanding of volumetric change, so it is not an essential prerequisite skill.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a rectangular prism is given by the
+    formula: <Latex displayMode expression=""V = l \times w \times h"" />
+  </Text>
+  <Text>
+    {' '}
+    Let <LatexTextAtom expression=""l = 3 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""w = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 2 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 24 \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""l"" /> is tripled (making{' '}
+    <Latex expression=""l = 9 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""w"" /> and <Latex expression=""h"" /> stay the same, what is
+    the new volume?
+  </Text>
+</>"	{}
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	87b189cd-b8be-4d28-bc2a-05ac5efbe59b	False	Cylinder-volume computation is not needed for length/area objectives; it assesses 3-D volume skills beyond the foundational formula substitution required for perimeter/area topics.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a cylinder is given by:
+    <Latex displayMode expression=""V = \pi r^2 h"" />
+  </Text>
+  <Text>
+    Let <Latex expression=""r = 3 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 45 \pi \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""r"" /> is doubled to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> and <Latex expression=""h"" /> is
+    reduced to <LatexTextAtom expression=""4 \operatorname{cm}"" text="","" /> what
+    is the new volume rounded to two decimal places?
+  </Text>
+</>"	{}

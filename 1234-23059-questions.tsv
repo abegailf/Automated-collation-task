@@ -1,0 +1,234 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	78b7a6dc-c952-41d2-9d79-ea448a73b631	True	For Transformations (e.g., LO: “perform and describe translations accurately”), students must read and state coordinates. Question checks prerequisite skill: locating a point’s (x,y) on the Cartesian plane before applying translations, reflections, or rotations.	"<>
+  {/*  writeIntegerCoordinatesAU */}
+  <Text>What are the coordinates of the plotted point?</Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -2, max: 9, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: -5, max: 5, interval: 1, intervalSubdivisions: 1 }}
+  >
+    <Point x={7} y={1} />
+  </CartesianPlane>
+</>"	{}
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	d1bce513-5c9e-485f-a72f-ef88969f69d7	True	Transformations/Translations: LO ‘perform and describe translations accurately’. Skill tested: using Cartesian coordinates to shift a point horizontally, i.e., understanding how moving right changes the x-coordinate, a foundational prerequisite before applying or combining transformations.	"<>
+  {/* writeIntegerCoordinatesAU */}
+  <Text>
+    Write the coordinates of the point that is <Latex expression=""5"" /> units to
+    the right of <Latex expression=""\left( - 1 ,  - 2 \right)"" />.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -5,
+      max: 5,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 1,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'x',
+    }}
+    yAxis={{
+      min: -5,
+      max: 5,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 1,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'y',
+    }}
+  >
+    <Point x={-1} y={-2} />
+  </CartesianPlane>
+</>"	{}
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	53eb3801-8080-4ec4-a6cf-a278022b33c0	True	Transformations subtopic (translations, reflections) needs LO: “perform and describe translations accurately.” Question checks prerequisite skill of reading coordinates/distance from axes on Cartesian plane, essential before moving shapes during transformations.	"<>
+  {/* locateIntegerCoordinatesAU */}
+  <Text>
+    How many units above the <Latex expression=""x"" />
+    -axis is the point <Latex expression=""\left(4, 5\right)"" /> located?
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+  ></CartesianPlane>
+</>"	{}
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	bed84808-99b4-497e-88e9-152ef522b24e	True	Translations topic – LO: perform and describe translations; question checks prerequisite skill of updating coordinates after a horizontal/vertical shift on the Cartesian plane.	"<>{/* locateIntegerCoordinatesAU */}<Text>Find the coordinates of the point that is <Latex expression=""4"" /> units to the right and <Latex expression=""5"" /> units below the point <Latex expression=""\left( - 3 ,  - 3 \right)"" />.</Text></>"	{}
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	43cdf7e4-d349-4296-85c5-aa3e2d97f932	True	Subtopic 14.02 Translations requires students to perform and describe translations on the Cartesian plane. Recognising that moving 4 units down from (0,0) gives (0,−4) checks the prerequisite skill of locating points and interpreting coordinate changes.	"<>
+  {/* writeIntegerCoordinatesAU */}
+  <Text>
+    What are the coordinates of the point that is <Latex expression=""4"" /> units
+    below the origin?
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -6,
+      max: 6,
+      interval: 1,
+      intervalSubdivisions: 1,
+      label: 'x',
+    }}
+    yAxis={{
+      min: -6,
+      max: 6,
+      interval: 1,
+      intervalSubdivisions: 1,
+      label: 'y',
+    }}
+  >
+    <Point x={0} y={0} />
+  </CartesianPlane>
+</>"	{}
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	fcfb64e2-261e-49a0-a557-72aa493c4bf5	True	Transformations unit (translations, reflections, rotations) relies on locating shapes on a Cartesian grid; LO: “perform and describe translations accurately.” Question checks prerequisite skill: reading coordinates (C4) on a grid, essential before moving shapes.	"<>{/* coordinatesPositionsGridAU */}<Image path=""/owl-dq-images/8fe29e2c-f23a-434c-95c3-af2c3afd2c72.svg?versionId=.Uuh.Eri51Q_bWOj.YpY66bcPzbqVvkd"" width={260} height={260} accessibilityDescription=""A grid map with 4 columns and 4 rows. The columns are labelled A, B, C, and D while the rows are labelled 1, 2, 3, and 4 from top to bottom. A tree is located in the first column and first row; a pond in the 3rd column and first row; a boat in the first column and third row; a car in the third column and fourth row; and house in the fourth column and fourth row."" /><Text>What object is in <Latex expression=""\text{C}4"" />?</Text></>"	"{""<Text>A boat</Text>"",""<Text>A car</Text>"",""<Text>A house</Text>"",""<Text>A pond</Text>""}"
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	9282d40d-cf50-49ea-abaf-d6e79a1ee413	True	Transformations topic; to “perform and describe translations accurately,” students must plot and read coordinates. Finding the fourth rectangle vertex checks the prerequisite skill of locating/working with points in all quadrants on a Cartesian plane.	"<>{/* problemCoordinatesAU */}<Text>This graph shows three connected points that make up part of a rectangle:</Text><CartesianPlane width={260} height={260} xAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""x""}} yAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""y""}}><Point x={-1} y={0} /><Point x={3} y={2} /><Point x={2} y={4} /><LineSegment p1={[-1, 0]} p2={[3, 2]} color=""pickledBluewood""/><LineSegment p1={[2, 4]} p2={[3, 2]} color=""pickledBluewood""/></CartesianPlane><Text>What are the coordinates of the fourth point?</Text></>"	"{""<><Latex expression=\""\\left(-1,2\\right)\"" />{/* Incorrectly visualised rectangle */}</>"",""<><Latex expression=\""\\left(-2,1\\right)\"" />{/* Incorrectly visualised rectangle */}</>"",""<><Latex expression=\""\\left(2,-2\\right)\"" />{/* Signs of coordinates mixed up */}</>"",""<><Latex expression=\""\\left(-2,2\\right)\"" />{/* Correct response */}</>""}"
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	20fed2d6-a647-418c-93de-0ce2792e2c3e	True	"Transformations subtopic (e.g., 14.05) expects learners to ""reflect, rotate and translate shapes on the Cartesian plane."" Accurately plotting (-3, 4) tests the prerequisite skill of locating coordinates in all four quadrants."	"<>{/* locateIntegerCoordinatesAU */}<Text>Choose the coordinate plane that has the point <Latex expression=""\left( - 3 ,  4\right)"" /> plotted on it.</Text></>"	"{""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={3} y={4} /></CartesianPlane>{/* Incorrect x-coordinate */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={4} /></CartesianPlane>{/* Correct response */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={-4} /></CartesianPlane>{/* Incorrect y-coordinate */}</>""}"
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	86e3b6cd-e0ce-4964-bad0-08737758a6af	True	For subtopic 14.02 Translations, LO ‘perform and describe translations accurately’ demands reading coordinates. Question checks prerequisite skill: identifying coordinates of a point in four-quadrant Cartesian plane.	"<>{/* writeIntegerCoordinatesAU */}<Text>What are the coordinates of the plotted point?</Text><CartesianPlane width={260} height={260} xAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""x""}} yAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""y""}}><Point x={-1} y={4} /></CartesianPlane></>"	{}
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	a21ca8ef-7233-4717-b430-9c1438aceb7d	True	Translation subtopic; LO: perform and describe translations on a Cartesian plane. Item checks prerequisite skill of interpreting grid coordinates and using directional terms to describe movement from one point to another.	"<>{/* routesLandmarksDirectionsAU */}<Text>The map shows a park, a beach with a boat and a house.</Text><Image path=""/owl-dq-images/8fe29e2c-f23a-434c-95c3-af2c3afd2c72.svg?versionId=.Uuh.Eri51Q_bWOj.YpY66bcPzbqVvkd"" width={260} height={260} accessibilityDescription=""A grid map with 4 columns and 4 rows. The columns are labelled A, B, C, and D while the rows are labelled 1, 2, 3, and 4 from top to bottom. A tree is located in the first column and first row; a pond in the 3rd column and first row; a boat in the first column and third row; a car in the third column and fourth row; and house in the fourth column and fourth row."" /><Text>Ashleigh is on the road near the trees in <Latex expression=""\text{A}2"" />.</Text><Text>Choose the directions that will lead her to the house.</Text></>"	"{""<><Text>Drive along the road between the park and the beach. Turn right at the intersection. Drive further and the house will be on your left.</Text>{/* Correct response */}</>"",""<><Text>Drive along the road between the park and the beach. Turn left at the intersection. Drive further and the house will be on your right.</Text>{/* Turned the wrong direction at the intersection */}</>"",""<><Text>Drive along the road between the park and the beach. Turn left at the intersection. Drive further and the house will be on your left.</Text>{/* Turned the wrong direction at the intersection and to face the house. */}</>""}"
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	41048cd0-c10c-47b1-a82d-f6616defeef8	True	Transformations use Cartesian coordinates (14.02–14.05: perform and describe translations, reflections, rotations). Locating an integer on a number line checks the prerequisite skill of reading/plotting coordinate values, foundational for positioning shape vertices before applying transformations.	"<>
+  {/* integersNumberLineAU */}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-35}
+    max={-15}
+    majorTickInterval={10}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-28} />
+  </NumberLine>
+</>"	{}
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	63e4d41a-532d-4f3d-9bef-0c3aa10d4a7f	True	Topic Transformations (subtopics 14.02–14.05) require plotting and moving shapes on a Cartesian grid (‘perform and describe translations/rotations’ LO). Question checks prerequisite skill: reading coordinates on a grid, fundamental for all subsequent transformation tasks.	"<>{/* coordinatesPositionsGridAU */}<Image path=""/owl-dq-images/8fe29e2c-f23a-434c-95c3-af2c3afd2c72.svg?versionId=.Uuh.Eri51Q_bWOj.YpY66bcPzbqVvkd"" width={260} height={260} accessibilityDescription=""A grid map with 4 columns and 4 rows. The columns are labelled A, B, C, and D while the rows are labelled 1, 2, 3, and 4 from top to bottom. A tree is located in the first column and first row; a pond in the 3rd column and first row; a boat in the first column and third row; a car in the third column and fourth row; and house in the fourth column and fourth row."" /><Text>What location is the pond in?</Text></>"	"{""<Text><Latex expression=\""\\text{B}1\"" /></Text>"",""<Text><Latex expression=\""\\text{C}1\"" /></Text>"",""<Text><Latex expression=\""\\text{C}2\"" /></Text>"",""<Text><Latex expression=\""\\text{D}2\"" /></Text>""}"
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	34077aa6-0cc9-41e7-8212-4c9f3d5110fe	True	Subtopic 14.02 Translations requires describing translations; this item checks the prerequisite skill of using directional language on a grid map to state movement from one location to another.	"<>
+  {/* routesLandmarksDirectionsAU */}
+  <Text>
+    Alex is hosting a birthday party, and is making invitations for her friends.
+    This is a map of the school and her house (roads are shown in grey):
+  </Text>
+  <Image
+    path=""/diagnostic-questions/ACMMG113.1.svg?versionId=LuMn6yiuQaMcbXAu.QYLNex3iqJWJ7IG""
+    width={260}
+    height={160}
+    accessibilityDescription=""A map drawn with 3 rows and 3 columns of rectangles. Each rectangle is separated from another rectangle by a space which represents the road between each structure. Alex's house is the first rectangle in the second row. The entrance of the school is on the second column on the first row of rectangles. The school covers the 2nd column and first row connected with the third column, first and second rows.   ""
+  />
+  <Text>
+    What directions will tell her friends how to get from school to Alex's
+    house?
+  </Text>
+</>"	"[""\u003cText\u003e\n  Exit the school entrance and turn left. Cross the road and my house will be on\n  the left.\n\u003c/Text\u003e"",""\u003cText\u003e\n  Exit the school entrance and turn right. Cross the road and my house will be\n  on the left.\n\u003c/Text\u003e"",""\u003cText\u003e\n  Exit the school entrance and turn left. Cross the road and my house will be on\n  the right.\n\u003c/Text\u003e"",""\u003cText\u003e\n  Exit the school entrance and turn right. Cross the road and my house will be\n  on the right.\n\u003c/Text\u003e""]"
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	6184ad30-bc3d-4f2b-9b5a-5eba85e66086	True	Subtopic 14.02 Translations: to perform and describe translations, students must add/subtract coordinates. Item checks prerequisite integer addition on a number line, ensuring readiness to shift shapes correctly in the Cartesian plane.	"<>{/* solveIntegerProblemsAU */}<Text>The image below shows how the location of a miner travelling up and down a mine shaft relates to an integer on the number line.</Text><Image path=""/diagnostic-questions/ACMNA124-1.svg?versionId=IIHMOdKZ0bmSvZEjLFqPNYApQ92uqxi7"" width={260} height={260} accessibilityDescription=""An miner in an elevator next to a number line on the left with markings of 5 m above, 4m above, etc. down to 1m above, surface, 1m below, 2m below, etc. down to 8m below. The number line of the right starts at 5 and goes down to -8. 0 is level with the surface.""/><Text>If Nadia is at a location represented by the integer <Latex expression=""-5"" />, and goes up <Latex expression=""4"" /> m, which option describes her new location? </Text></>"	"{""<Text><Latex expression=\""9\"" /> m below the surface{/* Calculates -5-4 by mistake*/}</Text>"",""<Text><Latex expression=\""1\"" /> m below the surface{/* Correct response */}</Text>"",""<Text><Latex expression=\""4\"" /> m above the surface{/* Calculates 0+4 by mistake*/}</Text>"",""<Text><Latex expression=\""9\"" /> m above the surface{/* Calculates 5+4 by mistake*/}</Text>""}"
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	4029e771-b573-4348-a381-405d64c5ac9e	True	Transformations use Cartesian coordinates; to perform/describe translations or rotations students must handle negative coordinates. This item checks the prerequisite skill of representing negative integers on a number line, supporting LOs like “perform and describe translations accurately.”	"<>{/* integersEverydaySituationsAU */}<Text>The image below shows how the location of a miner travelling up and down a mine shaft relates to an integer on the number line.</Text><Image path=""/diagnostic-questions/ACMNA124-1.svg?versionId=IIHMOdKZ0bmSvZEjLFqPNYApQ92uqxi7"" width={260} height={260} accessibilityDescription=""An miner in an elevator next to a number line on the left with markings of 5 m above, 4m above, etc. down to 1m above, surface, 1m below, 2m below, etc. down to 8m below. The number line of the right starts at 5 and goes down to -8. 0 is level with the surface.""/><Text>What integer represents <Latex expression=""4"" /> below the surface? </Text></>"	{}
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	e6697a85-5c3b-4f84-ae03-bdfa06d6de24	True	Transformations topic; LO: perform/describe translations on Cartesian plane. Skill checked: locating negative/positive integers and interpreting a shift (+11) on a number line, foundational for understanding coordinate moves in translations and reflections.	"<>
+  {/* solveIntegerProblemsAU */}
+  <Text>
+    When Frankie woke up, the temperature was <Latex expression=""-4 \degree"" />
+    C. During the day it rose by <Latex expression=""11 \degree"" />
+    C.
+  </Text>
+  <Text>Which number line correctly shows this temperature change?</Text>
+</>"	"{""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-1.svg?versionId=J0.dYdqLQ0yKciLlrMW4Mwa5ulvsAd5c\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-2.svg?versionId=pmFRevgCu6tKNTQMYwVaY122WRbblVVO\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-3.svg?versionId=T5FvgpPDSKL89DbgcyRPR7PlBi65970R\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-4.svg?versionId=Vv8ihuNKKdDnSrCbj1ENxiD.h7cDFLUY\""
+  width={260}
+  height={160}
+/>""}"
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	822b922a-cb48-41bd-8e29-60156f95d5c2	True	Transformations topic (e.g., translating/reflecting shapes on the Cartesian plane) requires plotting coordinates with negative values. LO: “reflect, rotate and translate shapes on the Cartesian plane.” Item tests prerequisite skill: locating/representing a negative integer on a number line.	"<>
+  {/*  integersNumberLineAU*/}
+  <Text>
+    Which of the following number lines shows <Latex expression=""-19"" />?
+  </Text>
+</>"	"{""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-18}
+    max={0}
+    majorTickInterval={8}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-15} />
+  </NumberLine>
+  {/* A student might choose this response if they count back one from <Latex expression=\""-16\"" /> instead of <Latex expression=\""-20\"" />. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-32}
+    max={-20}
+    majorTickInterval={3}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-21} />
+  </NumberLine>
+  {/* A student might choose this response if they count the wrong way from <Latex expression=\""-20\"" />. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-24}
+    max={-8}
+    majorTickInterval={8}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-19} />
+  </NumberLine>
+  {/* Correct response. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-24}
+    max={-6}
+    majorTickInterval={6}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-20} />
+  </NumberLine>
+  {/* A student might choose this response if they count back two from <Latex expression=\""-18\"" /> instead of one. */}
+</>""}"
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	43f2e732-a514-47b5-adc4-8a925cad370e	True	Transformations topic (e.g., Translations, Multiple transformations) requires moving shapes on the Cartesian plane; LO: “perform and describe translations/rotations.” This item checks the prerequisite skill of locating negative integers on a number line, essential for plotting coordinates.	"<>
+  {/* integersNumberLineAU*/}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-15}
+    max={5}
+    majorTickInterval={5}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-12} />
+  </NumberLine>
+</>"	{}
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	9e2f897a-6b58-40ae-9453-3c7c24ececdb	True	Transformations topic (e.g., translate shapes on Cartesian plane) needs ability to read coordinates; LO: perform and describe translations. Question tests prerequisite skill of locating negative integers on a number line, fundamental for coordinate plotting.	"<>
+  {/* integersNumberLineAU*/}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-10}
+    max={10}
+    majorTickInterval={5}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-5} />
+  </NumberLine>
+</>"	{}
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	1c444066-447a-4368-a362-ca214ff3cdc1	True	Translations topic: LO ‘perform and describe translations accurately’. Item checks prerequisite skill of reading a Cartesian grid and following left/right movement directions to locate positions—foundational for describing how a shape moves on the plane.	"<>{/* routesLandmarksDirectionsAU */}<Text>Carlos is at the end of Mountain Way in <Latex expression=""\text{A}1"" />.</Text><Image path=""/worksheet-251030/158e2eab-37fb-4403-bf53-7d13635f130f.svg?versionId=S_cIR.wWMYGbqK88utvbS_6Qh2vH3jR6"" accessibilityDescription=""A map with 8 columns labelled A, B, C, D, E< F, G, H, and 8 rows labelled 1, 2,3, 4, 5, 6,7,8, from top to bottom. The road called Mountain Way runs from A1 to H2. It intersects with Brick Road which runs from G2 to F8. Mountain Way also intersects with Top Lave which runs from C1 to E5. Major Street runs from A4 to G5 and intersect with both Top Lane and Brick Road.""width={596} height={360} /><Text>He wants to get to Major Street.</Text><Text>Choose two sets of directions that will get him there.</Text></>"	"{""<><Text>Drive along Mountain Way and turn right onto Brick Road and then right onto Major Street.</Text>{/* Correct response */}</>"",""<><Text>Drive along Mountain Way and turn right onto Brick Road and then left onto Major Street.</Text>{/* Chose wrong direction to turn */}</>"",""<><Text>Drive along Mountain Way and turn right onto Top Lane and at the end is Major Street.</Text>{/* Chose wrong direction to turn */}</>"",""<><Text>Drive along Mountain Way and turn left onto Top Lane and at the end is Major Street.</Text>{/* Correct response */}</>""}"

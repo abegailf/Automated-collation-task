@@ -1,0 +1,124 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	6184ad30-bc3d-4f2b-9b5a-5eba85e66086	False	Adds integers, which is a target objective (3.03), not prior knowledge.	"<>{/* solveIntegerProblemsAU */}<Text>The image below shows how the location of a miner travelling up and down a mine shaft relates to an integer on the number line.</Text><Image path=""/diagnostic-questions/ACMNA124-1.svg?versionId=IIHMOdKZ0bmSvZEjLFqPNYApQ92uqxi7"" width={260} height={260} accessibilityDescription=""An miner in an elevator next to a number line on the left with markings of 5 m above, 4m above, etc. down to 1m above, surface, 1m below, 2m below, etc. down to 8m below. The number line of the right starts at 5 and goes down to -8. 0 is level with the surface.""/><Text>If Nadia is at a location represented by the integer <Latex expression=""-5"" />, and goes up <Latex expression=""4"" /> m, which option describes her new location? </Text></>"	"{""<Text><Latex expression=\""9\"" /> m below the surface{/* Calculates -5-4 by mistake*/}</Text>"",""<Text><Latex expression=\""1\"" /> m below the surface{/* Correct response */}</Text>"",""<Text><Latex expression=\""4\"" /> m above the surface{/* Calculates 0+4 by mistake*/}</Text>"",""<Text><Latex expression=\""9\"" /> m above the surface{/* Calculates 5+4 by mistake*/}</Text>""}"
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	822b922a-cb48-41bd-8e29-60156f95d5c2	False	Item directly assesses locating/plotting an integer on a number line, which is a stated learning objective of subtopic 3.01, not a prerequisite skill from earlier content.	"<>
+  {/*  integersNumberLineAU*/}
+  <Text>
+    Which of the following number lines shows <Latex expression=""-19"" />?
+  </Text>
+</>"	"{""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-18}
+    max={0}
+    majorTickInterval={8}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-15} />
+  </NumberLine>
+  {/* A student might choose this response if they count back one from <Latex expression=\""-16\"" /> instead of <Latex expression=\""-20\"" />. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-32}
+    max={-20}
+    majorTickInterval={3}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-21} />
+  </NumberLine>
+  {/* A student might choose this response if they count the wrong way from <Latex expression=\""-20\"" />. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-24}
+    max={-8}
+    majorTickInterval={8}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-19} />
+  </NumberLine>
+  {/* Correct response. */}
+</>"",""<>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-24}
+    max={-6}
+    majorTickInterval={6}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-20} />
+  </NumberLine>
+  {/* A student might choose this response if they count back two from <Latex expression=\""-18\"" /> instead of one. */}
+</>""}"
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	4029e771-b573-4348-a381-405d64c5ac9e	False	Question directly assesses upcoming objective (representing integers on number line); does not check prior prerequisite knowledge.	"<>{/* integersEverydaySituationsAU */}<Text>The image below shows how the location of a miner travelling up and down a mine shaft relates to an integer on the number line.</Text><Image path=""/diagnostic-questions/ACMNA124-1.svg?versionId=IIHMOdKZ0bmSvZEjLFqPNYApQ92uqxi7"" width={260} height={260} accessibilityDescription=""An miner in an elevator next to a number line on the left with markings of 5 m above, 4m above, etc. down to 1m above, surface, 1m below, 2m below, etc. down to 8m below. The number line of the right starts at 5 and goes down to -8. 0 is level with the surface.""/><Text>What integer represents <Latex expression=""4"" /> below the surface? </Text></>"	{}
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	41048cd0-c10c-47b1-a82d-f6616defeef8	False	Task matches upcoming objective (locate integers on number line), not a prerequisite skill prior to topic.	"<>
+  {/* integersNumberLineAU */}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-35}
+    max={-15}
+    majorTickInterval={10}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-28} />
+  </NumberLine>
+</>"	{}
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	9e2f897a-6b58-40ae-9453-3c7c24ececdb	False	Item assesses an objective to be taught (locating an integer on a number line) rather than prerequisite knowledge.	"<>
+  {/* integersNumberLineAU*/}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-10}
+    max={10}
+    majorTickInterval={5}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-5} />
+  </NumberLine>
+</>"	{}
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	43f2e732-a514-47b5-adc4-8a925cad370e	False	Reading the integer represented on a number line is itself one of the upcoming objectives (“determine the location of points on the number line”), so it assesses the target skill, not a foundational prerequisite.	"<>
+  {/* integersNumberLineAU*/}
+  <Text>Enter the number marked on this number line:</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={-15}
+    max={5}
+    majorTickInterval={5}
+    minorTickInterval={1}
+  >
+    <NLPoint value={-12} />
+  </NumberLine>
+</>"	{}
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	e6697a85-5c3b-4f84-ae03-bdfa06d6de24	False	Problem requires adding a negative and positive integer on a number line, which is exactly the new objective (3.03 add/subtract integers), not prior foundational knowledge, so it is not a prerequisite readiness check.	"<>
+  {/* solveIntegerProblemsAU */}
+  <Text>
+    When Frankie woke up, the temperature was <Latex expression=""-4 \degree"" />
+    C. During the day it rose by <Latex expression=""11 \degree"" />
+    C.
+  </Text>
+  <Text>Which number line correctly shows this temperature change?</Text>
+</>"	"{""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-1.svg?versionId=J0.dYdqLQ0yKciLlrMW4Mwa5ulvsAd5c\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-2.svg?versionId=pmFRevgCu6tKNTQMYwVaY122WRbblVVO\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-3.svg?versionId=T5FvgpPDSKL89DbgcyRPR7PlBi65970R\""
+  width={260}
+  height={160}
+/>"",""<Image
+  path=\""/diagnostic-questions/integersNumberLineAU-4.svg?versionId=Vv8ihuNKKdDnSrCbj1ENxiD.h7cDFLUY\""
+  width={260}
+  height={160}
+/>""}"

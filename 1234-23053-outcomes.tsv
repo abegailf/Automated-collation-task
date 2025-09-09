@@ -1,0 +1,16 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23053	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	False	Area formula not needed to write, combine, or simplify algebraic expressions.
+1234	23053	LanternOutcome-26898	AC9M7SP03	Translations, rotations and reflections on plane	1	False	Coordinate transformations are unrelated to combining like terms and manipulating algebraic expressions.
+1234	23053	LanternOutcome-26896	AC9M7SP01	Draw different views of solids	1	False	Spatial representations of solids are unrelated to manipulating algebraic expressions and like terms.
+1234	23053	LanternOutcome-26863	AC9M6N08	Estimate, approximate and round rational numbers	2	False	Estimation of rational numbers is not essential for recognising variables or combining like terms in algebraic expressions.
+1234	23053	LanternOutcome-26866	AC9M6A03	Algorithms to generate outputs	2	False	Pattern-generation algorithms aren’t required for recognising variables, like terms or simplifying algebraic expressions.
+1234	23053	LanternOutcome-26820	AC9M4N09	Algorithms using addition or multiplication	2	False	Pattern-based algorithms aren’t essential to recognising variables or combining like terms; algebra skills rely mainly on arithmetic, not sequence-generation concepts.
+1234	23053	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	False	Outcome is more advanced analysis of formulas; basic expression skills can be learned without it.
+1234	23053	LanternOutcome-26844	AC9M5A02	Find unknowns with multiplication and division	2	False	Solving numeric equations isn’t essential for identifying like terms, writing, simplifying, or evaluating basic algebraic expressions.
+1234	23053	LanternOutcome-26867	AC9M6M01	Convert units of length, mass and capacity	2	False	Unit conversion in measurement unrelated to recognising, writing, simplifying algebraic expressions; not foundational for these algebra skills.
+1234	23053	LanternOutcome-26871	AC9M6SP01	Cross-sections	2	False	Geometric cross-section knowledge is unrelated to simplifying or writing algebraic expressions; not foundational for the listed algebra skills.
+1234	23053	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	False	Coordinate plotting is not foundational for simplifying and evaluating basic algebraic expressions.
+1234	23053	LanternOutcome-26873	AC9M6SP03	Combinations of transformations	2	False	Geometric transformation skills are unrelated to recognising variables, like terms, or simplifying algebraic expressions.
+1234	23053	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	False	Graph interpretation not required for combining like terms or basic expression skills; beyond fundamental prerequisites.
+1234	23053	LanternOutcome-26864	AC9M6A01	Create and describe rational number patterns	1	False	Number-pattern skills aid algebra intuition but aren’t required for identifying variables, like terms, simplifying expressions, or basic substitution readiness.
+1234	23053	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	1	False	Solving multi-step equations is not essential for recognizing variables or combining like terms; objectives require simplification skills, not equation solving.

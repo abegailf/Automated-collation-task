@@ -1,0 +1,5 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	True	Understanding how altering parameters affects graphs underpins seeing centre/radius changes in circle equations and translations.
+1250	23365	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	2	False	Exploring linear parameters is not essential for grasping circle equations; core needs are coordinate geometry, distance formula, and completing the square.
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	True	Graphing linear relations gives Cartesian plotting skills and algebra fluency essential for graphing circles and completing the square.
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	True	Quadratic graphing/solving develops completing-square and quadratic manipulation skills directly needed to rewrite circle equations and recognise x², y² structure, supporting all listed objectives.

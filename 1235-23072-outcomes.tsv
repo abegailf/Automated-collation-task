@@ -1,0 +1,5 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1235	23072	LanternOutcome-26900	AC9M7ST01	Range, median, mean and mode	1	True	Essential to interpret distributions, compare samples, detect bias; direct prerequisite for several listed objectives.
+1235	23072	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	2	False	Sampling, bias, and descriptive statistics don’t require prior knowledge of probability scales; probability 0–1 concept is not foundational here.
+1235	23072	LanternOutcome-26902	AC9M7P01	Identify sample space	1	False	Probability sample-space skills aren’t required for understanding sampling methods, bias, or descriptive statistics; these objectives focus on data analysis, not probability of single events.
+1235	23072	LanternOutcome-26875	AC9M6ST02	Evaluate reports and secondary data	2	False	Outcome is advanced critical‐analysis skill; relies on sampling and bias concepts being taught, not foundational for them.

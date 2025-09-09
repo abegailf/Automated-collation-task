@@ -1,0 +1,7 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23140	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	1	True	Operational fluency with integers/rational numbers underpins order of operations, mixed operations, and fraction work; lacking this blocks all listed objectives.
+1240	23140	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	False	Equation-solving with unknowns is not essential for mastering operations, classification, or order of operations with numbers
+1240	23140	LanternOutcome-26905	AC9M8N03	Terminating and recurring decimals	2	True	Recognising terminating/recurring decimals underpins distinguishing rational vs irrational numbers, a core objective, and supports fraction-decimal links used in operations with fractions.
+1240	23140	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	True	Accurate whole-number operations underpin addition, subtraction, multiplication and division steps when working with integers and fractions, essential before extending to order of operations and fraction rules.
+1240	23140	LanternOutcome-26886	AC9M7A02	Write algebraic expressions	2	False	Algebraic formulation with variables is not essential for arithmetic order-of-operations, fractions, or irrational number tasks in these objectives.
+1240	23140	LanternOutcome-26883	AC9M7N07	Add and subtract integers	2	True	Correct integer addition/subtraction underpins mixed integer operations and order-of-operations skills, which in turn support fraction and irrational number work.

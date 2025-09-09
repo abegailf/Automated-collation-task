@@ -1,0 +1,9 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23061	LanternOutcome-26898	AC9M7SP03	Translations, rotations and reflections on plane	2	False	Coordinate transformations are unrelated to statistical concepts like mean, median, graphs and data interpretation.
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	True	Line-graph interpretation directly underpins objectives involving interpreting and solving problems with line graphs.
+1234	23061	LanternOutcome-26875	AC9M6ST02	Evaluate reports and secondary data	1	False	Outcome is an advanced application of statistical skills; it relies on constructing and interpreting graphs/measures, not foundational for learning those basics.
+1234	23061	LanternOutcome-26896	AC9M7SP01	Draw different views of solids	2	False	Spatial drawing of 3-D solids is geometric, not fundamental to calculating or interpreting statistical graphs, measures, or data types; no direct prerequisite relationship.
+1234	23061	LanternOutcome-26831	AC9M4ST02	Compare features of data displays	2	False	Comparative analysis of displays is higher-order; basic creation and interpretation skills can be learned without this prior ability.
+1234	23061	LanternOutcome-26874	AC9M6ST01	Interpret and compare data sets	2	False	Comparing distributions across variable types is advanced; objectives need only basic measures and single-graph skills, so this outcome isn’t essential as a prerequisite.
+1234	23061	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	False	Algebraic variable manipulation not required for basic calculations or graph interpretations in listed objectives.
+1234	23061	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	1	False	Cartesian plotting skills exceed needs; most objectives use basic data displays and summaries, not coordinate graphs, so this outcome isn’t essential for readiness.

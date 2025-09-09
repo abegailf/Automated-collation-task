@@ -1,0 +1,6 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23142	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	False	Graphing/solving quadratics relies on factorisation skills; it is a later application, not foundational for learning factorising techniques.
+1240	23142	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	2	False	Exploring parameters in linear relations is application-level; factorisation objectives need basic algebraic manipulation, not investigative work with functions.
+1240	23142	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	True	Fluency expanding, factorising and simplifying linear expressions underpins distributive law, collecting like terms, and factorisation needed for the listed objectives.
+1240	23142	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	False	Graphing/solving linear equations not needed for mastering factorising and distributive-law skills; algebraic simplification precedes equation-graphing, not vice-versa.
+1240	23142	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	True	Manipulating algebraic expressions requires confident addition, subtraction, multiplication, division of integer/rational coefficients; without this arithmetic fluency, factoring and expanding become impossible.

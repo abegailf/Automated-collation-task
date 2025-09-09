@@ -1,0 +1,4 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1251	23347	LanternOutcome-26925	AC9M9N01	Rational and irrational numbers	2	False	Classifying rationals/irrationals is not needed for manipulating exponents or logarithms; logs require exponent rules, not number-set taxonomy.
+1251	23347	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	True	Exponent laws underpin logarithm laws; fluency with exponents is essential before studying logarithms and their properties.
+1251	23347	LanternOutcome-26932	AC9M9M02	Scientific notation	1	True	Scientific notation links numbers to powers of ten, underpinning order-of-magnitude ideas and conversion between exponential and logarithmic forms, all essential for laws and applications of logarithms.

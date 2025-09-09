@@ -1,0 +1,11 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23359	LanternOutcome-26948	AC9M10A05	Experiment with functions and relations	2	False	Investigating functions with technology is unrelated to the algebraic skills needed for surds, indices, and binomial operations.
+1250	23359	LanternOutcome-26950	AC9M10M02	Logarithmic scales	2	False	Logarithmic scale interpretation is not required for simplifying surds and applying index laws.
+1250	23359	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	True	Surd simplification and binomial expansion all rely on fluent expansion, rearrangement and simplification of algebraic expressions using basic properties; thus mastery is essential foundational knowledge.
+1250	23359	LanternOutcome-26947	AC9M10A03	Exponential relations and equations	1	False	Graphing and solving exponential equations isn’t required for simplifying surds or applying index laws.
+1250	23359	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	2	False	Quadratic graphing/solving isn’t required for manipulating surds, indices, or binomial expansions; those skills build on algebraic manipulation, not quadratic analysis.
+1250	23359	LanternOutcome-26881	AC9M7N05	Round decimals	2	False	Rounding aids checking answers but is not essential for algebraic manipulation of surds or indices.
+1250	23359	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	2	False	Equivalent rational forms and number-line placement are helpful numeracy, but not essential for applying index laws, simplifying surds, or rationalising denominators.
+1250	23359	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	True	Surd manipulation and index laws require fluent arithmetic with fractions/decimals for coefficients and fractional indices.
+1250	23359	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	True	Fluency with basic exponent laws is essential before extending them to negative/fractional indices used throughout surd manipulation and rationalising denominators.
+1250	23359	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	True	Expanding binomials is required before adding surds to them; skill underpins distributive law, binomial expansion with surds, perfect-square and difference-of-squares cases.

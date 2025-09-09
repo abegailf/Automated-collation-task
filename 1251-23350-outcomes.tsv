@@ -1,0 +1,3 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1251	23350	LanternOutcome-26935	AC9M9SP01	Define sine, cosine and tangent ratios	2	True	Knowing definitions and constancy of sine, cosine, tangent underpins all objectives involving trigonometric ratios, 3D applications, sine and cosine rules; essential foundational knowledge.
+1251	23350	LanternOutcome-26953	AC9M10SP01	Deductive reasoning	1	False	Proof-level deductive reasoning exceeds the procedural geometry skills needed to apply Pythagoras, trigonometric ratios, and rules; not essential for readiness.

@@ -1,0 +1,7 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23361	LanternOutcome-26947	AC9M10A03	Exponential relations and equations	2	False	Understanding exponentials is not fundamental for basic linear graphing and rate-of-change skills.
+1250	23361	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	True	Computing gradient between two points underpins plotting, interpreting, and analysing linear graphs and rates of change; midpoint/distance extra but gradient skill essential for objectives.
+1250	23361	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	True	Graphing/solving linear equations underpins plotting lines, interpreting gradients, and extending to inequalities and rates of change—core to all listed objectives.
+1250	23361	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	False	Quadratic expansion/factorisation not required for graphing, interpreting or solving linear relations; beyond fundamental skills needed
+1250	23361	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	True	Graphing and interpreting gradients/rates require adding, subtracting, multiplying, dividing rational numbers; solid fraction/decimal skills underpin all subsequent linear calculations.
+1250	23361	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	True	Algebraic expansion, simplification and solving linear equations underpin rearranging y=mx+c, plotting/ interpreting graphs, and testing linear inequalities—essential skills for all listed objectives.

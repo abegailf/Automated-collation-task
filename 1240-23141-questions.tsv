@@ -1,0 +1,88 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	9b804c98-2b45-4e11-80bf-12e23aa83604	False	Problem directly addresses upcoming division-law objective, not a foundational prerequisite.	"<>{/* evaluateExponentsAU */}<Text>Evaluate <Latex expression=""3^{9} \div 3^{4}"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	748386e3-9e1a-42ce-aed6-6ba43528b1b9	False	Question already tests upcoming learning objectives (multiplication, zero, and power-of-a-power laws), so it is not a prerequisite but the topic content itself.	"<>
+  {/* propertiesExponentsAU */}
+  <Text>
+    Write <Latex expression=""\left( 6^4 \times 6^0 \right)^3"" /> in simplest
+    index form.
+  </Text>
+</>"	{}
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	e7a61192-2d57-4d26-8c49-2dce50b211aa	False	Question assesses multiplying/dividing indices—exact upcoming objectives, not prior foundational skills.	"<>{/* propertiesExponentsAU */}<Text>Write <Latex expression=""5^6 \times 5^4 \div 5^3"" /> in simplest index form.</Text></>"	{}
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	5571b841-3835-4ac9-b83d-2dc2ed2c41a2	False	Question directly uses the upcoming ‘power of a power’ law, which is itself a listed learning objective, not a prerequisite skill.	"<>{/* powerExponentsAU */}<Text>Enter <Latex expression=""\left(83^{5}\right)^{12}"" /> in simplest index form.</Text></>"	{}
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	1d6a48de-e235-4291-825e-b7496c335074	False	Directly tests the upcoming multiplication-law objective rather than prior knowledge; therefore not suitable as a readiness item.	"<>{/* productExponentsAU*/}<Text>Marnie wants to evaluate <Latex expression=""\left( - 3 \right)^{3} \times \left( - 3 \right)^{2}"" /> and thinks she can simplify the expression using index laws.</Text><Text>Select the option that shows the equivalent expression after simplifying.</Text></>"	"{""<Text><Latex expression=\""3^5\"" />{/*  may understand the product law but mistakenly changed the base to a positive.*/}</Text>"",""<Text><Latex expression=\""3^6\"" />{/* may misunderstand the product law.*/}</Text>"",""<Text><Latex expression=\""9^5\"" />{/*  may understand the product law but mistakenly multiplied the bases.*/}</Text>"",""<Text><Latex expression=\""9^6\"" />{/* may misunderstand the product law and mistakenly multiplied the bases.*/}</Text>"",""<Text><Latex expression=\""\\left(-3\\right)^5\"" />{/* Correct response*/}</Text>"",""<Text><Latex expression=\""\\left(-9\\right)^5\"" />{/* may understand the product law but mistakenly multiplied the bases.*/}</Text>""}"
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	b08f0a03-1540-452c-973c-26e4af55f62e	False	Zero-exponent evaluation is part of upcoming subtopic 2.04 (zero indices); the item directly tests that learning objective rather than a prerequisite skill, so it is not suitable as a readiness check.	"<>{/* zeroExponentAU */}<Text>Evaluate <Latex expression=""21^{0}"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	4590a7c5-98c4-4a0c-9bd9-23be61283e55	False	Distribution of multiplication over addition is general algebraic manipulation but not essential for applying index laws; indices work with products/quotients of like bases, not expansion of binomials.	"<> {/* distributiveExpansionAU*/}<Text>Expand and simplify the expression <Latex expression=""  2 \left( 5 x - 3\right)"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	09ff77cc-d84d-4193-8b1e-6958afbfbdf0	True	Indices topic – e.g., 2.01 goal ‘use the multiplication law to simplify expressions with algebraic bases’ requires comfort manipulating algebraic terms. Question checks prerequisite skill: combining like terms using commutative/associative properties before applying any index laws.	"<> {/*rewriteExpressionsAU */}<Text>Simplify the expression: <Latex expression=""9 x y +  12 y x"" /></Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	57e37103-b8f1-4ea7-872c-260de6fccb0b	False	Only checks combining like terms in linear expressions, not prerequisite for using, multiplying or dividing indices.	"<> {/* rewriteExpressionsAU */}<Text>Fully simplify the expression: <Latex expression=""3 c +  4 c +  7 c"" /></Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	86d190ea-75ba-489b-9b01-3211306075b1	True	Indices topic: simplifying via multiplication/division laws requires combining coefficients and like terms. Objective 2.01: ‘simplify expressions with numeric and algebraic bases’. Question tests prerequisite skill—using distributive property to expand and simplify linear expressions—needed before applying index laws.	"<> {/* bracketsSimplifyAU*/}<Text>Expand and simplify the expression <Latex expression=""34 +  9 \left( 4 x - 5\right)"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	3da6db04-3e90-4b90-9eb0-558799199d44	False	Directly tests the upcoming multiplication-law objective rather than prerequisite knowledge.	"<>{/* productExponentsAU */}<Text>Larry wants to evaluate <Latex expression=""  4 ^{3} \times   4 ^{2}"" /> and thinks they can simplify the expression using index laws.</Text><Text>Which option shows the correct step after simplifying?</Text></>"	"{""<Text><Latex expression=\""4^5\"" />{/* Correct response*/}</Text>"",""<Text><Latex expression=\""4^6\"" />{/* Misunderstood the product law.*/}</Text>"",""<Text><Latex expression=\""16^5\"" />{/* Understood the product law but mistakenly multiplied the bases.*/}</Text>"",""<Text><Latex expression=\""16^6\"" />{/* Misunderstood the product law and mistakenly multiplied the bases.*/}</Text>""}"
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	1ea35e8e-46e2-48a4-bb9a-3ee8ed3db2c3	True	Indices topic: to apply multiplication, division, and power index laws students must simplify algebraic expressions (‘simplify expressions with numeric and algebraic bases’). Combining like terms (8x−4x, 6y−2y) checks that foundational simplification skill.	"<> {/*rewriteExpressionsAU  */}<Text>Simplify the expression: <Latex expression=""8 x +  6 y -  2 y -  4 x"" /></Text></>"	{}
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	fad30d26-622d-403d-bd2c-549206f63ed0	True	Subtopic 2.05 Scientific notation; LO: perform operations using numbers in scientific notation. Question checks prerequisite skill of interpreting powers of 10 in expanded place-value notation, foundational for understanding exponents and index laws.	"<>
+  <Text>
+    Which of the following is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""506"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Text>Five hundred and six</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^1 + 0 \\times 10 + 6 \\times 1\"" />
+  {/* Thinks that 10^1 is 100 */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 0 \\times 10 + 6 \\times 1\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 6 \\times 10\"" />
+  {/* Mistakenly places the 6 in the tens place rather than correctly assigning it to the ones place. */}
+</>""}"
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	6b3e6849-42a6-49e5-89f1-1aaec3141755	True	Indices topic: students must apply multiplication/division laws with numeric bases (LO 2.01, 2.02). Recognising 10^n place-value in expanded form checks the prerequisite skill of interpreting and writing numbers using powers of 10.	"<>
+  <Text>
+    Which is the correct expanded notation for the number{' '}
+    <Latex expression=""23,041"" /> using place value and powers of{' '}
+    <LatexTextAtom expression=""10"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""23 \\times 10^3 + 41\"" />
+  {/* Misunderstanding that expanded notation requires breaking down each digit based on its place value. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^3 + 30 \\times 10^2 + 4 \\times 10 + 1\"" />
+  {/* Wrote 30x10^2 instead of expanding it into 3 x 10^3 */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^2 + 4 \\times 10^1 + 1 \\times 10^0\"" />
+  {/* Misplaces the 3 in the hundreds place rather than the thousands place. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^3 + 0 \\times 10^2 + 4 \\times 10 + 1 \\times 1\"" />
+  {/*Correct answer*/}
+</>""}"
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	fbe6bd4a-eb0e-4dd6-b397-105eb83f7dc2	True	For Indices subtopic 2.01 (multiplication law), students must combine numeric coefficients and variable factors before applying a^m·a^n rules. Item tests prerequisite ability to use commutative/associative properties and sign rules to simplify a linear product.	"<> {/*simplifyAlgebraicExpressionsAU */}<Text>Fully simplify the expression <Latex expression=""10 \times \left( - r \right) \times s \times \left( - 5 \right)"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	19352a59-3e10-49d6-a911-2005f98aa803	False	GCF factorisation of a linear expression is not foundational for applying index laws; exponent manipulation skills (e.g., understanding powers, multiplication/division of like bases) are the relevant prerequisites, not factoring coefficients.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""-  8 w  -  18 y -  10 z"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	9db47148-4e9e-47b1-b5ea-b3283e1d9a55	True	Topic Indices – before using index laws to simplify algebraic expressions (e.g., multiplication law), students must manipulate expressions; factoring out the HCF checks the prerequisite skill of basic algebraic simplification.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""14 y +  4 w"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	45cc67a6-a11e-479c-976f-fe36ea5c375d	False	Expanding brackets via the distributive law is not essential for applying multiplication, division or power index laws; the upcoming objectives focus on exponent manipulation, not polynomial expansion.	"<> {/*distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""6 m \left( 2 n + 3\right)"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	e98ec2c4-82f9-412e-85f7-4b201e8df0bc	True	Indices subtopic Multiplication/Division laws need simplifying numeric coefficients; learning objective: simplify expressions with index laws. Skill checked: dividing rational numbers, essential for manipulating coefficients when applying index laws.	"<>{/* multiplyRationalAU*/} <Text>Evaluate <Latex expression=""\left( - \dfrac{3}{7} \right) \div \left( - \dfrac{5}{4} \right)"" /></Text><Text>Enter your answer as a fully simplified fraction.</Text></>"	{}
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	c1d2fb2f-6bf2-442b-93e9-3a4ea37e83ec	True	Indices topic (e.g., scientific notation & multiplication law) presumes students know what 10^n means. Objective: ‘use the multiplication law to simplify expressions’. Question checks prerequisite skill: evaluating powers of 10/place-value to convert 4·10^2 + 2·10 +5.	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""4 \times 10^2 + 2 \times 10 + 5"" /></>"	{}
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	23bc1fff-69e3-452b-b562-71bb6c17c1fb	True	"Indices topic—esp. Scientific notation objective ""perform mathematical operations using numbers in scientific notation""—requires recognising and evaluating powers of 10. Item checks prerequisite place-value skill: convert expanded form 1×10^n to a natural number."	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""1 \times 10^3 + 8 \times 10 + 6 \times 1"" /></>"	{}
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	5e12ca35-e9f7-4c61-9faf-619013b3234b	True	Indices topic: before applying multiplication/division/power-of-a-power laws, students must understand an exponent as repeated multiplication. Question checks prerequisite skill: squaring a negative rational number, i.e., performing four operations with rationals, essential to simplify expressions with indices.	"<> {/* multiplyRationalAU */}<Text>Evaluate <Latex expression=""\left( - \dfrac{9}{5} \right)^{2}"" />. Give your answer as a fraction.</Text></>"	{}
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	a8972ee9-9475-4eef-9b26-af81ecbc02bb	True	Subtopic 2.05 Scientific notation: to “write numbers in scientific notation form”, students must grasp expressing numbers as sums of digit×10^n. The item checks that prerequisite place-value/powers-of-10 expanded-notation skill.	"<>
+  <Text>
+    What is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""47"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""4 \\times 10 + 7\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>Forty seven</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""4+7\"" />
+  {/* Incorrectly simplifies expanded notation as just adding the digits without considering their place values. */}
+</>"",""<>
+  <Latex expression=\""4 \\times 1 + 7 \\times 10\"" />
+  {/* Mixes up the place values of the digits. */}
+</>""}"
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	87db5cde-e410-49eb-8707-b70aad60eb6e	True	Indices topic – simplification (e.g., 2·3⁴) requires integer multiplication; LO: ‘simplify expressions with numeric bases’. Item checks prerequisite skill: multiplying integers (–3×9).	"<> {/* multiplyIntegersAU */}<Text>Find <Latex expression=""- 3  \times 9"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	5279f6f2-f061-464e-a05c-ed529391fcce	True	Indices topic—multiplication/division laws need accurate multiplication of numerical coefficients; LO: “use the multiplication law to simplify expressions with numeric and algebraic bases.” Question checks prerequisite skill: multiplying signed rational (decimal) numbers.	"<>{/* multiplyRationalAU*/} <Text>Find <Latex expression=""- 3.9  \times \left( - 9.8 \right)"" />, giving your answer as a decimal.</Text></>"	{}
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	5e8957dc-549b-4a2f-8b32-d7ce87fa5c46	True	For Indices subtopics (e.g., 2.01 Multiplication law: simplify expressions), students must already manipulate algebraic terms; expanding 4a(4b+6c) tests the distributive-property skill required before applying index laws to more complex expressions.	"<> {/* distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""4 a \left( 4 b +  6 c\right)"" />.</Text></>"	{}
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	fe716423-388c-427a-966e-02a9e28b89ae	True	"Scientific notation subtopic: students must ""perform mathematical operations using numbers in scientific notation."" Dividing coefficients in such problems requires the prerequisite skill of accurately dividing rational (decimal) numbers, which this item assesses."	"<> {/* multiplyRationalAU*/} <Text>Evaluate the quotient <Latex expression=""\left( - 3.08 \right) \div 0.07"" /></Text></>"	{}

@@ -1,0 +1,9 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	True	Trig ratios rely on interpreting side-length ratios; grasping general ratio concepts is essential foundational knowledge.
+1240	23147	LanternOutcome-26895	AC9M7M05	Angle sums of triangles and quadrilaterals	2	False	Knowing 180° triangle sum isn’t essential for using right-angle trig ratios or Pythagoras; right angle is provided explicitly.
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	True	Knowing how to apply Pythagoras is essential before extending to trigonometric ratios and related problem-solving.
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	True	Pythagoras’ theorem requires squaring side lengths and taking square roots; fluency with perfect squares/roots underpins nearly all listed objectives on right-triangle calculation.
+1240	23147	LanternOutcome-26917	AC9M8SP02	Properties of quadrilaterals	2	False	Quadrilateral properties are not fundamental to right-triangle trigonometry or Pythagoras; students can learn objectives without them.
+1240	23147	LanternOutcome-26899	AC9M7SP04	Algorithms for classifying sets of shapes	2	False	Shape-sorting algorithms do not provide essential mathematical knowledge for Pythagoras or right-triangle trigonometry readiness.
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	True	Recognising similarity criteria underpins defining trigonometric ratios and altitude-based similar triangles; thus checks essential prior understanding.
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	True	Ratio skills via rates underpin gradient and trig ratios (side/side); needed before introducing sine, cosine, tangent.

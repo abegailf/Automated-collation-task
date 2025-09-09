@@ -1,0 +1,378 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	971a475d-31dd-435b-8d48-5997a26206dd	False	Solving a multi-step linear equation is itself a core objective (6.01, 6.04), so the item tests the upcoming content rather than prerequisite knowledge.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{3 x}{2} + \dfrac{7 x}{5} = 5"" /></Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	19a928f7-1ff8-416b-8a7d-7ac00b04d73a	True	Subtopic 6.01 Solve equations (LO: “solve equations using algebra”) requires fluency with the prerequisite skill of solving one-step linear equations, which this item checks by asking students to find x in 28 – x = 21.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""28 - x = 21"" />What value for <Latex expression=""x"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	35204cf1-858c-4ac5-b80d-5244486efc99	True	For subtopic 6.01 Solve equations, LO: “solve equations using algebra.” Students must already solve simple one-step linear equations (e.g., x/6 = 5/3). The item checks that foundational algebraic manipulation skill before tackling multi-step and graphical tasks.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x}{6} = \dfrac{5}{3}"" /></Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	ad861823-1ccb-4dc4-b2e2-98be770ad628	True	For 6.01 Solve equations in Linear relationships, LO: “solve equations using algebra”. Question checks prerequisite skill of solving one-step linear equations with negatives, foundational before tackling multi-step or variable-both-sides equations.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""5-k = -19"" />What value for <Latex expression=""k"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	7b5eb826-3bc2-49a3-8ff5-91fc61fa748d	True	Subtopic 6.01 Solve equations aims to “solve equations using algebra.” Solving 8x = 96 tests the prerequisite skill of isolating a variable in a one-step linear equation, foundational before tackling multi-step equations and other linear-relationship tasks.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""8 x = 96"" />What value for <Latex expression=""x"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	2f8d554a-6359-4882-9f89-445b53f45282	True	Subtopic 6.01 (solve equations using algebra) requires students to isolate variables in multi-step equations. Correctly solving the one-step equation s − 7 = 14 checks the prerequisite skill of basic equation balancing, fundamental before tackling more complex linear equations.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""s - 7 = 14"" />What value for <Latex expression=""s"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	99b67ff2-de39-4d30-9dad-075fa4b8f768	True	Subtopic 6.01 Solve equations aims to “solve equations using algebra.” Correctly solving m/12 = 4 checks the prerequisite skill of solving one-step linear equations, foundational before tackling multi-step and graphical equation tasks in Linear Relationships.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""\dfrac{m}{12} = 4"" />What value for <Latex expression=""m"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	4080d8a2-3598-4a4e-b2f6-aa8352fc6907	True	Subtopic 6.01 Solve equations; LO: solve equations using algebra. Question checks prerequisite skill: solving a one-step linear equation (12 + m = 25), foundational before tackling multi-step or variables-both-sides equations.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""12 + m = 25"" />What value for <Latex expression=""m"" /> will make the equation true?</Text></>"	{}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	3021659b-b4ca-409a-97ad-6154e7344bb1	False	Solving a two-step equation is itself a stated learning objective (6.01); question assesses new content, not prerequisite knowledge.	"<>{/*solveTwoStepAU*/}<Text>Solve the equation <LatexTextAtom expression=""12 q + 8 = 26"" text="".""/></Text></>"	{}
+1235	23067	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	95a72b88-f537-49d3-a3bc-1d01b6433f9a	False	Judging if plotted points form a line is itself a 6.02 objective, not a prerequisite skill.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={3} y={3} />
+    <Point x={5} y={5} />
+    <Point x={7} y={7} />
+    <Point x={9} y={9} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1235	23067	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	89a75d9f-9022-43e3-aae5-b90fbc6af506	True	Subtopic 6.01 Solve equations: LO “solve equations using algebra.” Question checks prerequisite skill of isolating a variable in a basic linear equation with fractions, ensuring students can perform cross-multiplication and fraction manipulation before tackling multi-step and graphical linear work.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{7}{9} = \dfrac{8}{x}"" /></Text></>"	{}
+1235	23067	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	88bd6f04-0dc7-4818-a295-f9b79acdccad	False	Directly matches objective 6.02 (determine if a relationship is linear from a graph); not just a prerequisite skill but the very skill being taught.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={-4} y={8} />
+    <Point x={-1} y={9} />
+    <Point x={0} y={6} />
+    <Point x={2} y={5} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1235	23067	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	cee3c9ec-f9dc-41a2-838e-ee6342188f53	False	Directly assesses LO 6.02 (identify linearity from graph), not a prerequisite skill.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={-2} y={6} />
+    <Point x={0} y={6} />
+    <Point x={2} y={6} />
+    <Point x={4} y={6} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1235	23067	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	f993ddbe-c720-4b1d-9f6b-78322f6690e2	True	Linear relationships rely on algebraic reasoning; LO: “solve equations using algebra.” Question checks prerequisite skill of substituting values in a multi-variable formula and recognising proportional change, foundational before manipulating and solving linear equations.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a triangle is given by the formula:{' '}
+  </Text>
+  <Latex displayMode expression=""A = \dfrac{1}{2} \times b \times h"" />
+  <Text>
+    First, let <Latex expression=""b = 8 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 20 \operatorname{cm}^2"" text=""."" />{' '}
+  </Text>
+  <Text>
+    If <Latex expression=""b"" /> is doubled from{' '}
+    <Latex expression=""8 \operatorname{cm}"" /> to{' '}
+    <Latex expression=""16 \operatorname{cm}"" /> while <Latex expression=""h"" />{' '}
+    remains <LatexTextAtom expression=""5 \operatorname{cm}"" text="","" /> what is
+    the new area?
+  </Text>
+</>"	{}
+1235	23067	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	bdd4551c-d464-4995-a88e-1d9138894382	False	Only tests numeric substitution in a geometry formula; does not assess prerequisite skills (like solving or manipulating linear equations) needed for upcoming linear-relations objectives.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a trapezium is given by:
+    <Latex displayMode expression="" A =\dfrac{1}{2} \times (a + b) \times h"" />
+    where <Latex expression=""a"" /> and <Latex expression=""b"" /> are the lengths
+    of the parallel sides, and <Latex expression=""h"" /> is the vertical height.
+    Suppose <LatexTextAtom expression=""a = 6 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""b = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 25 \operatorname{cm}^2"" text=""."" />
+  </Text>
+  <Text>
+    {' '}
+    If <Latex expression=""b"" /> is increased by <Latex expression=""2"" /> (making{' '}
+    <Latex expression=""b = 6 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""a"" /> and <Latex expression=""h"" /> remain the same, what
+    is the new area?
+  </Text>
+</>"	{}
+1235	23067	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	153fa72a-9c70-447e-80a5-6248cc24c1bb	True	For subtopic 6.01 Solve equations (LO: solve equations using algebra), students must understand variables and evaluate expressions. Question checks prerequisite skill: substituting numbers into a multivariable formula and interpreting effect of changing one variable.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a rectangular prism is given by the
+    formula: <Latex displayMode expression=""V = l \times w \times h"" />
+  </Text>
+  <Text>
+    {' '}
+    Let <LatexTextAtom expression=""l = 3 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""w = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 2 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 24 \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""l"" /> is tripled (making{' '}
+    <Latex expression=""l = 9 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""w"" /> and <Latex expression=""h"" /> stay the same, what is
+    the new volume?
+  </Text>
+</>"	{}
+1235	23067	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	b96c5619-cd64-486a-899a-6289b69bbab9	True	Linear relationships – before solving equations or graphing lines, students must evaluate linear formulas by substituting values. This item checks that prerequisite variable-substitution/arithmetic skill, supporting LO ‘solve equations using algebra.’	"<>
+  <Text>
+    The perimeter, <Latex expression=""P"" />, of a rectangle is given by the
+    formula:
+    <Latex displayMode expression=""P = 2(L + W)"" />
+  </Text>
+  <Text>
+    Initially, let <Latex expression=""L = 5 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""W = 3 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression="" P = 16 \operatorname{cm}"" text=""."" />
+  </Text>
+
+  <Text>
+    If <Latex expression=""L"" /> increases to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> while <Latex expression=""W"" />{' '}
+    remains at <LatexTextAtom expression=""3 \operatorname{cm}"" text="","" /> what
+    is the new perimeter?
+  </Text>
+</>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	45cc67a6-a11e-479c-976f-fe36ea5c375d	True	"Subtopic 6.01 Solve equations requires manipulating equations; LO: ""solve equations using algebra."" Expanding 6m(2n+3) checks understanding of distributive property, a prerequisite skill for rearranging and solving linear equations and later graphing tasks."	"<> {/*distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""6 m \left( 2 n + 3\right)"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	09ff77cc-d84d-4193-8b1e-6958afbfbdf0	True	For 6.01 Solve equations (LO: solve equations using algebra), students must combine like terms before isolating variables. Simplifying 9xy + 12yx checks the prerequisite skill of collecting like terms via commutative property — foundational to all later linear‐equation work.	"<> {/*rewriteExpressionsAU */}<Text>Simplify the expression: <Latex expression=""9 x y +  12 y x"" /></Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	86d190ea-75ba-489b-9b01-3211306075b1	True	Linear relationships, esp. 6.01 Solve equations (LO: solve equations using algebra), require expanding and simplifying expressions. Item checks prerequisite distributive-property manipulation before students can isolate variables in equations.	"<> {/* bracketsSimplifyAU*/}<Text>Expand and simplify the expression <Latex expression=""34 +  9 \left( 4 x - 5\right)"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	e2aacf28-9e1b-421a-9b45-9b24ff43289f	False	Finding rate from a linear graph matches upcoming objective (determine slope); thus it assesses the new skill, not its prerequisite.	"<>{/*investigateInterpretAnalyseGraphsAU*/}<Text>Let the volume of water in a tank be <Latex expression=""V"" /> litres and the time taken be <Latex expression=""t"" /> minutes while the tank is being filled up. The relationship between the volume and time in shown on the graph.</Text><CartesianPlane width={260} height={260} xAxis={{ min: 0, max: 10, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""improperFraction"", label: ""t"", }} yAxis={{ min: 0, max: 10, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""V"", }} ><FunctionPlot f={x => 2*x} /></CartesianPlane><Text>How much water enters the tank each minute?</Text></>"	{}
+1235	23067	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	c64723ed-4a8d-4273-8712-19f8e1c9a386	False	Recognising a horizontal line is itself part of LO 6.03, not a prerequisite skill, so it does not test prior knowledge needed before the topic.	"<>{/*investigateInterpretAnalyseGraphsAU*/}<Text>The graph shows the height <Latex expression=""h""/> in metres of a dead tree over <Latex expression=""t""/> years.</Text><CartesianPlane width={260} height={260} xAxis={{ min: 0, max: 15, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""improperFraction"", label: ""t"", }} yAxis={{ min: -3, max: 12, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""h"", }} ><FunctionPlot f={x => 7} /></CartesianPlane><Text>Which option accurately describes the situation?</Text></>"	"{""<Text> The tree's height changes by <Latex expression=\""7\\operatorname{m}\""/> each year.</Text>"",""<Text>The tree's height changes from <Latex expression=\""1\\operatorname{m}\""/> to <Latex expression=\""14\\operatorname{m}\""/></Text>"",""<Text> The height does not change over time.</Text>""}"
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	5e8957dc-549b-4a2f-8b32-d7ce87fa5c46	True	For subtopics 6.01 and 6.04 (solve equations), learning objectives require rearranging and simplifying equations; expanding with the distributive law is a prerequisite skill being checked.	"<> {/* distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""4 a \left( 4 b +  6 c\right)"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	1	87b189cd-b8be-4d28-bc2a-05ac5efbe59b	True	Linear relationships need evaluating algebraic expressions (e.g., creating tables, checking solutions). Question checks prerequisite skill: substituting given values into a multi-variable formula and computing the result, foundational before LO “solve equations using algebra” or graphing lines.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a cylinder is given by:
+    <Latex displayMode expression=""V = \pi r^2 h"" />
+  </Text>
+  <Text>
+    Let <Latex expression=""r = 3 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 45 \pi \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""r"" /> is doubled to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> and <Latex expression=""h"" /> is
+    reduced to <LatexTextAtom expression=""4 \operatorname{cm}"" text="","" /> what
+    is the new volume rounded to two decimal places?
+  </Text>
+</>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	57e37103-b8f1-4ea7-872c-260de6fccb0b	True	Topic: Linear relationships. To solve equations (LO: “solve equations using algebra”) students must combine like terms; simplifying 3c+4c+7c tests this prerequisite algebraic manipulation skill.	"<> {/* rewriteExpressionsAU */}<Text>Fully simplify the expression: <Latex expression=""3 c +  4 c +  7 c"" /></Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	4590a7c5-98c4-4a0c-9bd9-23be61283e55	True	For Linear Relationships (e.g., 6.01 Solve equations: “solve equations using algebra”), students must comfortably expand expressions. This item checks the prerequisite distributive-property skill needed before isolating variables or rewriting equations for graphing.	"<> {/* distributiveExpansionAU*/}<Text>Expand and simplify the expression <Latex expression=""  2 \left( 5 x - 3\right)"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	1ea35e8e-46e2-48a4-bb9a-3ee8ed3db2c3	True	For Linear Relationships (e.g. 6.01 Solve equations), students must combine like terms when rearranging equations. The item checks the prerequisite skill of simplifying linear expressions, foundational before solving or graphing linear equations.	"<> {/*rewriteExpressionsAU  */}<Text>Simplify the expression: <Latex expression=""8 x +  6 y -  2 y -  4 x"" /></Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	fbe6bd4a-eb0e-4dd6-b397-105eb83f7dc2	True	For 6.01 Solve equations (solve equations using algebra), students must simplify algebraic expressions. Item checks prerequisite skill of using commutative/associative properties to simplify products with negatives before solving linear equations.	"<> {/*simplifyAlgebraicExpressionsAU */}<Text>Fully simplify the expression <Latex expression=""10 \times \left( - r \right) \times s \times \left( - 5 \right)"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	19352a59-3e10-49d6-a911-2005f98aa803	True	Topic 6 Linear relationships; LO: “solve equations using algebra.” Correctly factorising −8w−18y−10z checks the prerequisite skill of applying the distributive property to manipulate expressions, essential before rearranging and solving linear equations.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""-  8 w  -  18 y -  10 z"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	210f3fd5-9158-4447-a38e-c78e956226c3	True	For Linear Graphs subtopic: objectives need students to analyse and graph linear relationships. This item checks the prerequisite skill of interpreting trends in a line graph—a foundational ability before determining slope, intercepts, or graphing equations.	"<>
+  <Text>
+    {' '}
+    In a line graph showing a student's weekly test scores, the line dips down
+    in the third week.
+  </Text>
+  <Text>What might this indicate?</Text>
+</>"	"{""<>
+  <Text>The student scored higher than usual.</Text>
+  {/* Opposite of what a dip indicates. */}
+</>"",""<>
+  <Text>The student scored lower than usual.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The student's scores stayed the same.</Text>
+  {/* Incorrect as a dip shows a change. */}
+</>"",""<>
+  <Text>The student's scores were perfect.</Text>
+  {/* Misinterprets what a dip signifies. */}
+</>""}"
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	bfd94339-7651-4625-a6bf-e51f4b9fa5e3	True	Subtopic 6.03 Linear graphs: LO ‘determine the … of a line from a given equation or a graph’. To do so, students must already read a graph and recognise that an upward line shows an increasing variable—basic graph-interpretation skill being checked.	"<>
+  <Text>A line graph shows the temperature each day over a week. </Text>
+  <Text>
+    If the line is going up, what does that mean about the temperature?
+  </Text>
+</>"	"{""<>
+  <Text>The temperature is getting colder.</Text>
+  {/* Misinterprets the direction of the line. */}
+</>"",""<>
+  <Text>The temperature is staying the same.</Text>
+  {/* Incorrect as the line is not flat. */}
+</>"",""<>
+  <Text>The temperature is getting warmer.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The temperature is unpredictable.</Text>
+  {/* Fails to recognise the trend shown. */}
+</>""}"
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	8185c233-48f4-46b7-bf07-6392a35876b8	True	Linear graphs subtopic: before students determine slope or classify lines, they must read a graph’s trend. Item checks prerequisite skill—interpreting whether a plotted line is increasing, decreasing, or constant—supporting LOs like identifying line direction and intercept meaning.	"<> {/* interpretBivariateTimeAU */} <Text>The following graph shows the number of US dollars that one Australian dollar could buy over a 5 year period.</Text><Image path=""/owl-dq-images/eebcb487-dc27-4285-8de4-ef0d5b923f7b.svg?versionId=9nIhnuaKXAHGu7fnnEJXRzynzlYvTWrH"" width={260} height={260} accessibilityDescription=""A graph showing the scales of the y-axis from 0.65 to 1.15 with a step of 0.10 and the x-axis labelled 2012, 2013, 2014, and 2015. Speak to your teacher for more information.""/> <Text>Source: XE.com</Text><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	d36a3dbd-16e6-4413-9472-ef4c12109b99	True	For subtopic 6.03 Linear graphs, LO: identify slope/intercepts from a graph. Deciding whether plotted data are increasing tests prerequisite skill of reading axes and recognising positive slope, foundational to graphing and analysing linear relationships.	"<> {/* interpretBivariateTimeAU */} <Text>Use the graph attached to answer the following questions. Note, temperature is in degrees celsius.</Text> <Image path=""/owl-dq-images/3388fa61-1c0d-49bb-80b0-71a4dac4a5f6.svg?versionId=SJ3wwivrBNZKRINWobCgM2iU8Smp8OGg"" width={260} height={260}  accessibilityDescription=""A graph with y-axis labelled Temperature and x-axis labelled Time. The scale on the y-axis is from 0 to 35 with steps of 5. The x-axis are marked at 6 A M to 11 A M and 12 P M to 3 P M. The data plotted on the graph resembles a line that starts from 6 A M that goes with a temperature of 15 to 3 P M that goes with an approximate temperature of 28. Speak to your teacher for more information."" /><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1235	23067	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	9db47148-4e9e-47b1-b5ea-b3283e1d9a55	True	Linear relationships topic. LO: solve equations using algebra. Requires manipulating expressions; factoring 14y+4w checks prerequisite of extracting common factor via distributive property, essential for rearranging and simplifying equations before solving or graphing.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""14 y +  4 w"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	5a6afc02-8864-4fb2-bd9d-573c847dc9a2	True	For Linear graphs (6.03), students must determine slope/line direction from graphs. Recognising whether plotted data is increasing, decreasing or constant checks the prerequisite skill of interpreting basic line‐graph trends, supporting later objectives.	"<> {/* interpretBivariateTimeAU*/} <Text>Examine the following graph:</Text><Image path=""/owl-dq-images/929793f8-68d1-4ff0-9086-68f4b0760c67.svg?versionId=73BKmU2EjKY7gOf2ybkB99mfrVDounHn"" width={260} height={260} accessibilityDescription=""A graph titled Connection Responses with y-axis labelled Number of responses and x- axis labelled May 2014. The x-axis has a scale from 0 to 5000 with a step of 1000. The values on the x-axis are 21, 28, 5, 12 and 19. Speak to your teacher for more information. "" /> <Text>Source: endgame.com</Text><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	27fc9cb6-b380-406c-bc32-bc6a2ec6b0e4	True	Subtopic 6.02 (identify linearity from a graph) needs learners to recognise constant vs changing rates. Item checks prerequisite skill of interpreting a line graph’s trend and constancy of slope, confirming readiness for linear-graph objectives.	"<> {/* rateChangeScatterAU*/} <Text>The following graph shows Australia's population over time.</Text><Image path=""/owl-dq-images/8e992062-d838-4600-97ff-f218241a8485.svg?versionId=SqvG8TUkNidTQtEqwPyYuY6cu_z05xQZ"" width={260} height={260} accessibilityDescription=""A graph titled Australia's Population left parenthesis in millions right parenthesis. The y-axis is marked with 20.0, 20.4, 20.8, 21.0, 21.2 and 21.4. The x-axis is labelled with Years from 2004 to 2009. Points connected by lines are located at 2004, near 20.0; 2005, near 20.4; 2006, 20.8; 2007, near a little over 20.8; 2008, a little above 21.0; 2009; above 21.4.  "" /><Text>Which of the following statements is true:</Text></>"	"{""<Text>The population of Australia was increasing at an increasing rate.</Text>"",""<Text>The population of Australia was increasing at a constant rate.</Text>"",""<Text>The population of Australia was increasing at a decreasing rate.</Text>"",""<Text>The population of Australia was not increasing.</Text>""}"
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	0e91287e-55c0-4aba-b169-9e26443d2973	True	Linear graphs subtopic; LO: graph and interpret linear relationships. Question checks prerequisite skill: reading and interpreting basic line graphs (identifying an increase), essential before plotting or analysing linear graphs.	"<>
+  <Text>
+    A line graph shows the number of visitors to a museum each month. The line
+    rises sharply in July.
+  </Text>
+  <Text>Which of the following might explain this increase?</Text>
+</>"	"{""<>
+  <Text>The museum was closed in July.</Text>
+  {/* Incorrect as the line shows an increase. */}
+</>"",""<>
+  <Text>A popular exhibit opened in July.</Text>
+  {/* Correct answer*/}
+</>"",""<>
+  <Text>The museum had fewer visitors in July.</Text>
+  {/* Opposite of what the graph indicates. */}
+</>"",""<>
+  <Text>The weather was bad in July.</Text>
+  {/* Misinterprets the reason for an increase. */}
+</>""}"
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	fd761bfb-6992-4a01-9d38-20ebf861fcb3	True	Linear graphs topic; LO: identify whether a line is horizontal. Prerequisite skill: interpreting a horizontal line on a time-series graph as ‘no change’, showing grasp of zero slope before studying linear equations.	"<>
+  <Text>A line graph shows the number of books read each month. </Text>
+  <Text>If the line is steady and flat, what does that indicate?</Text>
+</>"	"{""<>
+  <Text>More books are read each month.</Text>
+  {/*  Incorrect as a rising line indicates more books. */}
+</>"",""<>
+  <Text>Fewer books are read each month.</Text>
+  {/* Misinterprets the flat line trend. */}
+</>"",""<>
+  <Text>The number of books read each month is consistent.</Text>
+  {/* Correct answer*/}
+</>"",""<>
+  <Text>The number of books read each month is decreasing.</Text>
+  {/* Incorrect as a falling line indicates a decrease. */}
+</>""}"
+1235	23067	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	48846ac7-4b36-44f7-8ea6-e44fb2b72f88	True	Subtopic 6.01 Solve equations – LO: “solve equations using algebra.” Correctly applying order of operations with brackets is a prerequisite skill for manipulating and simplifying expressions while solving linear equations and related tasks.	"<>{/* solveExpOrderofOperationsAU */}<Text>What is <Latex expression=""\left(4+8\div 2\right)\times (3+2)"" />?</Text></>"	{}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	8ea65531-4362-4262-a541-9c6d072a7caa	True	Interpreting values and changes on a line graph is prerequisite for 6.02–6.03 objectives (e.g. determine linearity, graph lines); the item checks that foundational graph-reading skill.	"<> {/* rateChangeScatterAU*/} <Text>The graph shows energy usage in two countries over several years.</Text><Image path=""/owl-dq-images/d2f2f59f-7805-4db9-a28a-8d79d462b99a.svg?versionId=r_mQlXc_FHqJpbcdo9ey644yRzvOljYr"" width={260} height={260}accessibilityDescription=""A graph showing the energy usage of Australia and United Kingdom from 2004 to 2012. The y-axis has a scale with values from 125000 to 225000 with step of 25000. The x-axis shows the data for each year from 2004 to 2012. Speak to your teacher for more information."" /><Text>From 2004 to 2012, did the United Kingdom's usage decrease by approximately as much as Australia's usage increased?</Text></>"	{<Text>Yes</Text>,<Text>No</Text>}
+1235	23067	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	337b11bb-bd37-43ec-8450-2e4efd7975dd	True	Subtopic 6.01/6.04 solving linear and multi-step equations requires fluency with order of operations and brackets; this item checks that prerequisite skill by asking students to translate a word situation into a correctly grouped arithmetic expression.	"<>{/* writeNumberSentencesBracketsAU */}<Text>Jorge has <Latex expression=""120"" /> comic books and Claudia has <Latex expression=""100"" />. They combine their comic books and divide them between <Latex expression=""4"" /> of their friends.</Text><Text>Which one of these finds the number of comic books each friend gets?</Text></>"	"{""<Text><Latex expression=\""120 + 100\\div 4\"" /></Text>"",""<Text><Latex expression=\""\\left(120 + 100\\right)\\div 4\"" /></Text>"",""<Text><Latex expression=\""120 + \\left(100\\div 4\\right)\"" /></Text>"",""<Text><Latex expression=\""120\\div 4+100\"" /></Text>""}"
+1235	23067	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	b8fcc6b2-5c8d-4c84-95e3-2c78064993fd	True	For Linear relationships, esp. subtopic 6.04 Multi-step equations (LO: “solve equations with variables on both sides”), students must fluently apply order-of-operations and brackets; the item checks that foundational arithmetic structuring skill.	"<>{/* writeNumberSentencesBracketsAU */}<Text>The Queen of Angleterre has <Latex expression=""4"" /> children. She wants to divide her animals equally between them.</Text><Text>She has <Latex expression=""1284"" /> ducks and <Latex expression=""4208"" /> goats.</Text><Text>Which one of these will find the number of animals each child receives?</Text></>"	"{""<Text><Latex expression=\""1284+4208\\div 4\"" /></Text>"",""<Text><Latex expression=\""\\left(1284+4208\\right)\\div 4\"" /></Text>"",""<Text><Latex expression=\""1284+4208\\times 4\"" /></Text>"",""<Text><Latex expression=\""\\left(1284+4208\\right)\\times 4\"" /></Text>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	9c26fa7b-929f-4e39-b69b-217043a12661	True	For 6.02 Tables of values in Linear relationships, students must graph a linear relationship by substituting x-values into an equation. This item checks the prerequisite skill of substituting a given value into an algebraic expression.	"<> {/*subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""\dfrac{u}{5}"" /> when <Latex expression=""u = 20"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	4cadcc85-6ef7-4e1b-a325-980f9e306b00	True	For 6.02 Tables of values, LO: “graph a linear relationship from a table of values” needs evaluating y for chosen x. Item checks prerequisite skill: substituting numbers into an algebraic expression (5a−2b) and computing the value.	"<> {/* subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""5a -2b"" /> if <Latex expression=""a"" /> is <Latex expression=""4"" /> and <Latex expression=""b"" /> is <Latex expression=""5"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	e20b01d3-bf11-4287-a255-816f4778c505	False	Requires speculative context (sale/promotion) rather than mathematical graph reading; does not directly check skills like identifying slope, intercept, or linearity needed for upcoming Linear Relationships work.	"<>
+  <Text>
+    A line graph shows a company's sales over a year, with a noticeable dip in
+    November followed by a sharp rise in December.
+  </Text>
+  <Text>What conclusion can be drawn from this pattern?</Text>
+</>"	"{""<>
+  <Text>The company had a new product launch in November.</Text>
+  {/* Misinterprets the timing of the product launch. */}
+</>"",""<>
+  <Text>The company might have had a sale or promotion in December.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The company experienced a steady decline throughout the year.</Text>
+  {/* Incorrect as the graph shows recovery after a dip. */}
+</>"",""<>
+  <Text>The company's sales were unaffected by the time of year.</Text>
+  {/* Incorrect as the graph shows changes over time. */}
+</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	65fe22b0-4d48-4ff0-83c0-f9c67ed228fc	True	Linear relationships: before solving or graphing equations, students must substitute values into expressions. This item checks that prerequisite substitution skill, supporting the objective ‘solve equations using algebra’ in the Solve Equations subtopic.	"<> {/* subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""m + n"" /> if <Latex expression=""m"" /> is <Latex expression=""7"" /> and <Latex expression=""n"" /> is <Latex expression=""12"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	89a95e37-5939-4ec0-8a4f-ef51a9b84b20	True	Solving equations (subtopic 6.01) requires interpreting algebraic terms; to “solve equations using algebra” students must recognise 5y as 5 × y. The item checks this prerequisite variable-multiplication understanding, not the linear-equation skills themselves.	"<> {/*variablesAU */}<Text>Using the key below, which of the following options represents <Latex expression=""5 y"" /> apples?</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.4.svg?versionId=u2crB.UR4aDTym1A.S3qW5xQzyeUmneq\"" width={116} height={116} accessibilityDescription=\""5 grey boxes.\"" />{/*identified the wrong symbol to represent y apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.5.svg?versionId=.ZZm140YG8Y4lB.msp8u3_zRjGtCU_Ff\"" width={116} height={116} accessibilityDescription=\""1 grey box and 5 apples\"" />{/*it combines a symbol for x apples and 5 individual apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.6.svg?versionId=8iWQ6M8.fVB9aNOovarUHudLTBLZDGZO\"" width={116} height={116} accessibilityDescription=\""5 blue boxes.\"" />{/*correct response*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.7.svg?versionId=cah91J_nD2WBjxHAA1tb51_UdaJ46lYg\"" width={116} height={116} accessibilityDescription=\"" One blue box and 5 apples.\""/>{/*it combines a symbol for y apples and 5 individual apples*/}</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	eb25b285-3256-4168-898c-a71fcd729934	True	Linear relationships – 6.01 Solve equations: to “solve equations using algebra”, students must first form expressions; this item checks the prerequisite skill of translating repeated quantities into an algebraic product (4×x), foundational before manipulating and solving equations.	"<> {/* variablesAU */}<Text>A single box contains <Latex expression=""x"" /> apples.</Text><Text>How many apples does the image represent?</Text><Image path=""/diagnostic-questions/ACMNA175.8.svg?versionId=fEZqzPLfOgzgR.CfD4PY0gWDgEqATr3b"" width={116} height={116} accessibilityDescription=""4 boxes."" /></>"	"{""<><Text><Latex expression=\""x + 4\"" /></Text>{/*added 4 and x instead of multiplying*/}</>"",""<><Text><Latex expression=\""4 x\"" /></Text>{/*correct response*/}</>"",""<><Text><Latex expression=\""4\"" /></Text>{/*forgot to represent the boxes with x*/}</>"",""<><Text><Latex expression=\""x\"" /></Text>{/*did not understand that each box was represented by 1 x*/}</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	f26f0347-3500-43d2-96d1-73285eb9f260	True	Linear relationships – before solving linear equations (6.01 LO: solve equations using algebra), students must interpret algebraic expressions. Item checks prerequisite skill: recognising variables/coefficients in 2y+3 and matching to a concrete representation.	"<> {/*variablesAU */}<Text>Using the key below, which of the following options represents <Latex expression=""2 y + 3"" /> apples?</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.9.svg?versionId=yYZW6AcTeCBR_Pk85na1vLNQeaHRJIuD\"" width={116} height={116} accessibilityDescription=\""2 grey boxes and 3 apples. \"" />{/*identified the wrong symbol to represent y apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.10.svg?versionId=r6A6pgyMzW196nG03jn6sTogwOsz7Dzg\"" width={116} height={116} accessibilityDescription=\""2 blue boxes and 3 apples. \"" />{/* correct response*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.11.svg?versionId=3Gzn7CGpANnh2QSE7KDjinRozmFpETgU\"" width={116} height={116} accessibilityDescription=\""3 grey boxes and 2 apples. \"" />{/*identified the wrong symbol to represent y apples and got 2 and 3 the wrong way around*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.12.svg?versionId=NOj.8fWkybNch.iHeFNZ5DoRAhvMXT7h\"" width={116} height={116} accessibilityDescription=\""3 blue boxes and 2 apples. \"" />{/* got 2 and 3 the wrong way around*/}</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	7b2377eb-e37c-4243-8b37-b9ec8fe66461	True	Subtopic 6.02 Tables of values (LO: graph a linear relationship from a table) and 6.05 Intersecting lines (LO: solve equations graphically) need correct substitution into expressions; the item checks that prerequisite variable-substitution skill.	"<> {/*subAlgebraicExpressionsAU  */}<Text>Find the value of <Latex expression=""14 + v"" /> when <Latex expression=""v = 15"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	8d55d2ea-1dc0-4892-a520-d5271c98c77c	True	Linear relationships (6.01 solve equations using algebra) demand fluency with variables and coefficients. Item checks prerequisite skill: translating a verbal purchase scenario into a linear expression (2a + 3b) using correct algebraic notation.	"<>{/* variablesFormulaAU */}<Text>A newsagency sells notebooks for <Latex expression=""\$a"" /> and pencils for <Latex expression=""\$b"" />, if Taha purchases <Latex expression=""2"" />  notebooks and <Latex expression=""3"" />  pencils which of the following expressions could represent the total cost?</Text></>"	"{""<><Latex expression=\""2a+3b\"" />{/* correct response */} </>"",""<><Latex expression=\""3a+2b\"" />{/* had the variables the wrong way round */} </>"",""<><Latex expression=\""5ab\"" /> {/* combined the variables together. */}</>"",""<><Latex expression=\""6ab\"" /> {/* multiplied the expressions instead of adding. */}</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	accc6eda-d827-4e6a-bd9c-c19d761d8dd8	False	Item only matches symbol to picture; too trivial to evidence variable use needed for solving & graphing linear equations.	"<> {/* variablesAU */}<Text>The key shows how many apples are in each sized box.</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /><Text>If John has <Latex expression=""x"" /> apples, which box does he have?</Text></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.3.svg?versionId=moOUR75BMvV8oJtoaOR_rts6E9NCiWWI\"" width={116} height={116} accessibilityDescription=\""A blue box.\"" />{/*did not understand the key*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.2.svg?versionId=KTDPVwJPp7Q6sEZNhtgbjMXqKdaCarAm\"" width={116} height={116} accessibilityDescription=\""A grey box.\"" />{/*correct response*/}</>""}"
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	92593650-706b-470e-b49d-008f0ba1a894	True	Linear relationships 6.02/6.03 need students to graph lines from tables; prerequisite skill checked: plotting ordered pairs on Cartesian plane.	"<>{/* plotTableOfValuesAU */}<Text>Choose the coordinate plane that has the points from the table of values plotted on it.</Text><TabularData rowTitles={['x','y']} rowTitlesAs=""latex"" rowData={[ ['0','1','2'],['-3','4','0'] ]} rowDataAs=""latex"" /></>"	"{""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={0} /><Point x={1} y={4} /><Point x={0} y={2} /></CartesianPlane>{/* Plotted the point on the axis incorrectly */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={0} /><Point x={4} y={1} /><Point x={0} y={2} /></CartesianPlane>{/* Switched x and y coordinates */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={0} y={-3} /><Point x={1} y={4} /><Point x={2} y={0} /></CartesianPlane>{/* Correct response */}</>""}"
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	df24b3f7-5bf9-4f58-9af1-55c0f879e4b6	True	Topic 6.02 Tables of values needs students to “graph a linear relationship from a table of values.”  This item checks the prerequisite skill of reading a table and plotting/recognising ordered pairs on a Cartesian plane, essential before learning linear graphing objectives.	"<>{/* plotTableOfValuesAU */}<Text>Choose the coordinate plane that has the points from the table of values plotted on it.</Text><TabularData rowTitles={['x','y']} rowTitlesAs=""latex"" rowData={[ ['-2','-1','0','1','2'],['3','-1','1','2','-4'] ]} rowDataAs=""latex"" /></>"	"{""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-2} y={3} /><Point x={-1} y={-1} /><Point x={0} y={1} /><Point x={1} y={2} /><Point x={2} y={-4} /></CartesianPlane>{/* Correct response */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={3} y={-2} /><Point x={-1} y={-1} /><Point x={1} y={0} /><Point x={2} y={1} /><Point x={-4} y={2} /></CartesianPlane>{/* Mixed up x and y coordinates */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={2} y={3} /><Point x={-1} y={-1} /><Point x={0} y={-1} /><Point x={1} y={-2} /><Point x={-2} y={4} /></CartesianPlane>{/* Mixed up signs of coordinates */}</>""}"
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	27bbf4dc-17e3-4b3c-a55e-59af986f9e33	True	Subtopic 6.02 Tables of values (LO: decide if an equation is linear) requires recognising constant x-y relationships. Question checks prerequisite skill of reading coordinates and detecting a numerical pattern from plotted points, foundational for analysing linear graphs.	"<>
+  {/* patternsFromPointsAU */}
+  <Text>Consider the points plotted on the cartesian plane below:</Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: 0, max: 10, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: 0, max: 10, interval: 1, intervalSubdivisions: 1 }}
+  >
+    <Point x={1} y={8} />
+    <Point x={2} y={7} />
+    <Point x={3} y={6} />
+    <Point x={4} y={5} />
+    <Point x={5} y={4} />
+  </CartesianPlane>
+  <Text>Select the statement that is true for every point plotted.</Text>
+</>"	"{""<Text>
+  The <Latex expression=\""x\"" />
+  -coordinate is less than the <Latex expression=\""y\"" />
+  -coordinate.
+</Text>"",""<Text>
+  The <Latex expression=\""x\"" />
+  -coordinate is equal to the <Latex expression=\""y\"" />
+  -coordinate.
+</Text>"",""<Text>
+  The <Latex expression=\""x\"" />
+  -coordinate is greater than the <Latex expression=\""y\"" />
+  -coordinate.
+</Text>"",""<Text>
+  The sum of the <Latex expression=\""x\"" />
+  -coordinate and the <Latex expression=\""y\"" />
+  -coordinate is <Latex expression=\""9\"" />.
+</Text>"",""<Text>
+  The difference between the <Latex expression=\""x\"" />
+  -coordinate and the <Latex expression=\""y\"" />
+  -coordinate is <Latex expression=\""7\"" />.
+</Text>""}"
+1235	23067	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	cff48c25-9d62-4a0b-9202-09cdb1051b51	True	Linear relationships—objective “solve equations using algebra” requires simplifying expressions. The item tests the prerequisite skill of using brackets and order of operations, essential for correctly rearranging and solving linear equations.	"<>{/* solveExpOrderofOperationsAU */}<Text>What is <Latex expression=""\left(9+3\right)\times\left(8-4\right)"" />?</Text></>"	{}
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	6ac924cd-6f7d-4be9-9cdc-7c89a15136a1	False	Task of matching a table to v = u+8 directly practises 6.02’s objective of linking equations and tables, so it tests the target skill, not prerequisite knowledge.	"<> {/* subTableOfValuesAU */}<Text>Which of the following tables matches the equation: <Latex expression=""v = u + 8"" /></Text></>"	"{""<><TabularData rowTitles={[\""u\"", \""v\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['8', '16', '24', '32']]} rowDataAs=\""latex\"" />{/* the first value in the second row is 8, and it goes up by 8 */}</>"",""<><TabularData rowTitles={[\""u\"", \""v\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['8', '8', '8', '8']]} rowDataAs=\""latex\"" />{/* every value in the 2nd row is 8 */}</>"",""<><TabularData rowTitles={[\""u\"", \""v\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['9', '10', '11', '12']]} rowDataAs=\""latex\"" />{/* correct response */}</>"",""<><TabularData rowTitles={[\""u\"", \""v\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['9', '11', '13', '15']]} rowDataAs=\""latex\"" />{/* the first column is correct but then it goes up by 2 */}</>""}"
+1235	23067	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	fe716423-388c-427a-966e-02a9e28b89ae	True	Linear relationships rely on manipulating coefficients when solving/graphing equations; LO: “solve equations using algebra.” Dividing signed decimals tests the prerequisite skill of operating with rational numbers, essential before isolating variables or finding slopes.	"<> {/* multiplyRationalAU*/} <Text>Evaluate the quotient <Latex expression=""\left( - 3.08 \right) \div 0.07"" /></Text></>"	{}
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	08ea7b7e-016e-454e-9ae8-96f83a26cd30	True	Subtopic 6.02 Tables of values – to graph a linear relationship from a table, students must already read tables and plot/identify ordered pairs on a Cartesian plane. This item checks that prerequisite mapping skill, not the new objectives themselves.	"<>{/* plotTableOfValuesAU */}<Text>Noah is plotting the points from the table onto the cartesian plane below:</Text><TabularData rowTitles={['x','y']} rowTitlesAs=""latex"" rowData={[ ['-3','-2','0','2','3','4'],['2','0','1','-3','2','-4'] ]} rowDataAs=""latex"" /><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""x"", }} yAxis={{ min: -5, max: 6, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""y"", }} ><Point x={-3} y={2} /><Point x={-2} y={0} /><Point x={0} y={1} /><Point x={3} y={2} /><Point x={4} y={-4} /></CartesianPlane><Text>What are the coordinates of the point that he forgot to plot?</Text></>"	{}
+1235	23067	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	5279f6f2-f061-464e-a05c-ed529391fcce	True	Linear relationships require manipulating coefficients (e.g., solving ax=b, finding slope). Objective: solve equations using algebra. Prerequisite: accurately multiply signed rational numbers, as in −3.9×−9.8, to isolate variables and compute intercepts.	"<>{/* multiplyRationalAU*/} <Text>Find <Latex expression=""- 3.9  \times \left( - 9.8 \right)"" />, giving your answer as a decimal.</Text></>"	{}
+1235	23067	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	87db5cde-e410-49eb-8707-b70aad60eb6e	True	For Linear relationships, e.g. LO ‘solve equations using algebra,’ students must fluently multiply signed numbers. The item checks integer multiplication, a prerequisite arithmetic skill needed before manipulating coefficients, slopes and constants in linear equations.	"<> {/* multiplyIntegersAU */}<Text>Find <Latex expression=""- 3  \times 9"" />.</Text></>"	{}
+1235	23067	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	53c28aeb-2720-4103-8041-ce1d31951d17	True	Linear relationships, 6.01 Solve equations (LO: solve equations using algebra) requires confidently simplifying expressions. This item checks the prerequisite skill of applying order of operations and brackets to recognise equivalent numeric expressions, foundational before introducing variables.	"<>
+  {/* writeEquivExpressionsBracketsAU */}
+  <Text>
+    Select the two number sentences that give the same number as{' '}
+    <Latex expression=""12\times (6 +3) \div(5 + 2)"" />.
+  </Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""(72 +3) \\div 7\"" />
+  </Text>
+  {/* Applied multiplication before the brackets */}
+</>"",""<>
+  <Text>
+    <Latex expression=\""12\\times 9 \\div 7\"" />
+  </Text>
+  {/* Correct response */}
+</>"",""<>
+  <Text>
+    <Latex expression=\""75 \\div 5 + 2\"" />
+  </Text>
+  {/* Applied multiplication before the brackets and expanded brackets */}
+</>"",""<>
+  <Text>
+    <Latex expression=\""72+36 \\div 5 + 2\"" />
+  </Text>
+  {/* Deleted the brackets */}
+</>"",""<>
+  <Text>
+    <Latex expression=\""(72+36) \\div 7\"" />
+  </Text>
+  {/* Correct response */}
+</>""}"
+1235	23067	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	53f10019-384b-40fc-9c41-a83b574afc54	True	Linear relationships: to solve or graph y = mx + b, students must translate verbal rules into algebraic form; this item checks the prerequisite skill of forming a linear equation from words before tackling solving/graphing objectives.	"<> {/* variablesFormulaAU */}<Text>Which of the following equations matches the rule ""the value of <Latex expression=""y"" /> is six less than the value of <Latex expression=""x"" />""?</Text></>"	"{""<><Text><Latex expression=\""x = y - 6\"" /></Text>{/*switched x and y*/}</>"",""<><Text><Latex expression=\""y = x - 6\"" /></Text>{/* correct response */}</>"",""<><Text><Latex expression=\""y = 6 - x\"" /></Text>{/*read it as x less than 6*/}</>"",""<><Text><Latex expression=\""y = x + 6\"" /></Text>{/*found the sum instead of the difference*/}</>""}"
+1235	23067	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	e98ec2c4-82f9-412e-85f7-4b201e8df0bc	True	"For Linear graphs (6.03) students must ""determine the m and c of a line"" and graph using slopes, which often involve fractional values. Accurate division/simplification of rational numbers is the prerequisite skill assessed here."	"<>{/* multiplyRationalAU*/} <Text>Evaluate <Latex expression=""\left( - \dfrac{3}{7} \right) \div \left( - \dfrac{5}{4} \right)"" /></Text><Text>Enter your answer as a fully simplified fraction.</Text></>"	{}
+1235	23067	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	43aaffa5-8205-4077-b308-b3812b7deca4	True	For 6.02/6.03 (tables of values, linear graphs), learners must interpret plotted points to graph or analyse linear relations. This item checks the prerequisite skill of reading Cartesian coordinates and recognising how x- and y-values vary left-to-right.	"<>
+  {/* patternsFromPointsAU */}
+  <Text>Consider the points plotted on the cartesian plane below:</Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: 0, max: 10, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: 0, max: 10, interval: 1, intervalSubdivisions: 1 }}
+  >
+    <Point x={1} y={8} />
+    <Point x={2} y={6} />
+    <Point x={4} y={7} />
+    <Point x={5} y={5} />
+    <Point x={6} y={1} />
+  </CartesianPlane>
+  <Text>Select the statement that is true for the points plotted.</Text>
+</>"	"{""<Text>
+  The <Latex expression=\""x\"" />
+  -coordinate is decreasing from left to right.
+</Text>"",""<Text>
+  The <Latex expression=\""y\"" />
+  -coordinate is decreasing from left to right.
+</Text>"",""<Text>
+  The <Latex expression=\""x\"" />
+  -coordinate is increasing from left to right.
+</Text>"",""<Text>
+  The <Latex expression=\""y\"" />
+  -coordinate is increasing from left to right.
+</Text>""}"
+1235	23067	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	5e12ca35-e9f7-4c61-9faf-619013b3234b	False	Squaring a rational number isn’t required for solving or graphing linear (first-degree) equations; linear‐relationships work needs basic addition, subtraction, multiplication and division of rational numbers, not exponentiation.	"<> {/* multiplyRationalAU */}<Text>Evaluate <Latex expression=""\left( - \dfrac{9}{5} \right)^{2}"" />. Give your answer as a fraction.</Text></>"	{}

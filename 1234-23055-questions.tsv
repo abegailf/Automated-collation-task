@@ -1,0 +1,100 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	8d55d2ea-1dc0-4892-a520-d5271c98c77c	False	Forming an algebraic cost expression uses variable manipulation, which is not essential groundwork for plotting points, locating quadrants, or graphing relationships on the number plane.	"<>{/* variablesFormulaAU */}<Text>A newsagency sells notebooks for <Latex expression=""\$a"" /> and pencils for <Latex expression=""\$b"" />, if Taha purchases <Latex expression=""2"" />  notebooks and <Latex expression=""3"" />  pencils which of the following expressions could represent the total cost?</Text></>"	"{""<><Latex expression=\""2a+3b\"" />{/* correct response */} </>"",""<><Latex expression=\""3a+2b\"" />{/* had the variables the wrong way round */} </>"",""<><Latex expression=\""5ab\"" /> {/* combined the variables together. */}</>"",""<><Latex expression=\""6ab\"" /> {/* multiplied the expressions instead of adding. */}</>""}"
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	9c26fa7b-929f-4e39-b69b-217043a12661	True	Number-plane subtopic (distance, graphing) needs students to substitute coordinate values into formulas (e.g., distance √((x2–x1)^2+(y2–y1)^2)). Question checks prerequisite skill of substituting a given value into an algebraic expression.	"<> {/*subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""\dfrac{u}{5}"" /> when <Latex expression=""u = 20"" />.</Text></>"	{}
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	7b2377eb-e37c-4243-8b37-b9ec8fe66461	True	Number plane subtopic 10.01 needs substitution into the distance-formula (‘find the distance between two points’). Question checks prerequisite skill of substituting a given value for a variable in an algebraic expression.	"<> {/*subAlgebraicExpressionsAU  */}<Text>Find the value of <Latex expression=""14 + v"" /> when <Latex expression=""v = 15"" />.</Text></>"	{}
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	accc6eda-d827-4e6a-bd9c-c19d761d8dd8	True	Number plane work (plotting points, identifying coordinates) assumes students recognise x and y as distinct numerical variables; this item checks that prerequisite algebra skill before tackling objectives like “plot points on the number plane.”	"<> {/* variablesAU */}<Text>The key shows how many apples are in each sized box.</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /><Text>If John has <Latex expression=""x"" /> apples, which box does he have?</Text></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.3.svg?versionId=moOUR75BMvV8oJtoaOR_rts6E9NCiWWI\"" width={116} height={116} accessibilityDescription=\""A blue box.\"" />{/*did not understand the key*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.2.svg?versionId=KTDPVwJPp7Q6sEZNhtgbjMXqKdaCarAm\"" width={116} height={116} accessibilityDescription=\""A grey box.\"" />{/*correct response*/}</>""}"
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	4cadcc85-6ef7-4e1b-a325-980f9e306b00	True	Subtopic 10.01 Number plane – objective: find the distance between two points; this uses the distance formula, requiring substitution of coordinates into variables. Question checks the prerequisite skill of substituting numbers into an algebraic expression.	"<> {/* subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""5a -2b"" /> if <Latex expression=""a"" /> is <Latex expression=""4"" /> and <Latex expression=""b"" /> is <Latex expression=""5"" />.</Text></>"	{}
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	53f10019-384b-40fc-9c41-a83b574afc54	True	For 10.03 Graphs of linear relationships, students must recognise y = mx + c forms to plot and identify linear relationships. This item checks the prerequisite skill of converting a verbal rule to an algebraic equation.	"<> {/* variablesFormulaAU */}<Text>Which of the following equations matches the rule ""the value of <Latex expression=""y"" /> is six less than the value of <Latex expression=""x"" />""?</Text></>"	"{""<><Text><Latex expression=\""x = y - 6\"" /></Text>{/*switched x and y*/}</>"",""<><Text><Latex expression=\""y = x - 6\"" /></Text>{/* correct response */}</>"",""<><Text><Latex expression=\""y = 6 - x\"" /></Text>{/*read it as x less than 6*/}</>"",""<><Text><Latex expression=\""y = x + 6\"" /></Text>{/*found the sum instead of the difference*/}</>""}"
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	89a95e37-5939-4ec0-8a4f-ef51a9b84b20	True	Coordinate-plane work (plotting points, graphing linear relationships) needs understanding of variables x, y and coefficients. Question checks prerequisite skill: interpreting an algebraic term like 5y, before objectives e.g., “graph relationships from tables” or “plot points (x,y).”	"<> {/*variablesAU */}<Text>Using the key below, which of the following options represents <Latex expression=""5 y"" /> apples?</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.4.svg?versionId=u2crB.UR4aDTym1A.S3qW5xQzyeUmneq\"" width={116} height={116} accessibilityDescription=\""5 grey boxes.\"" />{/*identified the wrong symbol to represent y apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.5.svg?versionId=.ZZm140YG8Y4lB.msp8u3_zRjGtCU_Ff\"" width={116} height={116} accessibilityDescription=\""1 grey box and 5 apples\"" />{/*it combines a symbol for x apples and 5 individual apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.6.svg?versionId=8iWQ6M8.fVB9aNOovarUHudLTBLZDGZO\"" width={116} height={116} accessibilityDescription=\""5 blue boxes.\"" />{/*correct response*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.7.svg?versionId=cah91J_nD2WBjxHAA1tb51_UdaJ46lYg\"" width={116} height={116} accessibilityDescription=\"" One blue box and 5 apples.\""/>{/*it combines a symbol for y apples and 5 individual apples*/}</>""}"
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	eb25b285-3256-4168-898c-a71fcd729934	True	For subtopic 10.03 Graphs of linear relationships, students must plot points generated by rules like y = 3x; this requires recognising constant–variable products. The item checks the prerequisite skill of translating repeated groups into the algebraic form 4x.	"<> {/* variablesAU */}<Text>A single box contains <Latex expression=""x"" /> apples.</Text><Text>How many apples does the image represent?</Text><Image path=""/diagnostic-questions/ACMNA175.8.svg?versionId=fEZqzPLfOgzgR.CfD4PY0gWDgEqATr3b"" width={116} height={116} accessibilityDescription=""4 boxes."" /></>"	"{""<><Text><Latex expression=\""x + 4\"" /></Text>{/*added 4 and x instead of multiplying*/}</>"",""<><Text><Latex expression=\""4 x\"" /></Text>{/*correct response*/}</>"",""<><Text><Latex expression=\""4\"" /></Text>{/*forgot to represent the boxes with x*/}</>"",""<><Text><Latex expression=\""x\"" /></Text>{/*did not understand that each box was represented by 1 x*/}</>""}"
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	65fe22b0-4d48-4ff0-83c0-f9c67ed228fc	True	Number plane topic – to ‘find the distance between two points’ or evaluate linear formulas, students must substitute coordinate values into algebraic expressions; this item checks that basic substitution-and-evaluation skill.	"<> {/* subAlgebraicExpressionsAU */}<Text>Find the value of <Latex expression=""m + n"" /> if <Latex expression=""m"" /> is <Latex expression=""7"" /> and <Latex expression=""n"" /> is <Latex expression=""12"" />.</Text></>"	{}
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	86e3b6cd-e0ce-4964-bad0-08737758a6af	False	Question directly assesses writing coordinates, which is itself an upcoming learning objective, not a prerequisite skill.	"<>{/* writeIntegerCoordinatesAU */}<Text>What are the coordinates of the plotted point?</Text><CartesianPlane width={260} height={260} xAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""x""}} yAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""y""}}><Point x={-1} y={4} /></CartesianPlane></>"	{}
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	bed84808-99b4-497e-88e9-152ef522b24e	True	Number-plane topic: before students plot or measure distances they must add/subtract to x- and y-coordinates. This item checks that prerequisite skill—updating coordinates after a horizontal/vertical move—supporting LOs such as plotting points and finding distances.	"<>{/* locateIntegerCoordinatesAU */}<Text>Find the coordinates of the point that is <Latex expression=""4"" /> units to the right and <Latex expression=""5"" /> units below the point <Latex expression=""\left( - 3 ,  - 3 \right)"" />.</Text></>"	{}
+1234	23055	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	f26f0347-3500-43d2-96d1-73285eb9f260	True	Number-plane work (e.g. graphing y = 2x + 3 or plotting ordered pairs) needs understanding of algebraic expressions; LO: ‘graph relationships from tables’ assumes students can parse 2y+3 as 2 lots of y plus 3, the prerequisite tested here.	"<> {/*variablesAU */}<Text>Using the key below, which of the following options represents <Latex expression=""2 y + 3"" /> apples?</Text><Image path=""/diagnostic-questions/ACMNA175.1.svg?versionId=sW4Cuh50kfAr.5duOtUDdUtURd5pKejk"" width={260} height={160} accessibilityDescription=""A figure titled Key with a picture of two different colored boxes. One grey box contains x apples. One blue box contains y apples."" /></>"	"{""<><Image path=\""/diagnostic-questions/ACMNA175.9.svg?versionId=yYZW6AcTeCBR_Pk85na1vLNQeaHRJIuD\"" width={116} height={116} accessibilityDescription=\""2 grey boxes and 3 apples. \"" />{/*identified the wrong symbol to represent y apples*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.10.svg?versionId=r6A6pgyMzW196nG03jn6sTogwOsz7Dzg\"" width={116} height={116} accessibilityDescription=\""2 blue boxes and 3 apples. \"" />{/* correct response*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.11.svg?versionId=3Gzn7CGpANnh2QSE7KDjinRozmFpETgU\"" width={116} height={116} accessibilityDescription=\""3 grey boxes and 2 apples. \"" />{/*identified the wrong symbol to represent y apples and got 2 and 3 the wrong way around*/}</>"",""<><Image path=\""/diagnostic-questions/ACMNA175.12.svg?versionId=NOj.8fWkybNch.iHeFNZ5DoRAhvMXT7h\"" width={116} height={116} accessibilityDescription=\""3 blue boxes and 2 apples. \"" />{/* got 2 and 3 the wrong way around*/}</>""}"
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	78b7a6dc-c952-41d2-9d79-ea448a73b631	False	Determining coordinates of a plotted point is itself a learning objective of the upcoming Number Plane topic, not a prior foundational skill.	"<>
+  {/*  writeIntegerCoordinatesAU */}
+  <Text>What are the coordinates of the plotted point?</Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -2, max: 9, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: -5, max: 5, interval: 1, intervalSubdivisions: 1 }}
+  >
+    <Point x={7} y={1} />
+  </CartesianPlane>
+</>"	{}
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	9282d40d-cf50-49ea-abaf-d6e79a1ee413	False	Question assesses writing/identifying coordinates— an explicit upcoming objective, not a prerequisite skill only.	"<>{/* problemCoordinatesAU */}<Text>This graph shows three connected points that make up part of a rectangle:</Text><CartesianPlane width={260} height={260} xAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""x""}} yAxis={{min: -3, max: 5, interval: 1, intervalSubdivisions: 1, label: ""y""}}><Point x={-1} y={0} /><Point x={3} y={2} /><Point x={2} y={4} /><LineSegment p1={[-1, 0]} p2={[3, 2]} color=""pickledBluewood""/><LineSegment p1={[2, 4]} p2={[3, 2]} color=""pickledBluewood""/></CartesianPlane><Text>What are the coordinates of the fourth point?</Text></>"	"{""<><Latex expression=\""\\left(-1,2\\right)\"" />{/* Incorrectly visualised rectangle */}</>"",""<><Latex expression=\""\\left(-2,1\\right)\"" />{/* Incorrectly visualised rectangle */}</>"",""<><Latex expression=\""\\left(2,-2\\right)\"" />{/* Signs of coordinates mixed up */}</>"",""<><Latex expression=\""\\left(-2,2\\right)\"" />{/* Correct response */}</>""}"
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	d1bce513-5c9e-485f-a72f-ef88969f69d7	True	Number plane subtopic 10.01/10.02 need plotting points & finding distances; LO: “plot points on the number plane and write their coordinates.” Question checks prerequisite skill of updating coordinates after a horizontal shift, ensuring students grasp basic coordinate changes.	"<>
+  {/* writeIntegerCoordinatesAU */}
+  <Text>
+    Write the coordinates of the point that is <Latex expression=""5"" /> units to
+    the right of <Latex expression=""\left( - 1 ,  - 2 \right)"" />.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -5,
+      max: 5,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 1,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'x',
+    }}
+    yAxis={{
+      min: -5,
+      max: 5,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 1,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'y',
+    }}
+  >
+    <Point x={-1} y={-2} />
+  </CartesianPlane>
+</>"	{}
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	20fed2d6-a647-418c-93de-0ce2792e2c3e	False	Item asks to identify correct plotting of (−3,4), which is the same skill (‘identify/plot coordinates’) taught in the upcoming Number-plane topic, so it assesses the objective itself, not prior prerequisite knowledge.	"<>{/* locateIntegerCoordinatesAU */}<Text>Choose the coordinate plane that has the point <Latex expression=""\left( - 3 ,  4\right)"" /> plotted on it.</Text></>"	"{""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={3} y={4} /></CartesianPlane>{/* Incorrect x-coordinate */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={4} /></CartesianPlane>{/* Correct response */}</>"",""<><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""x\"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: \""\"", numberFormat: \""decimal\"", label: \""y\"", }} ><Point x={-3} y={-4} /></CartesianPlane>{/* Incorrect y-coordinate */}</>""}"
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	43cdf7e4-d349-4296-85c5-aa3e2d97f932	False	Question assesses writing coordinates with negative y-values—exactly the upcoming objectives (plot/identify coordinates, negative coordinates). It is not prior knowledge but the skill to be taught, so not suitable as a readiness check.	"<>
+  {/* writeIntegerCoordinatesAU */}
+  <Text>
+    What are the coordinates of the point that is <Latex expression=""4"" /> units
+    below the origin?
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -6,
+      max: 6,
+      interval: 1,
+      intervalSubdivisions: 1,
+      label: 'x',
+    }}
+    yAxis={{
+      min: -6,
+      max: 6,
+      interval: 1,
+      intervalSubdivisions: 1,
+      label: 'y',
+    }}
+  >
+    <Point x={0} y={0} />
+  </CartesianPlane>
+</>"	{}
+1234	23055	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	2	53eb3801-8080-4ec4-a6cf-a278022b33c0	False	Item directly tests identifying a point’s y-coordinate, which is an explicit learning objective (‘identify and plot coordinates’) of the forthcoming Number Plane topic, so it does not serve as a separate prerequisite readiness check.	"<>
+  {/* locateIntegerCoordinatesAU */}
+  <Text>
+    How many units above the <Latex expression=""x"" />
+    -axis is the point <Latex expression=""\left(4, 5\right)"" /> located?
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+  ></CartesianPlane>
+</>"	{}

@@ -1,0 +1,4 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1235	23065	LanternOutcome-26830	AC9M4ST01	Tables, column graphs, picture graphs	2	False	Graphing data not needed for time conversion or time-zone calculations
+1235	23065	LanternOutcome-26869	AC9M6M03	Timetables	1	False	Timetable interpretation already uses calculating time differences; it is on/above target level, not foundational prerequisite.
+1235	23065	LanternOutcome-26847	AC9M5M03	12 and 24-hour time notation	2	True	Accurate time-difference and time-zone work assumes consistent 24-hour representation; converting 12↔24-hour formats is thus fundamental to forthcoming objectives.

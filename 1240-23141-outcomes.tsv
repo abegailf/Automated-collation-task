@@ -1,0 +1,9 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23141	LanternOutcome-26925	AC9M9N01	Rational and irrational numbers	1	False	Classifying numbers as rational/irrational isn’t needed to apply index laws or scientific notation operations.
+1240	23141	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	2	False	Exploring parameters of linear relations is unrelated to index laws or scientific notation; not a fundamental prerequisite for simplifying expressions with indices.
+1240	23141	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	1	True	Simplifying index-law expressions requires fluency with basic algebraic manipulation, including expanding, factoring and rearranging using fundamental properties; thus this outcome directly underpins the objectives.
+1240	23141	LanternOutcome-26904	AC9M8N02	Exponent laws with positive exponents	1	True	Mastery of basic positive exponent laws underpins division, multiplication, zero/negative indices and scientific notation tasks in the objectives.
+1240	23141	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	2	True	Index laws and scientific notation require confident addition, subtraction, multiplication, division of integers/rationals for coefficients and exponent calculations.
+1240	23141	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	True	Recognising place value as powers of 10 underpins understanding of exponents and scientific notation, a core concept required for index laws and related objectives.
+1240	23141	LanternOutcome-26878	AC9M7N02	Write numbers as products of powers of primes	2	False	Prime factorisation not needed for applying index laws or scientific notation; only general exponent understanding is required.
+1240	23141	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	False	Square roots aren’t required to apply index laws or scientific notation; only basic exponent meaning is needed.

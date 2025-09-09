@@ -1,0 +1,84 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	a9f0ef1d-df02-45fa-b781-02c6f876e17c	False	Directly tests multiplying decimals by powers of ten, which is an upcoming learning objective, not a prerequisite skill.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What is <Latex expression=""0.5 \times 100"" />?</Text></>"	{}
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	f02689b1-1a16-4618-a9a3-4fd19ee3930c	False	Question tests core objective (multiplying decimals by powers of ten), not a prerequisite skill.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What is <Latex expression=""0.0052 \times 1000"" />?</Text></>"	{}
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	d0997296-9ab6-462b-a4ac-aefe42f86918	False	Directly tests dividing by powers of ten, which is itself an upcoming learning objective, not prior prerequisite skill.	"<Text>{/* divideDecimalPowerOfTenAU */}Which one of the following is equal to <Latex expression=""0.029"" />?</Text>"	"{""<Text><Latex expression=\""2.9\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""29\\div 10\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""2.9\\div 10\\div 10\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""29\\div 10\\div 10\\div 10\"" />{/* Correct response */}</Text>""}"
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	28a3d2c7-16e9-4f25-87fd-3ce29834f00b	False	Item tests objective multiplying decimals by powers of ten, which is part of upcoming topic, not prior foundational skill.	"<Text>{/* multiplyDecimalPowerOfTenAU */}Which one of the following is equal to <Latex expression=""370"" />?</Text>"	"{""<Text><Latex expression=\""0.037\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.037\\times 10\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.37\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.37\\times 10\\times 10\\times 10\"" />{/* Correct response */}</Text>""}"
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	7c6ad4b7-8754-46af-bc06-661b5e85bbb3	False	This item directly tests the forthcoming objective “multiply and divide decimals by powers of ten,” so it assesses the new content rather than prerequisite knowledge and is therefore not suitable as a readiness check.	"<>{/* divideDecimalPowerOfTenAU */}<Text>What is <Latex expression=""4.7 \div 1000"" />?</Text></>"	{}
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	1b65dc40-00b7-4a6e-8b65-22ed051f9126	False	It directly assesses multiplying decimals by powers of ten, which is an explicit learning objective of 5.01, not a prerequisite skill.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What number goes in the box? <Latex displayMode expression=""0.838 \times ⬚ = 83.8"" /></Text></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	435ddbfa-177a-493e-9f1b-ce591f19a803	True	Subtopic 5.03 Convert fractions/decimals requires ‘convert decimals to fractions … and simplify’. Simplifying 40/30 checks the prerequisite skill of reducing fractions to lowest terms, essential before meeting the learning objective of converting between fractions and decimals.	"<> {/* simplifyFractionsAU */}<Text>Fully simplify the fraction <Latex expression=""\dfrac{40}{30}"" />.</Text></>"	{}
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	1b788ffa-1f81-4ff2-a904-9cc15f69cea6	False	Directly tests the upcoming objective of multiplying decimals by powers of ten, not a prerequisite skill.	"<Text>{/* multiplyDecimalPowerOfTenAU */}What is <Latex expression=""0.5\times 10"" />?</Text>"	{}
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	2b555f8c-0078-4805-82c3-c43e4e7b31b7	False	Directly tests dividing by powers of ten, which is an upcoming learning objective (5.01), not a prerequisite skill.	"<>
+  {/* divideDecimalPowerOfTenAU */}
+  <Text>
+    What number goes in the box?{' '}
+    <Latex displayMode expression=""90 \div ⬚ = 0.09"" />
+  </Text>
+</>"	[]
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	8df05d28-6d6b-4052-91e5-8eacb6b63e4c	False	Converting a fraction to a decimal is itself one of the upcoming learning objectives, so the item probes new content, not prerequisite knowledge.	"<>{/* convertFracDecPercentsAU */}<Text>Enter the fraction <Latex expression=""\dfrac{3}{15}"" /> as a decimal.</Text></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	d533737c-cc4d-4c14-bb2d-8fc958c24c90	True	Subtopic 5.03 Convert between fractions and decimals; LO: convert fractions to decimals. Finding the percent of shaded squares requires forming an equivalent representation of 7/20 (e.g., 35/100), a prerequisite skill in rational-number equivalence before decimal conversion.	"<>{/* convertFracDecPercentsAU */} <Text>What percentage of the squares are shaded?</Text> <Image path=""/worksheet-249193/03d93936-f46a-4632-8d85-c859165ff7e7.svg?versionId=4f7uig_LT9DbF2wUtUhOmTTZ_v0p9d3c"" width={260} height={260} accessibilityDescription=""A set of 4 rows of 5 squares. 7 squares are shaded. "" /></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	7c69da0d-5d53-4e36-85c5-16e1353ff89d	False	Question directly involves converting a fraction to decimal/percent, overlapping the new objectives rather than checking prior skills.	"<>{/* convertFracDecPercentsAU */}<Text>Enter <Latex expression=""2\dfrac{3}{5}"" /> as a percentage.</Text></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	03e4034e-fc51-48cb-81a1-d5a315fa9dde	False	Converting 0.857 to a percentage requires multiplying a decimal by 100—a skill that is itself an upcoming objective (multiplying decimals by powers of ten), not a prerequisite concept that should be checked beforehand.	"<>{/* convertFracDecPercentsAU */}<Text>Enter <Latex expression=""0.857"" /> as a percentage.</Text></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	6e10abd9-7405-4428-bebd-caea971edb79	True	Subtopic 5.03 Convert between fractions and decimals; LO: convert fractions ⇄ decimals. Converting 275 % to decimals and fractions demands the prerequisite skill of interpreting percent as parts-per-hundred and using place-value to form equivalent decimals/fractions.	"<>{/* convertFracDecPercentsAU */}<Text>Select the three options that are equal to <Latex expression=""275\%"" />.</Text></>"	"{""<Latex expression=\""2\\dfrac{3}{4}\"" />"",""<Latex expression=\""27\\dfrac{1}{2}\"" />"",""<Latex expression=\""\\dfrac{11}{4}\"" />"",""<Latex expression=\""\\dfrac{55}{2}\"" />"",""<Latex expression=\""2.75\"" />"",""<Latex expression=\""0.275\"" />""}"
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	603fb5e8-e8c5-4099-af34-1e1adf765266	True	Decimals 5.01/5.03: to compare decimals or convert fractions to decimals, students must already compare magnitudes of fractions and mixed numbers. This item checks that foundational rational-number comparison skill.	<> {/* compareFractionsAU */}<Text>Which number is the biggest?</Text></>	"{""<Text><Latex expression=\""1\\dfrac{1}{3}\"" />{/* Correct response*/}</Text>"",""<Text><Latex expression=\""\\dfrac{2}{3}\"" />{/* A student who chooses this option may not understand mixed numbers */}</Text>"",""<Text><Latex expression=\""\\dfrac{9}{10}\"" />{/* A student who chooses this option may not understand mixed numbers */}</Text>""}"
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	fad30d26-622d-403d-bd2c-549206f63ed0	True	Decimals/place-value subtopic; objective: recognise place value of digits in decimal numbers. Skill checked: writing whole numbers in expanded form with powers of ten, a fundamental place-value prerequisite needed before extending concept to decimal digits.	"<>
+  <Text>
+    Which of the following is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""506"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Text>Five hundred and six</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^1 + 0 \\times 10 + 6 \\times 1\"" />
+  {/* Thinks that 10^1 is 100 */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 0 \\times 10 + 6 \\times 1\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 6 \\times 10\"" />
+  {/* Mistakenly places the 6 in the tens place rather than correctly assigning it to the ones place. */}
+</>""}"
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	a8972ee9-9475-4eef-9b26-af81ecbc02bb	True	Subtopic 5.01 Decimals and place value: recognising decimal digit place value requires prior ability to expand whole numbers (e.g., 4×10+7). Question tests this foundational place-value skill, supporting objectives like comparing decimals and identifying digit value.	"<>
+  <Text>
+    What is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""47"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""4 \\times 10 + 7\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>Forty seven</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""4+7\"" />
+  {/* Incorrectly simplifies expanded notation as just adding the digits without considering their place values. */}
+</>"",""<>
+  <Latex expression=\""4 \\times 1 + 7 \\times 10\"" />
+  {/* Mixes up the place values of the digits. */}
+</>""}"
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	1e541030-dc79-4ca5-8f23-b6ad50d6c8a3	True	Decimals 5.03 (convert fractions↔decimals) needs students to turn 0.55 into 55⁄100 and simplify. Converting 55 % to 11⁄20 checks the prerequisite skills of expressing numbers over 100 and simplifying equivalent fractions.	"<>{/* convertFracDecPercentsAU */}<Text>Enter <Latex expression=""55\%"" /> as a fraction in its simplest form.</Text></>"	{}
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	5ba6c3b3-84e4-471d-bdb2-88c2f0a69ac8	False	Converting a percentage to a decimal requires dividing by 100—a process the unit itself will teach under multiplying/dividing by powers of ten—so the item assesses the target skill, not prior foundational knowledge.	"<>{/* convertFracDecPercentsAU */}<Text>Enter <Latex expression=""54.2\%"" /> as a decimal.</Text></>"	{}
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	c1d2fb2f-6bf2-442b-93e9-3a4ea37e83ec	True	Decimals topic 5.01 needs students to “recognise the place value of digits in decimal numbers”. Converting 4×10^2+2×10+5 to 425 checks prior whole-number place-value knowledge (reading expanded notation with powers of 10), a fundamental prerequisite.	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""4 \times 10^2 + 2 \times 10 + 5"" /></>"	{}
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	6b3e6849-42a6-49e5-89f1-1aaec3141755	True	For 5.01 Decimals and place value – LO: recognise the place value of digits in decimal numbers – students must already interpret powers-of-10 place values in whole numbers. Expanded notation of 23 041 checks that prerequisite place-value skill.	"<>
+  <Text>
+    Which is the correct expanded notation for the number{' '}
+    <Latex expression=""23,041"" /> using place value and powers of{' '}
+    <LatexTextAtom expression=""10"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""23 \\times 10^3 + 41\"" />
+  {/* Misunderstanding that expanded notation requires breaking down each digit based on its place value. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^3 + 30 \\times 10^2 + 4 \\times 10 + 1\"" />
+  {/* Wrote 30x10^2 instead of expanding it into 3 x 10^3 */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^2 + 4 \\times 10^1 + 1 \\times 10^0\"" />
+  {/* Misplaces the 3 in the hundreds place rather than the thousands place. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^3 + 0 \\times 10^2 + 4 \\times 10 + 1 \\times 1\"" />
+  {/*Correct answer*/}
+</>""}"
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	c3b2b8e7-bad9-4a68-827f-f323ae433cc6	False	Identifying the largest of several fractions assesses fraction‐comparison, which is not required for understanding decimal place value, performing decimal operations, or converting between decimals and fractions using place-value or division methods.	<> {/* compareFractionsAU */}<Text>Which fraction is the largest?</Text></>	"{""<Text><Latex expression=\""\\dfrac{6}{7}\"" />{/* Correct response*/}</Text>"",""<Text><Latex expression=\""\\dfrac{2}{3}\"" />{/* A student may choose this option as it has a difference of one between the numerator and denominator like the correct answer.*/}</Text>"",""<Text><Latex expression=\""\\dfrac{6}{9}\"" />{/* A student may choose this option as it has the same numerator as the answer but a larger denominator.*/}</Text>"",""<Text><Latex expression=\""\\dfrac{7}{10}\"" />{/* A student may choose this option as it has the largest denominator.*/}</Text>""}"
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	23bc1fff-69e3-452b-b562-71bb6c17c1fb	True	Decimals & place value (LO: recognise place value of digits in decimal numbers) relies on solid whole-number place value. Converting 1×10^3+8×10+6 to 1086 tests the prerequisite skill of interpreting expanded notation with powers of 10.	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""1 \times 10^3 + 8 \times 10 + 6 \times 1"" /></>"	{}

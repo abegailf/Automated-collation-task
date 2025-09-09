@@ -1,0 +1,10 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23050	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	1	True	Scaling by powers of 10 underpins most listed decimal operations, especially multiplying/dividing decimals and estimating answers.
+1234	23050	LanternOutcome-26864	AC9M6A01	Create and describe rational number patterns	2	False	Pattern recognition with rationals isn’t essential for decimal place-value, operations or conversions prerequisites.
+1234	23050	LanternOutcome-26859	AC9M6N04	Add and subtract decimals	2	False	Outcome matches target objectives, not prior knowledge; tests current topic, not prerequisite readiness.
+1234	23050	LanternOutcome-26860	AC9M6N05	Add and subtract using equivalent fractions	2	False	Fraction addition skills not essential for decimal operations; only limited link via conversion, not foundational for listed objectives.
+1234	23050	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	2	False	Finding fractions/percentages of quantities is application skill, not foundational to learning decimal operations algorithms and place-value concepts listed.
+1234	23050	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	2	False	Probability concepts apply decimals; not required foundation for decimal operations and place-value skills in current objectives.
+1234	23050	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	1	True	Equivalence and number-line placement of rational numbers underpin decimal–fraction conversion, comparison, and magnitude sense needed for operations, rounding, estimation and problem solving with decimals.
+1234	23050	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	2	True	Place-value fluency with whole numbers underpins decimal place value, essential for comparison, rounding, and operations with decimals.
+1234	23050	LanternOutcome-26863	AC9M6N08	Estimate, approximate and round rational numbers	1	False	Estimation and rounding are target skills within the unit, not foundational for learning decimal operations; readiness hinges more on place-value understanding and basic arithmetic.

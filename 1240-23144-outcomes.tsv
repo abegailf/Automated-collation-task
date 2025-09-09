@@ -1,0 +1,7 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	True	Basic expansion, factorisation and rearrangement skills underpin all quadratic manipulation, graphing and solving tasks.
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	True	Quadratic solving and interpreting factors require setting each factor to zero, i.e., solving simple one-variable linear equations; thus mastery of those is foundational.
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	True	Reading and interpreting function graphs underpins identifying features, solutions, and translations of quadratics; essential groundwork before specific quadratic graph skills are taught.
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	True	Understanding how changing parameters affects a formula underpins grasping h,k in (x−h)^2+k and other quadratic transformations, foundational to translation and graphing objectives.
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	True	Coordinate-graphing and algebraic solving with linear equations underpin plotting, interpreting, and factor-based solving of quadratics; essential prior skill.
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	True	Knowing how parameters change linear graphs underpins graphing skills and distinguishing linear vs quadratic relations, foundational for studying quadratic equations and their transformations.

@@ -1,0 +1,156 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	a8f7e55c-ca5e-41f0-9d3d-065b8a45173a	True	Circles – LO: rewrite a circle’s equation via completing the square. Prerequisite: algebraic manipulation/solving quadratics; question checks solving 4x²–32x+60=0, confirming competency with quadratic equations before circle work.	"<> {/* quadEqComplSquareAU */}<Text>Solve <Latex expression=""4 x^{2} -  32 x + 60 = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution as an equation, separated by a comma.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	83bb9a03-bb15-4ee3-8fb0-75b7b24e45ed	False	Determining a parabola’s concavity is unrelated to centre–radius form or translating circle equations; it doesn’t check a foundational skill needed for analysing or graphing circles.	"<>{/*featuresGraphQuadraticAU*/}<Text>Consider the parabola described by the function <Latex expression=""y =  -  \dfrac{1}{3} \left(x - 2\right)^{2}  + 2"" /></Text><Text>Is the parabola concave up or down?</Text></>"	"{""<Text>Concave up</Text>"",""<Text>Concave down</Text>"",""<Text>Not enough information to say</Text>""}"
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	bbd69d33-9b2f-48eb-a947-a21f1cade104	True	Circles-at-origin topic: to graph a circle or find its radius (LO: identify radius, graph circle), students must isolate x² = r² and extract ±√. Item tests that prerequisite skill of solving monic quadratic x² = k.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""x^{2} - 10 = 15"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	135cc3b9-c177-45ff-8589-2faf8d19d8b0	True	Circles topic (e.g., 7.01 identify radius, 7.03 rewrite equation in standard form) requires solving equations like x²+y²=r²; this item checks prerequisite algebra skill of isolating k² and taking square roots to solve a quadratic.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""81 k^{2} + 8 = 24"" /> for <Latex expression=""k"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	69b0447b-78f7-495c-849c-9b480ee8142f	True	For 7.01 Circles, objectives like “graph circles centred at the origin” require plotting key points on axes. Finding a y-intercept tests the prerequisite coordinate-graph skill of evaluating an equation at x = 0, essential before graphing circles.	"<>{/*yInterceptParabolaAU */}<Text>Determine the  <Latex expression=""y"" />-intercept of the graph of the quadratic equation: <Latex expression=""y =  x^{2} +7x + 2"" />.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	d27f9b5d-e4c0-427f-9e48-e49cc100a83e	False	Factoring/solving monic quadratics is not essential for graphing circles, identifying centres, or completing squares; it tests zero-product property rather than prerequisite skills specific to circle equations.	"<> {/* quadEqFactoringAU */}<Text>Solve <Latex expression=""\left(x - 6\right) \left(x + 7\right) = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	7887c274-ea5c-45d5-bf6e-78d7d3442b5b	True	Circles/7.03 require rewriting general circle equations (LO: complete the square to standard form). This demands isolating squared terms and solving quadratics; (2−x)^2=81 checks that prerequisite algebraic skill.	"<> {/* simpleQuadraticEquationsAU*/}<Text>Solve <Latex expression=""\left(2 - x\right)^{2} = 81"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	90e05c5b-98bc-4bd1-95f9-ff618ed3ba8b	True	Circles/7.03 Transform circle equations LO: “rewrite a given equation of a circle in its standard form.” Skill checked: solving a perfect-square quadratic (ax+b)^2=0, fundamental to manipulating (x−h)^2 and (y−k)^2 in circle equations.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""\left( 10 x - 9\right)^{2} = 0"" /> for <Latex expression=""x"" />.</Text></>"	{}
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	4d4f8de9-fad3-4279-bf92-9dba0f0fa2c1	True	For subtopic “Translations of circles” (objective: identify changes in a circle’s equation after translation), students must already interpret how parameters alter a graph. This item checks that prerequisite skill: recognising reflection, vertical stretch/compression, and vertical shift in y = f(x).	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> is transformed to{' '}
+    <Latex expression=""{y=-2x^{2}+1}"" />.
+  </Text>
+  <Text>What is the effect of the transformations?</Text>
+</>"	"{""<Text>
+  A reflection in the horizontal axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/* Correct answer */}
+</Text>"",""<Text>
+  A reflection in the horizontal axis, vertical compression by{' '}
+  <Latex expression=\""2\"" />, and shift down <Latex expression=\""1\"" /> unit.
+  {/*Incorrect compression and direction of shift. */}
+</Text>"",""<Text>
+  A reflection in the vertical axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/*Incorrect reflection axis. */}
+</Text>"",""<Text>
+  A vertical stretch by <Latex expression=\""2\"" />, no reflection, and shift up{' '}
+  <Latex expression=\""1\"" /> unit.
+  {/*Misses the reflection entirely. */}
+</Text>""}"
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	fb6e7cb5-3bd8-4708-beea-4aac26c4ea2f	False	Knowledge of vertical stretch/compression of a quadratic is not needed to analyse or graph circle equations; circle objectives require distance formula, completing square, and coordinate geometry not parabola‐shape changes.	"<>
+  <Text>
+    Select the equation of the graph that is narrower than{' '}
+    <Latex expression=""{y=x^{2}}"" />.
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""{y=-x^{2}}\"" />
+  {/*A reflection does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=x^{2}-1}\"" />
+  {/*A translation does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=\\frac{1}{2}x^{2}}\"" />
+  {/*½ is a compression, which makes the graph wider */}
+</>"",""<>
+  <Latex expression=\""{y=3x^{2}}\"" />
+  {/* Correct answer */}
+</>""}"
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	6e21a7fa-b623-4bee-8b3b-5ec8965b5631	False	Quadratic-formula solving isn’t needed to graph circles, find centres/radii, or complete the square for x²+y²+Dx+Ey+F=0; thus it doesn’t test a foundational prerequisite for the listed circle objectives.	"<> {/* quadEqQuadFormulaAU*/}<Text>Solve <Latex expression=""4 x^{2} -  13 x + 2 = 0"" /> for <Latex expression=""x"" />.</Text></>"	"{""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/* Forgot to take the negative of -13 */}</Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/*Forgot to take the negative of -13 and forgot to multiply 2 by 4 in the denominator*/} </Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/*correct response */}</Text>"",""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/* Forgot to multiply 2 by 4 in the denominator */}</Text>""}"
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	e31e6dad-b4ff-4e25-8319-72f22e0065e7	True	Subtopic 7.02 Translations of circles: LO ‘identify the changes in the equation of a circle due to its translation’. Question checks prerequisite skill of interpreting horizontal/vertical shifts in an equation from its graph, fundamental for that LO.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> was transformed to the graph
+    shown.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 2,
+      unit: '',
+      numberFormat: 'improperFraction',
+      label: 'x',
+    }}
+    yAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 4,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'y',
+    }}
+  >
+    <FunctionPlot f={(x) => (x - 4) ** 2 + 2} />
+  </CartesianPlane>
+  <Text>Select the equation of the transformed graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=(x-4)^{2}+2}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=(x+4)^{2}+2}\"" />
+  {/*Incorrect direction of horizontal shift, (x+4) should be (x-4)*/}
+</>"",""<>
+  <Latex expression=\""{y=(x-2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged.*/}
+</>"",""<>
+  <Latex expression=\""{y=(x+2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged. And incorrect direction of horizontal shift*/}
+</>""}"
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	87d22029-acc6-4314-bfb6-311783832c98	True	Tests recognition of vertical translation in function equations, a prerequisite skill for 7.02 Translations of circles (LO: identify changes in the equation of a circle due to its translation). Students must link graph shifts to algebraic form.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{3}}"" /> is shifted up{' '}
+    <Latex expression=""3"" /> units.
+  </Text>
+  <Text>Select the equation of the new graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=3x^{3}}\"" />
+  {/*They confused \""shift up\"" with multiplying by 3 */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}+3}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}-3}\"" />
+  {/*They shifted the graph down instead of up */}
+</>"",""<>
+  <Latex expression=\""{y=(x+3)^{3}}\"" />
+  {/*They shifted the graph left instead of up */}
+</>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	dd6e8de8-63f7-4e2a-a71c-ce7680a11ade	False	Solving a rational linear equation isn’t fundamental for graphing circles, identifying their equations, or completing the square; circle work mainly needs basic algebra and quadratic manipulation, not variable denominators.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x + 5}{x + 2} = \dfrac{x + 8}{x + 6}"" /></Text></>"	{}
+1250	23365	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	4b3c5dcb-f25a-4e0a-a3df-57ee15e55970	True	Subtopic 7.03 Transform circle equations needs completing-square manipulation of quadratic terms (objective: rewrite a circle equation in standard form). Solving 17x²=3x checks prerequisite algebra: rearranging, factoring, and solving a quadratic.	"<>
+  {' '}
+  {/* simpleQuadraticEquationsAU */}
+  <Text>
+    Solve <Latex expression=""17 x^{2} =  3 x"" /> for <Latex expression=""x"" />.
+  </Text>
+  <Text>Enter each solution as an equation, separated by a comma.</Text>
+</>"	[]
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	9b4e9015-8244-4110-8390-845607f9731d	False	Slope of linear equation is not needed for graphing or analyzing circle equations; objectives involve radius, center, standard form, not gradients.	"<>{/* gradientLineAU */}<Text>What is the gradient of the line with equation <Latex expression=""y =  -  7 x  + 5"" />?</Text></>"	"{""<Text><Latex expression=\""-7\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""7\"" />{/* Misunderstands the negative belongs with the gradient */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Confuses the y intercept with the gradient */}</Text>"",""<Text><Latex expression=\""-5\"" />{/* Distractor value */}</Text>""}"
+1250	23365	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	6835a4c8-f2cf-45fd-a095-db2b2fe544a0	True	Circles topic 7.01/7.02 needs students to relate parameters h,k,r in (x–h)^2+(y–k)^2=r^2 to centre and radius. Question checks prerequisite skill: recognising how altering a coefficient changes a graph, linking algebraic parameters to graphical features.	"<>
+  <Text>
+    What is the effect of changing <Latex expression=""a"" /> in the linear
+    function <Latex expression=""{y=ax+b}"" /> when{' '}
+    <Latex expression=""{a\gt 1}"" />?
+  </Text>
+</>"	"{""<Text>Vertical compression{/*This occurs when 0 < a < 1 */}</Text>"",""<Text>Vertical enlargement{/* Correct answer */}</Text>"",""<Text>
+  Horizontal translation
+  {/*This is not related to changing a */}
+</Text>"",""<Text>Reflection in the vertical axis{/*This is when a<0 */}</Text>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	1e052ae3-4c8c-4508-a943-b7946c4ae007	True	Topic Circles (equations); LO: rewrite/identify circle equations, complete the square. Prerequisite skill: algebraic manipulation—isolating x when fractions are involved and working with inequalities—needed to rearrange and interpret circle equations.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x + 9}{8} \geq 9"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\geq  63\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\geq  \\dfrac{63}{8}\"" />{/*Subtracted 9/8 at the start to isolate x*/}</Text>"",""<Text><Latex expression=\""x \\geq  -\\dfrac{63}{8}\"" />{/*Divided the RHS by 8, instead of multiplying*/}</Text>"",""<Text><Latex expression=\""x \\geq  8\"" />{/*Subtracted 8 from the RHS, instead of multiplying*/}</Text>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	7b56e2f1-6ee5-47b5-824b-4bfae0bc7cdb	False	Linear inequality solving is not required to identify or manipulate circle equations; circle objectives involve substitution, distance, and completing squares, not solving one-variable inequalities.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x}{9} - \dfrac{x}{7} < 0"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\lt  0\"" />{/*Didn't cross multiply, getting the sign wrong*/}</Text>"",""<Text><Latex expression=\""x \\gt  0\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\lt  63\"" />{/*Multiplied 9 and 7 on both sides*/}</Text>"",""<Text><Latex expression=\""x \\gt  63\"" />{/*Multiplied 9 and 7 on both sides and got the sign wrong*/}</Text>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	fa51c122-318a-4a25-8d8e-2b13d62f0eff	True	Circles – writing and analysing x^2+y^2=r^2 or (x−h)^2+(y−k)^2=r^2 requires rearranging terms; prerequisite is fluency solving linear equations like 5x−3=−4x+33 to isolate variables, supporting LO: identify/graph circle equations.	"<>{/* linEqnBothSidesAU */}<Text>Solve the equation <LatexTextAtom expression=""5 x - 3 =  -  4 x  + 33"" text="".""/></Text></>"	{}
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	b137daa2-c077-426f-b1e4-fd8f2bd597f6	False	Direct proportion in tables (linear) is not foundational for analysing, graphing, or writing circle equations; circle work needs distance formula and quadratic manipulation, not proportional reasoning.	"<> {/*identifyProportionTableAU   */}<Text>Consider the values in each table. Which of them could represent a directly proportional relationship between <Latex expression=""x"" /> and <Latex expression=""y"" />?</Text></>"	"{""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['20', '16', '12', '8']]} rowDataAs=\""latex\"" />{/*This is linear but is decreasing and does not pass through the origin.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['5', '10', '15', '20']]} rowDataAs=\""latex\"" />{/*This appears proportional if you don't notice the x values increase by 2 and not 1.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '8', '18', '32']]} rowDataAs=\""latex\"" />{/*This passes through the origin but is quadratic not linear */}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '4', '6', '8']]} rowDataAs=\""latex\"" />{/*Correct Response   */}</>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	ec34bae2-d8c7-440b-af31-02d28a3f50cc	False	Direct proportionality concept isn’t foundational for graphing or analysing circle equations; it doesn’t build toward distance-formula or coordinate-geometry skills needed for circle topics.	"<> {/* proportionProblemsAU*/}<Text>A mobile phone company is offering a new plan that costs <Latex expression=""\$ 30"" /> on sign-up and a monthly cost of <Latex expression=""\$10"" />. Is the cost of the plan directly proportional to the number of months?</Text></>"	"{""<Text>Yes, the relationship is directly proportional.</Text>"",""<Text>No, the relationship is not directly proportional</Text>"",""<Text>There is not enough information to tell.</Text>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	3e402f8f-9bda-4ef8-9333-131a9320cb69	False	Perpendicular-line equation (vertical/horizontal) isn’t required for graphing, translating, or analysing circle equations; it assesses slope concepts, not the distance-from-centre skills fundamental to upcoming circle objectives.	"<>{/* equationHorizVertLineAU */}<Text>Write the equation of a line that is perpendicular to the <Latex expression=""y"" />-axis and passes through <Latex expression=""\left( - 8 ,  - 8 \right)"" />.</Text></>"	{}
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	c5db14ac-a8b3-47e5-a82c-e1ea758d16d1	True	Coordinate-geometry prerequisite: to graph circles (LO: “graph circles centred at the origin”) students must already match an equation to its graph on the Cartesian plane; this item checks that foundational skill with a simple linear equation.	"<>{/* graphsProportionAU*/}<Text>Yuri is building robots, and can make <Latex expression=""3"" /> robots every hour. This can be represented by the equation <Latex expression=""r=3h"" />, where <Latex expression=""r"" /> is the number of robots made and <Latex expression=""h"" /> is the number of hours.</Text><Text>Which graph shows this relationship?</Text></>"	"{""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => x/3} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3+3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 6*x} /></CartesianPlane>""}"
+1250	23365	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	a166e3db-3ebf-45d5-801c-157d018ba58a	False	Determining a line’s y-intercept is not essential to graphing or analysing circle equations; circle topics require centre–radius form and distance concepts, not slope-intercept skills.	"<>{/* yInterceptAU */}<Text>Consider the equation of the line <Latex expression=""y =  9 x+3"" />.</Text><Text>What is the value of the <Latex expression=""y"" />-intercept?</Text></>"	{}

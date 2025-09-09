@@ -1,0 +1,155 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	b20c6eb3-8106-49ec-bc85-dc6b4577d59b	False	Directly assesses finding a percentage of a quantity, which is an upcoming learning objective rather than prior knowledge.	"<>{/* salePriceAU */}<Text>Tuan knits scarves and sells them online. He normally sells each scarf for <Latex expression=""\$35"" />, but today he is offering a <Latex expression=""10\%"" /> discount.</Text> <Text>What is the discounted price of a single scarf today?</Text></>"	"{""<Latex expression=\""\\$3.50\"" />"",""<Latex expression=\""\\$10.00\"" />"",""<Latex expression=\""\\$17.50\"" />"",""<Latex expression=\""\\$30.50\"" />"",""<Latex expression=\""\\$31.50\"" />"",""<Latex expression=\""\\$33.75\"" />""}"
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	320eed8a-6e00-4161-a61f-8bbdbb2af6f9	True	For subtopics 6.03–6.04 (express a quantity as a percentage; find percentages of quantities), students must turn parts-of-a-whole into %’s. This item checks the prerequisite skill of determining a given fraction (2/3) of a discrete set.	"<>{/* solveFractionOfQuantityAU */} <Text>Which of the following has <Latex expression=""\dfrac{2}{3}"" /> of the kites in the shaded region?</Text></>"	"{""<Image path=\""/diagnostic-questions/ACMNA058.3.svg?versionId=jtHR9QKGDHt97tMbwvadyPMIofZw7GYK\"" width={260} height={260} accessibilityDescription=\""A set of 12 kites with 6 kites inside the shaded region. \""/>"",""<Image path=\""/diagnostic-questions/ACMNA058.1.svg?versionId=l.WUhg3P55alNnI9VyATMhA5cxi6Z4db\"" width={260} height={260} accessibilityDescription=\""A set of 12 kites with 8 kites inside the shaded region. \"" />"",""<Image path=\""/diagnostic-questions/ACMNA058.2.svg?versionId=tDQidByvURDN2y94Ws9CvItlOztwxeYJ\"" width={260} height={260} accessibilityDescription=\""A set of 12 kites with 4 kites inside the shaded region. \"" />"",""<Image path=\""/diagnostic-questions/ACMNA058.4.svg?versionId=igna8IjjM5VxPRr2odILEyptq_UMGlvx\"" width={260} height={260} accessibilityDescription=\""A set of 12 kites with 3 kites inside the shaded region. \"" />""}"
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	bbc645b8-f322-4f76-9812-973a6ff8ed20	False	Item directly assesses upcoming objectives (expressing profit as a percentage), not a prior foundational skill.	"<>{/* calcPercentageProfitLossAU */}<Text>The cost to manufacture a porcelain vase is <Latex expression=""\$45""/>. If the vase is later sold for <Latex expression=""\$72""/>, determine the profit as a percentage of the manufacturing cost.</Text></>"	{}
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	370598a9-68fa-4ade-b036-23c4f343c163	True	Percentages 6.04: ‘find percentages of quantities’. Calculating 1⁄8 of 24 checks the prerequisite skill of finding a fraction of a quantity, needed before extending the strategy to arbitrary percentages.	"<>{/* unitFractionOfQuantityAU */}<Text>What is <Latex expression=""1""/> eighth of <Latex expression=""24"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	b9cb8543-aaa0-4d81-b15e-a3df4f742faa	True	Percentages topic 6.04 requires students to “find percentages of quantities.” Computing 3/4 of 8 = 6 checks the prerequisite skill of finding a fraction of a quantity, a foundational step before extending to percentage-of-quantity calculations.	"<>{/* fractionOfQuantityAU */}<Text>Which of the following is equal to <Latex expression=""6"" />?</Text></>"	"{""<Text><Latex expression=\""\\dfrac{2}{3}\"" /> of <Latex expression=\""10\"" />{/* Students might choose this option because 2/3 of 10 is 6.666...  */}</Text>"",""<Text><Latex expression=\""\\dfrac{1}{4}\"" /> of <Latex expression=\""18\"" />{/* A similar correct option would be 1/3 of 18 */}</Text>"",""<Text><Latex expression=\""\\dfrac{2}{3}\"" /> of <Latex expression=\""21\"" />{/* Another distractor with some related factors */}</Text>"",""<Text><Latex expression=\""\\dfrac{3}{4}\"" /> of <Latex expression=\""8\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""\\dfrac{1}{2}\"" /> of <Latex expression=\""24\"" />{/* A similar correct option would be 1/4 of 24 */}</Text>""}"
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	cbd2c168-7258-473b-baf4-96e8898de3b3	True	Percentages topic: to learn objectives like “find parts of a whole” and “find percentages of quantities,” students must already calculate a familiar fraction of a quantity; this item checks that prerequisite fraction-of-quantity skill.	"<>{/* fractionOfQuantityAU */}<Text>What is <Latex expression=""\dfrac{2}{5}"" /> of <Latex expression=""100"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	305cc0bb-05fc-493c-ae81-e3288df6411f	True	Percentages topic (6.04: find percentages of quantities) requires converting percents to fractions and taking that part of a set. Item tests prerequisite skill: finding a specified fraction of a quantity.	"<>{/* solveFractionOfQuantityAU */}<Text>Which of the following has <Latex expression=""\dfrac{2}{5}"" /> of the trees in the shaded region?</Text></>"	"{""<Image path=\""/diagnostic-questions/ACMNA077.8.svg?versionId=KUy2hI8LvvPqOFUIMqeLLzVk7AGY9nN9\"" width={260} height={260} accessibilityDescription=\""A set of 15 trees with 4 trees inside the shaded region.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA077.9.svg?versionId=d4eSP3y3uo41tkbn5Oa25rPEVCQJmRVA\"" width={260} height={260} accessibilityDescription=\""A set of 15 trees with 6 trees inside the shaded region.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA077.10.svg?versionId=FX898_mw_gLLckcKif.r.kkaVJJBSlla\"" width={260} height={260} accessibilityDescription=\""A set of 15 trees with 2 trees inside the shaded region.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA077.11.svg?versionId=SLp9Ak06z2UNVav7dLIUVjUG63FqIOzx\"" width={260} height={260} accessibilityDescription=\""A set of 15 trees with 8 trees inside the shaded region.\"" />""}"
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	1751fecb-daf2-4de5-9b08-23e1ae9aa88f	True	For Percentages subtopic 6.03 (express a quantity as a percentage), students must “find parts of a whole.” Computing 2/3 of 18 checks the prerequisite skill of finding a fraction of a quantity before introducing percent concepts.	"<>{/* solveFractionOfQuantityAU */}<Text>In a survey, <Latex expression=""\dfrac{2}{3}"" /> of people said Sunday was their favourite day.</Text><Text>If <Latex expression=""18"" /> people were surveyed, how many people picked Sunday?</Text></>"	{}
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	6a3aea64-1937-4848-982c-369a9cf57354	False	Item directly assesses the upcoming objective ‘find percentages of quantities’; it is not a prerequisite skill but part of the new content to be taught.	"<>{/* simpleDiscountsAU */}<Text>Nadina owns a bakery. Her chocolate tartlets normally cost <Latex expression=""\$8"" />, but today she is offering a <Latex expression=""25\%"" /> discount.</Text><Text>What is the difference, in dollars, between the regular price and the discounted price?</Text></>"	{}
+1234	23051	LanternOutcome-26862	AC9M6N07	Fraction of a quantity	1	ba3b74c7-f60c-497f-9507-c36f88a97e35	True	Subtopic 6.04 Percentages of a quantity; objective: find percentages of quantities. Question checks prerequisite skill of calculating a familiar fraction of a number (5/6 of 30), foundational before applying percentages.	"<>{/* fractionOfQuantityAU */}<Text>What is <Latex expression=""5""/> sixths of <Latex expression=""30"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	1	fad30d26-622d-403d-bd2c-549206f63ed0	False	Expanded notation of whole numbers is not essential for upcoming objectives on converting fractions, decimals and percentages; it doesn’t check decimal place-value understanding needed for percentage work.	"<>
+  <Text>
+    Which of the following is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""506"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Text>Five hundred and six</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^1 + 0 \\times 10 + 6 \\times 1\"" />
+  {/* Thinks that 10^1 is 100 */}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 0 \\times 10 + 6 \\times 1\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Latex expression=\""5 \\times 10^2 + 6 \\times 10\"" />
+  {/* Mistakenly places the 6 in the tens place rather than correctly assigning it to the ones place. */}
+</>""}"
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	5315d166-3bb7-484c-9ed8-9bc93b708912	False	Rounding money values is helpful for presentation but not a foundational prerequisite for understanding or converting fractions, decimals and percentages, nor for computing percentages of quantities.	"<>{/* accuracyRoundingAU */}<Text>Round <Latex expression=""\$34.7691"" /> to the nearest cent.</Text></>"	{}
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	df7f48af-cd5c-424f-a61f-d745419bfc5e	False	Rounding cents to nearest 10 c involves estimation, not essential for converting among fractions, decimals and percentages or finding percentages of quantities.	"<>{/* roundNearest10AU */}<Text>Round <Latex expression=""68""/> cents to the nearest <Latex expression=""10""/> cents.</Text></>"	{}
+1234	23051	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	1	23bc1fff-69e3-452b-b562-71bb6c17c1fb	True	Percentages subtopic 6.01 requires converting between decimals and percentages. That objective relies on solid place-value understanding; this item checks the prerequisite skill of interpreting powers-of-10 expanded notation, confirming readiness.	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""1 \times 10^3 + 8 \times 10 + 6 \times 1"" /></>"	{}
+1234	23051	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	1	c1d2fb2f-6bf2-442b-93e9-3a4ea37e83ec	True	Percentages topic (LO: convert decimals↔percentages, define percent) requires grasping base-10 place value; expanded notation checks understanding of powers of 10—a key prerequisite for shifting decimals by 10² when converting to percent.	"<><Text>Write the natural number for the expanded notation:</Text>
+<Latex displayMode expression=""4 \times 10^2 + 2 \times 10 + 5"" /></>"	{}
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	831f65ef-be07-4405-844b-91ec87c9beb5	False	Rounding supports presentation of percentage answers but is not fundamental to understanding conversion between fractions, decimals and percentages or calculating percentages; student can engage with objectives without this skill.	"<>{/* roundDecimalsAU */}<Text>Round <Latex expression=""38.21859"" /> to the nearest hundredth.</Text></>"	{}
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	e571f746-18eb-4cf5-ac99-a69ed7bac262	False	Rounding decimals is not essential for learning to convert or compare percentages; the question checks estimation rather than a foundational skill for the listed objectives.	"<>{/* roundDecimalsAU */}<Text>Round <Latex expression=""1.6"" /> to the nearest whole number.</Text></>"	{}
+1234	23051	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	1	a8972ee9-9475-4eef-9b26-af81ecbc02bb	True	Subtopic 6.01 Fractions, decimals and percentages needs place-value understanding to convert decimals to percentages. The question checks the prerequisite skill of expressing numbers in expanded notation using powers of 10, confirming grasp of place value.	"<>
+  <Text>
+    What is the expanded notation of the number{' '}
+    <LatexTextAtom expression=""47"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""4 \\times 10 + 7\"" />
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>Forty seven</Text>
+  {/* Confuses expanded notation with writing the number in words, misunderstanding the requirement to express the place value explicitly. */}
+</>"",""<>
+  <Latex expression=\""4+7\"" />
+  {/* Incorrectly simplifies expanded notation as just adding the digits without considering their place values. */}
+</>"",""<>
+  <Latex expression=\""4 \\times 1 + 7 \\times 10\"" />
+  {/* Mixes up the place values of the digits. */}
+</>""}"
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	726d5d5d-c8b7-41b0-9d37-25d2145c5b2e	False	Rounding decimals is helpful for presenting final answers but is not a foundational skill required to learn conversions between fractions, decimals and percentages or compare percentages.	"<>{/* roundDecimalsAU */}<Text>Round <Latex expression=""8.5549"" /> to two decimal places.</Text></>"	{}
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	9bdff610-5610-4574-936d-e4a8683fe1a7	True	Percentages topic (e.g., 6.04 find percentages of quantities) often yields money answers that must be rounded; item checks prerequisite skill of rounding decimals/money to a specified increment, confirming readiness without addressing the percentage objectives themselves.	"<>{/* roundNearest5AU */}<Text>Round <Latex expression=""43""/> cents to the nearest <Latex expression=""5""/> cents.</Text></>"	{}
+1234	23051	LanternOutcome-26879	AC9M7N03	Expanded notation using powers of 10	1	6b3e6849-42a6-49e5-89f1-1aaec3141755	True	Subtopic 6.01 (convert between decimals and percentages) relies on understanding base-10 place value. The item checks the prerequisite skill of expressing numbers in expanded notation with powers of 10, essential before linking decimal places to percent values.	"<>
+  <Text>
+    Which is the correct expanded notation for the number{' '}
+    <Latex expression=""23,041"" /> using place value and powers of{' '}
+    <LatexTextAtom expression=""10"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""23 \\times 10^3 + 41\"" />
+  {/* Misunderstanding that expanded notation requires breaking down each digit based on its place value. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^3 + 30 \\times 10^2 + 4 \\times 10 + 1\"" />
+  {/* Wrote 30x10^2 instead of expanding it into 3 x 10^3 */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^2 + 4 \\times 10^1 + 1 \\times 10^0\"" />
+  {/* Misplaces the 3 in the hundreds place rather than the thousands place. */}
+</>"",""<>
+  <Latex expression=\""2 \\times 10^4 + 3 \\times 10^3 + 0 \\times 10^2 + 4 \\times 10 + 1 \\times 1\"" />
+  {/*Correct answer*/}
+</>""}"
+1234	23051	LanternOutcome-26793	AC9M3N02	Recognise and represent unit fractions	2	ec7a31b1-76e6-4888-bbea-c0c0cea121da	True	For 6.01 Fractions, decimals and percentages, one objective is to convert between fractions and percentages; this demands recognising basic fractions like 1/2. The item checks the prerequisite skill of identifying the unit fraction 1/2 in a visual model.	"<>{/*halvesAU  */}<Text>Which of the following circles has <Latex expression=""\dfrac{1}{2}"" /> shaded?</Text></>"	"{""<Image path=\""/diagnostic-questions/ACMNA077.1.svg?versionId=OAWgDk9JxdcVfzUwDKpL5JKH5Rle8Jno\"" width={116} height={116} accessibilityDescription=\""A circle divided into 3 equal parts. One part is shaded.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA077.5.svg?versionId=oyZdwityDQmqK6pnoayD6DCszzhP4zUB\"" width={116} height={116} accessibilityDescription=\""A circle divided into 4 equal parts. One part is shaded.\""/>"",""<Image path=\""/diagnostic-questions/ACMNA077.2.svg?versionId=xdcMz5wewZMYWnJZuZHgUrU0ouydqrL3\"" width={116} height={116} accessibilityDescription=\""A circle divided into 6 equal parts. One part is shaded.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA077.6.svg?versionId=jCF.QAg7JHyWTsKDtRTgeQzE_QjFKysy\"" width={116} height={116} accessibilityDescription=\""A circle divided into 2 equal parts. One part is shaded.\"" />""}"
+1234	23051	LanternOutcome-26793	AC9M3N02	Recognise and represent unit fractions	2	c2d35bdc-d647-428a-97f7-6650ad4634f3	True	Percentages topic (6.01, 6.03) needs learners to convert fractions to percentages and find parts of a whole; this item checks the prerequisite skill of recognising fractions of a whole (2/5) and determining the remaining fraction (3/5).	"<>{/*fifthsAU*/}<Text>This shape has <Latex expression=""2"" /> fifths shaded:</Text><Image path=""/diagnostic-questions/ACMNA058.6.svg?versionId=k0AQhusoxuxALI6weqZOQlrxCmCg4QC4"" width={116} height={116} accessibilityDescription=""A 5-sided shape or pentagon is divided into 5 triangles of equal size. Two triangles are shaded.""/><Text>How many more fifths need to be shaded to shade the whole?</Text></>"	"{""<Latex expression=\""1\"" />"",""<Latex expression=\""2\"" />"",""<Latex expression=\""3\"" />"",""<Latex expression=\""4\"" />""}"
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	3031d058-99e9-4f44-a3d4-1651b79b0102	True	Percentages 6.01 requires converting decimals to percentages; this relies on sound decimal place-value understanding. Rounding 0.53 to a given decimal place checks that prerequisite decimal place-value skill before tackling conversion objectives.	"<>{/* roundDecimalsAU */}<Text>Round <Latex expression=""0.53"" /> to one decimal place.</Text></>"	{}
+1234	23051	LanternOutcome-26881	AC9M7N05	Round decimals	1	627e6c3e-5139-4e8f-9057-c49d228e5bc5	False	Rounding decimals is not essential for upcoming objectives (converting and comparing fractions, decimals, percentages). Students can meet those goals without this specific skill, so the item does not validly measure prerequisite readiness.	"<>{/* roundDecimalsAU */}<Text>Round <Latex expression=""9.89"" /> to the nearest tenth.</Text></>"	{}
+1234	23051	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	2	91aff3f5-ba01-4c6d-a241-9368c5c7ae08	True	Subtopic 6.01 Fractions, decimals and percentages; LO: convert between decimals and percentages. Converting a decimal to percent requires multiplying by 100, so computing 75 × 100 checks the prerequisite skill of multiplying by powers of 10.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""75 \times 100"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26793	AC9M3N02	Recognise and represent unit fractions	2	ea46783a-0943-474f-a99c-48911e07db97	True	Subtopic 6.01 (convert between fractions and percentages) requires recognising common fractions. Question tests prerequisite skill: locating and naming fractions (e.g., 4⁄5) on a number line, foundational before converting that fraction to a percentage.	"<> {/* fifthsAU   */}<Text>What fraction is missing from this number line?</Text><Image path=""/diagnostic-questions/ACMNA058.5.svg?versionId=sSFuD3FQ3Rq1KGuKun0FxHlXDKnWQ2Tw"" width={260} height={160} accessibilityDescription=""A number line with 6 tick marks labelled with zero, one fifth, 2 fifths, 3 fifths, empty box, and 1.""/></>"	{}
+1234	23051	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	2	dbda6515-55d0-4dd6-9dbd-441acc35466c	True	Subtopic 6.01 Fractions, decimals and percentages: to convert between decimals and percentages students must divide/multiply by 100. This item checks the prerequisite place-value skill of dividing a number by 100 (power-of-ten operations).	"<Text>
+  {/* equivalentExpressionsMultDivAU */}What is{' '}
+  <Latex expression=""3600\div 100"" />?
+</Text>"	"{""<Text>
+  <Latex expression=\""3.6\"" />
+  {/*Divided by 1000 instead of 100*/}
+</Text>"",""<Text>
+  <Latex expression=\""36\"" />
+  {/*Correct answer*/}
+</Text>"",""<Text>
+  <Latex expression=\""360\"" />
+  {/*Divided by 10 instead of 100*/}
+</Text>"",""<Text>
+  <Latex expression=\""36000\"" />
+  {/* Multiplied by 10 instead of dividing by 100*/}
+</Text>""}"
+1234	23051	LanternOutcome-26793	AC9M3N02	Recognise and represent unit fractions	2	36ee8a92-4e2d-4b39-8608-2b305a60fbb6	True	Subtopic 6.01 converting fractions to percentages requires recognising unit fractions. The item tests the prerequisite skill of identifying 1/3 in an area model, supporting later conversion work.	"<>{/*thirdsAU*/}<Text>Which of the following bars has <Latex expression=""\dfrac{1}{3}"" /> shaded?</Text></>"	"{""<Image path=\""/diagnostic-questions/ACMNA058.7.svg?versionId=.AzNADUvn6U.PHLWK138V6IN5zFx8YE1\"" width={260} height={160} accessibilityDescription=\""A rectangle divided into 2 equal parts. One part is shaded. \"" />"",""<Image path=\""/diagnostic-questions/ACMNA058.10.svg?versionId=J9zbI0_rvI6HP7pz3Q.h4k4GTLL7gpyN\"" width={260} height={160} accessibilityDescription=\""A rectangle divided into 3 equal parts. Two parts are shaded.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA058.9.svg?versionId=WG.YeurZb34ACLH8X7SGjFSx67FNa2rt\"" width={260} height={160} accessibilityDescription=\""A rectangle divided into 4 equal parts. Two parts are shaded.\"" />"",""<Image path=\""/diagnostic-questions/ACMNA058.8.svg?versionId=Yci.qUhiEhwnIMRG6AYLQHiASMwJtS_P\"" width={260} height={160} accessibilityDescription=\""A rectangle divided into 3 equal parts. One part is shaded.\"" />""}"
+1234	23051	LanternOutcome-26793	AC9M3N02	Recognise and represent unit fractions	2	68749fe1-2384-42e3-bd57-db74ece04948	True	For 6.02 Compare percentages (LO: compare/order numbers, convert fractions ↔ percentages), students need fraction sense. Choosing the smallest of 1/2, 1/3, 1/4, 1/6 assesses the prerequisite skill of recognising and comparing unit fractions.	"<>
+  {/*compareFractions1AU*/}
+  <Text>Which of the following circles has the smallest fraction shaded?</Text>
+</>"	"{""<Image
+  path=\""/diagnostic-questions/ACMNA077.1.svg?versionId=OAWgDk9JxdcVfzUwDKpL5JKH5Rle8Jno\""
+  width={116}
+  height={116}
+  accessibilityDescription=\""A circle divided into 3 equal parts. One part is shaded.\""
+/>"",""<Image
+  path=\""/diagnostic-questions/ACMNA077.5.svg?versionId=oyZdwityDQmqK6pnoayD6DCszzhP4zUB\""
+  width={116}
+  height={116}
+  accessibilityDescription=\""A circle divided into 4 equal parts. One part is shaded.\""
+/>"",""<Image
+  path=\""/diagnostic-questions/ACMNA077.2.svg?versionId=xdcMz5wewZMYWnJZuZHgUrU0ouydqrL3\""
+  width={116}
+  height={116}
+  accessibilityDescription=\""A circle divided into 6 equal parts. One part is shaded.\""
+/>"",""<Image
+  path=\""/diagnostic-questions/ACMNA077.6.svg?versionId=jCF.QAg7JHyWTsKDtRTgeQzE_QjFKysy\""
+  width={116}
+  height={116}
+  accessibilityDescription=\""A circle divided into 2 equal parts. One part is shaded.\""
+/>""}"
+1234	23051	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	2	b5785bed-f73e-42e5-aa83-2a4c8d91aa8b	True	Subtopic 6.01 Percentages requires converting decimals↔percentages (LO: multiply/divide by 100). Skill of multiplying whole numbers by powers of 10 checks place-value shifts needed for those conversions, confirming foundational fluency before tackling percentage work.	"<Text>
+  {/* equivalentExpressionsMultDivAU */}What is{' '}
+  <Latex expression=""42\times 10"" />?
+</Text>"	"{""<Text>
+  <Latex expression=\""4.2\"" />
+  {/*Divided by 10 instead of multiplying*/}
+</Text>"",""<Text>
+  <Latex expression=\""420\"" />
+  {/*Correct answer*/}
+</Text>"",""<Text>
+  <Latex expression=\""4,200\"" />
+  {/* Multiplied by 100 instead of 10*/}
+</Text>"",""<Text>
+  <Latex expression=\""42,000\"" />
+  {/* Multiplied by 1000 instead of 10*/}
+</Text>""}"
+1234	23051	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	2	7b11b6f3-aa28-47a9-8edc-07860b01cc14	True	Percentages 6.01 requires multiplying/dividing by 100 to convert between decimals and percentages. Dividing 48 000 by 1 000 checks the place-value skill of dividing by powers of 10, a foundational prerequisite for that objective.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""48,000 \div 1,000"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	1b65dc40-00b7-4a6e-8b65-22ed051f9126	True	Subtopic 6.01 (Fractions, decimals & percentages). To convert a decimal to a percent, students multiply by 100; this item checks the prerequisite skill of multiplying a decimal by a power of ten, supporting that learning objective.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What number goes in the box? <Latex displayMode expression=""0.838 \times ⬚ = 83.8"" /></Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	f02689b1-1a16-4618-a9a3-4fd19ee3930c	True	Subtopic 6.01 (Fractions, decimals and percentages) LO: convert between decimals and percentages. This needs multiplying a decimal by 100; skill checked here is multiplying a decimal by a power of 10, a foundational place-value prerequisite.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What is <Latex expression=""0.0052 \times 1000"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	7c6ad4b7-8754-46af-bc06-661b5e85bbb3	True	Percentages topic needs converting decimals to percentages (multiply/ divide by 100). Task tests decimal÷power-of-10 skill in place-value, prerequisite for LO 'convert between decimals and percentages' in 6.01.	"<>{/* divideDecimalPowerOfTenAU */}<Text>What is <Latex expression=""4.7 \div 1000"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	a9f0ef1d-df02-45fa-b781-02c6f876e17c	True	Fractions/decimals-percentages topic 6.01 needs converting a decimal to a percentage (multiply by 100). Question checks prerequisite place-value skill: multiplying a decimal by a power of ten, essential before addressing that learning objective.	"<>{/* multiplyDecimalPowerOfTenAU */}<Text>What is <Latex expression=""0.5 \times 100"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	d0997296-9ab6-462b-a4ac-aefe42f86918	True	Subtopic 6.01 Fractions, decimals and percentages: to convert decimals to percentages students must manipulate place value and multiply/divide by powers of ten. This item checks that prerequisite skill of dividing by powers of 10, confirming readiness.	"<Text>{/* divideDecimalPowerOfTenAU */}Which one of the following is equal to <Latex expression=""0.029"" />?</Text>"	"{""<Text><Latex expression=\""2.9\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""29\\div 10\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""2.9\\div 10\\div 10\\div 10\"" />{/* Not knowing how to divide a whole number by multiple tens */}</Text>"",""<Text><Latex expression=\""29\\div 10\\div 10\\div 10\"" />{/* Correct response */}</Text>""}"
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	28a3d2c7-16e9-4f25-87fd-3ce29834f00b	True	Subtopic 6.01 (Fractions, decimals and percentages) needs learners to convert decimals to percentages, which requires multiplying a decimal by 100. This item checks the prerequisite skill of multiplying decimals by powers of ten, validating readiness.	"<Text>{/* multiplyDecimalPowerOfTenAU */}Which one of the following is equal to <Latex expression=""370"" />?</Text>"	"{""<Text><Latex expression=\""0.037\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.037\\times 10\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.37\\times 10\\times 10\"" />{/* Not knowing how to multiply a decimal by multiple 10's. */}</Text>"",""<Text><Latex expression=\""0.37\\times 10\\times 10\\times 10\"" />{/* Correct response */}</Text>""}"
+1234	23051	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	2	60818123-7fc3-40f7-ab73-2d38ecdadb7f	True	Subtopic 6.01 requires converting between decimals and percentages; this needs multiplying or dividing by 100 (a power of 10). The item checks the prerequisite skill of multiplying numbers by powers of 10, confirming place-value understanding.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""527 \times 1,000"" />?</Text></>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	1b788ffa-1f81-4ff2-a904-9cc15f69cea6	True	Subtopic 6.01 (convert between decimals and percentages) requires multiplying decimals by 100; this question checks the prerequisite skill of multiplying a decimal by a power of ten, confirming readiness for that learning objective.	"<Text>{/* multiplyDecimalPowerOfTenAU */}What is <Latex expression=""0.5\times 10"" />?</Text>"	{}
+1234	23051	LanternOutcome-26861	AC9M6N06	Multiply and divide decimals	2	2b555f8c-0078-4805-82c3-c43e4e7b31b7	True	Subtopic 6.01 converting decimals to percentages needs multiplying/dividing by 100; this item checks the prerequisite skill of dividing by powers of ten via place-value understanding, ensuring readiness to perform such conversions.	"<>
+  {/* divideDecimalPowerOfTenAU */}
+  <Text>
+    What number goes in the box?{' '}
+    <Latex displayMode expression=""90 \div ⬚ = 0.09"" />
+  </Text>
+</>"	[]

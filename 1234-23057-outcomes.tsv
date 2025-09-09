@@ -1,0 +1,6 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23057	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	1	True	Rectangle area formula underpins composite areas, parallelogram/triangle derivations, and area problem-solving; essential first-step knowledge.
+1234	23057	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	False	Coordinate plotting not essential for computing areas, perimeters, or unit conversions covered in objectives.
+1234	23057	LanternOutcome-26886	AC9M7A02	Write algebraic expressions	1	False	Area and perimeter tasks need arithmetic substitution, not creating symbolic expressions; ability to write algebraic expressions isn’t essential prerequisite.
+1234	23057	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	True	Rearranging formulas is essential to find unknown sides, heights, perimeters; core algebra skill underpinning many listed objectives.
+1234	23057	LanternOutcome-26867	AC9M6M01	Convert units of length, mass and capacity	2	False	Unit conversion is itself a target objective, not a foundational skill needed beforehand; readiness only demands familiarity with metric units and decimal place value.

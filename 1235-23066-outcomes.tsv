@@ -1,0 +1,14 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1235	23066	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	False	Graph interpretation not required for manipulating algebraic expressions or factorising.
+1235	23066	LanternOutcome-26906	AC9M8N04	Four operations with rational numbers	1	True	Accurate rational number arithmetic underpins combining coefficients, simplifying terms, and evaluating expressions.
+1235	23066	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	False	Graphing skills not essential for simplifying, operating or factorising algebraic expressions.
+1235	23066	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	False	Exploring parameters of linear functions is higher-level; basic algebraic manipulation skills can be learned without this outcome.
+1235	23066	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	True	Accurate integer addition, subtraction, multiplication and division underpin combining like terms, distributing factors and evaluating expressions—essential numeric fluency before tackling algebraic manipulation.
+1235	23066	LanternOutcome-26883	AC9M7N07	Add and subtract integers	2	True	Integer addition/subtraction underpins combining like terms, distributing, factorising and evaluating expressions; weak integer skills block all targeted algebraic manipulations.
+1235	23066	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	False	Graph interpretation not required for manipulating and simplifying algebraic expressions.
+1235	23066	LanternOutcome-26887	AC9M7A03	One and two step linear equations	1	False	Equation solving uses distributive law and simplification taught here; not foundational for learning expression manipulation.
+1235	23066	LanternOutcome-26886	AC9M7A02	Write algebraic expressions	2	False	Manipulating given expressions requires understanding symbols, not the skill of translating real-world statements into expressions; latter is helpful but not foundational here.
+1235	23066	LanternOutcome-26900	AC9M7ST01	Range, median, mean and mode	2	False	Statistical measures are unrelated to core skills of simplifying, factoring, and operating on algebraic expressions; they are not foundational prerequisites for these algebra skills.
+1235	23066	LanternOutcome-26905	AC9M8N03	Terminating and recurring decimals	2	False	Decimal recognition not required for algebraic simplification and manipulation objectives.
+1235	23066	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	False	Equation solving not essential for simplifying or factoring expressions; order of operations knowledge already covered more directly.
+1235	23066	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	False	Analyzing effects of variable changes extends beyond basic term operations; it relies on, rather than precedes, skills like simplification and factorisation.

@@ -1,0 +1,294 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	c22ebba4-7d95-4aed-b2f3-55d834b2910c	False	Unit‐conversion and ratio simplification are useful generally but not a foundational prerequisite for learning Pythagoras’ theorem or basic trigonometric ratios.	"<> {/*simplifyRatioUnitsAU */}<Text>Enter <Latex expression=""12"" /> hours to <Latex expression=""5"" /> days as a fully simplified ratio.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	22fd97c7-b440-4ca6-8f74-0552be87d5d1	False	Unit-rate division is not specifically required for Pythagoras or trigonometric ratios; it does not underpin the listed learning objectives.	"<><Text>A printer prints <Latex expression=""120"" /> pages in <Latex expression=""4"" /> minutes. 
+</Text>
+<Text>How many pages does it print per minute?</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	62e72995-ced3-4c48-8267-0e4549337fdb	True	For 8.02 Trigonometric ratios (LO: define and use sine, cosine, tangent), students must understand ratios/proportions. Converting 3:2 to find flour for 7 cups sugar checks prerequisite proportional‐reasoning skill before applying side-length ratios in triangles.	"<><Text>A recipe requires <Latex expression=""3"" /> cups of flour for every <Latex expression=""2"" /> cups of sugar. 
+</Text>
+<Text>If you have <Latex expression=""7"" /> cups of sugar, how many cups of flour do you need?</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	66e50806-a293-4d57-aaf7-e9ecd52d593e	True	Trigonometry 8.02 requires defining/using sine, cosine, tangent as ratios of side lengths. Converting 9000 m : 8 km tests the prerequisite skill of simplifying length ratios with consistent units, essential before forming and manipulating trigonometric ratios.	"<> {/* simplifyRatioUnitsAU */}<Text>Enter <Latex expression=""9000"" /> metres to <Latex expression=""8"" /> kilometres as a ratio.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	597e38aa-0777-486d-aeb1-e77c8350e466	True	Subtopic 8.02 Trigonometric ratios (LO: express sine, cosine, tangent as side-length fractions) requires fluency with ratios. The milk problem checks the prerequisite skill of forming and simplifying a unit rate/ratio, validating readiness.	"<>{/* unitRateAU */}<Text>A <Latex expression=""0.75"" /> litre bottle of milk costs <Latex expression=""\$1.05"" />. How much does the milk cost per litre?</Text><Text>Give your answer in dollars.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	5284766b-97ab-495d-905b-95a84e8ef6f1	True	Topic 8 Trigonometry (subtopic 8.02) requires forming side-length ratios (LO: define and use sine, cosine, tangent). Question checks prerequisite skill of computing a simple ratio via division (unit rate), foundational for understanding trigonometric ratios.	"<>{/* unitRateAU */}<Text>A carton of <Latex expression=""10"" /> eggs cost <Latex expression=""\$6.50"" />. How much does <Latex expression=""1"" /> egg cost? Give your answer in cents.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	7ff61889-f76a-4114-ad3c-5f6908872186	True	Subtopic 8.02 Trigonometric ratios; LO: “define and use trigonometric ratios as fractions of side lengths”. Finding grams per dollar exercises proportional-reasoning/ratio manipulation, the prerequisite skill for forming and working with sine, cosine and tangent ratios.	"<>{/* unitRateAU */}<Text>A <Latex expression=""1.35"" /> kilogram packet of mince costs <Latex expression=""\$15"" />. How many grams of mince can be bought for <Latex expression=""1""/> dollar?</Text><Text>(<Latex expression=""1"" /> kilogram <Latex expression=""=1000"" /> grams)</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	e3168e0b-8005-46ce-b9f9-6f4713f3a623	True	For 8.02 Trigonometric ratios (LO: express ratios as fractions of side lengths), students must comfortably form and evaluate ratios. Dividing $13.20 by 24 tests the prerequisite skill of calculating ratios/quotients with decimals.	"<>{/* unitRateAU */}<Text>A <Latex expression=""24""/>-pack of toilet paper rolls is being sold for <Latex expression=""\$13.20""/>.</Text><Text>Determine the price per roll. Give your answer in cents.</Text></>"	{}
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	6258adb1-bc76-44a6-9734-8d530db1447f	False	Item directly assesses using Pythagoras’ theorem, which is the upcoming learning objective, not a foundational prerequisite skill to that objective.	"<>{/*pythagShorterAU*/}<Text>Consider the following triangle:</Text><Image path=""/owl-dq-images/e7fadc55-71e9-4c60-b576-312be7c2e46b.svg?versionId=F14zRiOznHZ9mg0wfEGL4QQCpXPgCf76"" width={260} height={260} accessibilityDescription=""A right angled triangle with sides of length 8 and y, and a hypotenuse of length 10."" /><Text>Find the length of the unknown side <Latex expression=""y"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	c5d09d86-87f5-45f2-b3d7-24e77e6255fd	True	Subtopic 8.02 Trigonometric ratios needs learners to “express the trigonometric ratios as fractions of side lengths.” The problem tests the prerequisite skill of forming and comparing ratios (unit price per litre), confirming readiness to handle ratio-based reasoning.	"<>{/* bestBuysAU */}<Text>James paid <Latex expression=""\$124.62"" /> for <Latex expression=""67"" /> L of petrol in Ogdenville. Eileen paid <Latex expression=""\$82.08"" /> for <Latex expression=""57"" /> L of petrol in Brockway.</Text><Text>In which suburb is petrol cheaper?</Text></>"	"{<Text>Brockway</Text>,<Text>Ogdenville</Text>,""<Text>They are the same</Text>""}"
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	766f2899-eceb-4733-9474-f63c1e816013	False	Directly assesses upcoming learning objective “apply Pythagoras’ theorem …”; not a prerequisite skill check.	"<> {/*pythagHypotenuseAU*/} <Text>Consider the following triangle:</Text><Image path=""/owl-dq-images/e593b3aa-c3ec-46cc-925f-1d37830e1a71.svg?versionId=pt0RdLQHW2DEvYWLo__GhaUIdljZJOLa"" width={260} height={260} accessibilityDescription=""A right angled triangle with sides of length 21 and 12, and a hypotenuse of length c."" /><Text>Find the length of the unknown side <Latex expression=""c"" /> to two decimal places.</Text></>"	{}
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	7cafcf3a-8298-40d5-ab8f-958b42b4d4a9	False	Item tests applying Pythagoras to find the hypotenuse, which is itself a core learning objective of sub-topic 8.01, not a prerequisite skill.	"<> {/*pythagHypotenuseAU*/}<Text>Consider the following triangle:</Text><Image path=""/owl-dq-images/aef172b9-bb48-4837-9690-8d5cc6c9ce61.svg?versionId=KKl6stQp4za0Rv6sIiIP_fRobyV4JMy1"" width={260} height={160}  accessibilityDescription=""A right angled triangle with sides of length 5 and 9, and a hypotenuse of length c.""  /><Text>Find the length of the unknown side <Latex expression=""c"" /> to two decimal places.</Text></>"	{}
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	2e369975-656d-48bd-8f62-9a17006de02f	False	Question directly assesses applying Pythagoras’ theorem, which is a listed objective, not a prerequisite skill.	"<>
+  {' '}
+  {/*pythagProblemsAU*/}
+  <Text>
+    A square's diagonal is <Latex expression=""15\text{ cm}"" /> long. Enter the
+    length of one of its sides, rounded to two decimal places.
+  </Text>
+</>"	[]
+1240	23147	LanternOutcome-26915	AC9M8M06	Use Pythagoras to find side lengths	1	75462793-acea-4af7-882f-e552e889cf51	False	Item directly tests upcoming objective (apply Pythagoras’ theorem to find hypotenuse); not a foundational prerequisite skill.	"<> {/*pythagHypotenuseAU*/}<Text>Consider the following triangle:</Text><Image path=""/owl-dq-images/f2a83b38-297e-41c2-af2d-079f0772c121.svg?versionId=k7oDfYNlBY87xwG_R5yP9lfHcNUsZSBy"" width={260} height={160}  accessibilityDescription="" A right angled triangle with sides  of length 7 and 24, and a hypotenuse of length c."" /><Text>Find the length of the unknown side <Latex expression=""c"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	3aa526c5-5031-4d54-b58a-2df7c9a24608	False	Rectangle congruence via algorithm is not a fundamental prerequisite for applying Pythagoras’ theorem or trigonometric ratios; it neither checks right-triangle properties, square roots, nor identification of triangle sides required for the upcoming objectives.	"<>
+  <Text>
+    Tim designs an algorithm to check if two rectangles are congruent:
+  </Text>
+  <List type=""bullet"">
+    <ListItem>
+      Step <Latex expression=""1"" />: Compare the length of the first rectangle
+      to the length of the second.
+    </ListItem>
+    <ListItem>
+      Step <Latex expression=""2"" />: Compare the width of the first rectangle to
+      the width of the second.
+    </ListItem>
+    <ListItem>
+      Step <Latex expression=""3"" />: If both sets of corresponding sides
+      (lengths and widths) match exactly, declare them congruent.{' '}
+    </ListItem>
+  </List>
+  <Text>
+    Which statement best describes the correctness of Tim’s algorithm?
+  </Text>
+</>"	"{""<>
+  <Text>
+    It is incorrect because the algorithm must also compare all angles.
+  </Text>
+  {/* Incorrect because all angles of a rectangle is a right angle */}
+</>"",""<>
+  <Text>
+    {' '}
+    It is incorrect because the algorithm must also compare the perimeters.{' '}
+  </Text>
+  {/*  Incorrect because matching individual lengths and widths automatically ensures that perimeters match for rectangles. */}
+</>"",""<>
+  <Text>
+    It is incorrect because the algorithm must also check the diagonals.{' '}
+  </Text>
+  {/*  Incorrect because checking diagonals is unnecessary when lengths and widths match for rectangles.  */}
+</>"",""<>
+  <Text>
+    It is correct because if both corresponding lengths and widths match, the
+    rectangles are congruent.{' '}
+  </Text>
+  {/* Correct answer.   */}
+</>""}"
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	da881fe5-5e22-4e49-9543-d85cffdc5b43	False	Knowing rigid motions for polygon congruence is not foundational for applying Pythagoras’ theorem or trigonometric ratios; those objectives rely instead on right-triangle properties, similarity, and basic arithmetic/geometry skills.	<><Text> In designing an algorithm to test whether two polygons are congruent, which set of transformations should be applied to check if they match exactly?  </Text></>	"{""<>
+<Text>Dilation only </Text>
+{/* Incorrect because dilation changes size, so it does not preserve congruence. */}</>"",""<>
+<Text>Rotation, reflection, dilation </Text>
+{/*  Incorrect because adding dilation includes resizing, which does not preserve congruence.   */}</>"",""<>
+<Text>Translation, rotation, reflection</Text>
+{/*  Correct answer.  */}</>"",""<>
+<Text>Reflection only</Text>
+{/* Incorrect because only reflection alone might not match all positions (you may need translation or rotation as well).    */}</>""}"
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	f7fa47db-8ca0-41e6-b8f1-d82765eaa639	False	Congruency of rectangles via an algorithm is not fundamental to Pythagoras or trigonometric-ratio objectives; it doesn’t assess required skills like right-triangle side identification or similarity reasoning.	"<>
+  <Text>
+    A flow chart is designed to determine whether two rectangles are congruent.
+    The flow chart has the following steps:
+  </Text>
+  <Image
+    path=""/diagnostic-questions/algorithmsCongSimilarityv9-mbl-1.svg?versionId=qVGeTdVzltliLv_cAjEZrkgAoKSQoHXt""
+    width={260}
+    height={360}
+    accessibilityDescription=""A flowchart determining whether two rectangles are congruent. It begins with a Start oval at the top, leading to a parallelogram labeled Lengths of the sides of the two rectangles. From there, an arrow points downward to a diamond-shaped decision box asking, All corresponding sides are equal. Two arrows emerge from this decision box: one labeled No leading to a rectangle that states, The rectangles are not congruent, and another labeled Yes leading downward to a rectangle that states, The rectangles are congruent.""
+  />
+  <Text>
+    According to this flow chart, are a rectangle of dimensions{' '}
+    <Latex expression=""4 \operatorname{cm}"" /> by{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> and another rectangle of
+    dimensions <Latex expression=""4 \operatorname{cm}"" /> by{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> congruent?
+  </Text>
+</>"	"{""<>
+  <Text>No, they are not congruent because their sides are not equal.</Text>
+  {/*  Student may incorrectly think the sides are different. */}
+</>"",""<>
+  <Text>Yes, they are congruent.</Text>
+  {/*  Correct answer */}
+</>"",""<>
+  <Text>No, they are not congruent because the flow chart is incorrect.</Text>
+  {/*  Student may think the flow chart has errors.*/}
+</>"",""<>
+  <Text>Cannot be determined from the information given.</Text>
+  {/* Student may be unsure how to use the flow chart.*/}
+</>""}"
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	3ee97137-dc71-4b2d-b728-995baf1f7dab	False	Checks understanding of congruence/algorithmic classification, not a prerequisite for applying Pythagoras’ theorem or trigonometric ratios.	"<>
+  <Text>
+    An algorithm incorrectly classifies some congruent shapes as not congruent.
+  </Text>
+  <Text>Algorithm:</Text>
+  <Image
+    path=""/diagnostic-questions/algorithmsCongSimilarityv9-mbl-4.svg?versionId=Jxl1ggJuTLSvwBANSBdMUguY36KruMOH""
+    width={260}
+    height={360}
+    accessibilityDescription=""A flowchart determining whether two shapes are congruent. It begins with a Start oval at the top, leading to a parallelogram labeled Two shapes. From there, an arrow points downward to a diamond-shaped decision box asking, The shapes are the same type. If No, the path leads to a rectangle stating, The shapes are not congruent. If Yes, the flow continues downward to another decision box asking, All corresponding sides are equal. If No, the path again leads to The shapes are not congruent. If Yes, the flow moves downward to another decision box asking, All corresponding angles are equal. If No, it leads to The shapes are not congruent. If Yes, it leads to a rectangle stating, The shapes are congruent.""
+  />
+  <Text>
+    You observe that two congruent shapes are sometimes classified as not
+    congruent by this algorithm when one is a mirror image of the other
+    (reflection over a line).
+  </Text>
+  <Text>Which of the following best explains why?</Text>
+</>"	"{""<>
+  <Text>
+    The algorithm fails because it does not account for reflections in step{' '}
+    <LatexTextAtom expression=\""1\"" text=\"".\"" />
+  </Text>
+  {/* Student may think the issue is with shape types. */}
+</>"",""<>
+  <Text>
+    The algorithm fails because corresponding angles may be equal but in
+    different orientations.{' '}
+  </Text>
+  {/* Student may confuse orientation with angle equality. */}
+</>"",""<>
+  <Text>
+    The algorithm incorrectly assumes that shapes must be in the same
+    orientation to be congruent.
+  </Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The algorithm is correct; reflected shapes are not congruent.</Text>
+  {/* Student may think reflected shapes are not congruent. */}
+</>""}"
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	cef126fa-4c63-411f-b8eb-f8e2fdb7e518	True	Subtopic 8.01 Pythagoras’ theorem: to apply the theorem and solve for a side length, students must extract square roots. Item checks prerequisite skill of finding square roots of perfect squares, underpinning objectives like finding hypotenuse or other sides.	"<>{/* perfectSquareRootAU */}<Text>Evaluate <Latex expression=""\sqrt{4}"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26914	AC9M8M05	Rates	1	9de8e6ba-22e3-4d57-b23f-9c1f3a5de9bb	False	Cost-per-gram rate comparison is not a fundamental prerequisite for Pythagoras or trigonometric ratios; those topics require understanding of geometric ratios and square roots, not unit-price calculations.	"<>{/* bestBuysAU */}<Text>Yvonne is deciding which of two different cereals she should buy. </Text><Text>Choco Pops costs <Latex expression=""\$0.24"" /> for <Latex expression=""50"" /> grams and </Text><Text>Special Q costs <Latex expression=""\$0.30"" /> for <Latex expression=""100"" /> grams.</Text><Text>Which of the cereal brands is better value?</Text></>"	"{""<Text>Special Q</Text>"",""<Text>Choco Pops</Text>"",""<Text>They have the same value</Text>""}"
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	c43c9a43-b886-4425-9f34-8d13b8edfbd5	True	Trigonometry subtopic: definitions of sine/cosine require recognising similar right-angled triangles; LO: “define and use trigonometric ratios” and “altitude divides triangle into two similar ones”. Question checks prerequisite skill: identifying triangle similarity via equal angles and proportional sides.	"<>
+  <Text>An algorithm is used to determine if two polygons are similar.</Text>
+  <Image
+    path=""/diagnostic-questions/algorithmsCongSimilarityv9-mbl-2.svg?versionId=Q3ozy3ut.hzt3JMwLEBIxgVoHuEDFOnE""
+    width={260}
+    height={360}
+    accessibilityDescription=""A flowchart determining whether two polygons are similar. It begins with a Start oval at the top, leading to a parallelogram labeled Two polygons. From there, an arrow points downward to a diamond-shaped decision box asking, The two polygons are the same type. Two arrows emerge from this decision box: one labeled No leading to a rectangle that states, The polygons are not similar, and another labeled Yes leading downward to another decision box asking, All corresponding angles are equal. If No, the path again leads to The polygons are not similar. If Yes, the flow continues downward to another decision box asking, All corresponding sides are proportional. If No, it leads to The polygons are not similar. If Yes, it leads to a rectangle at the bottom stating, The polygons are similar.""
+  />
+  <Text>
+    Using this algorithm, determine whether the following two triangles are
+    similar:
+  </Text>
+  <List type=""numbered"">
+    <ListItem>
+      <Text>Triangle A</Text>
+      <List type=""bullet"">
+        <ListItem>
+          <Text>
+            Angles: <Latex expression=""30\degree"" />,{' '}
+            <Latex expression=""60\degree"" />, and{' '}
+            <Latex expression=""90\degree"" />
+          </Text>
+        </ListItem>
+        <ListItem>
+          <Text>
+            Sides: <Latex expression=""3 \operatorname{cm}"" />,{' '}
+            <Latex expression=""4 \operatorname{cm}"" /> and{' '}
+            <Latex expression=""5 \operatorname{cm}"" />
+          </Text>
+        </ListItem>
+      </List>
+    </ListItem>
+    <ListItem>
+      <Text>Triangle A</Text>
+      <List type=""bullet"">
+        <ListItem>
+          <Text>
+            Angles: <Latex expression=""30\degree"" />,{' '}
+            <Latex expression=""60\degree"" />, and{' '}
+            <Latex expression=""90\degree"" />
+          </Text>
+        </ListItem>
+        <ListItem>
+          <Text>
+            Sides: <Latex expression=""6 \operatorname{cm}"" />,{' '}
+            <Latex expression=""8 \operatorname{cm}"" />, and{' '}
+            <Latex expression=""10 \operatorname{cm}"" />
+          </Text>
+        </ListItem>
+      </List>
+    </ListItem>
+  </List>
+</>"	"{""<>
+  <Text>Yes, they are similar.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>No, because corresponding sides are not proportional.</Text>
+  {/* Student may think the sides are not in proportion.*/}
+</>"",""<>
+  <Text>No, because corresponding angles are not equal.</Text>
+  {/* Student may think the angles differ.*/}
+</>"",""<>
+  <Text>The algorithm cannot determine if they are similar.</Text>
+  {/* Student may think the algorithm is insufficient.*/}
+</>""}"
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	8c1b6b1b-8d63-4543-8403-b4522ba1a186	True	Topic: Trigonometry – Pythagoras. LO: “apply Pythagoras’ theorem to find the length of the hypotenuse.” Prerequisite skill: taking square roots of perfect squares (e.g., √49) to obtain side lengths after summing squares.	"<>{/* perfectSquareRootAU */}<Text>Evaluate <Latex expression=""\sqrt{49}"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	943f8494-24f3-413e-8fbe-2952e21a5553	True	Trigonometry 8.01 Pythagoras’ theorem LO ‘apply Pythagoras’ theorem to find the length of the hypotenuse’ requires computing or approximating square roots. Item tests the prerequisite skill of estimating √n by locating it between consecutive perfect-square integers.	"<>{/* squareRootIntervalAU */}<Text>Select the two consecutive whole numbers that <Latex expression=""\sqrt{30}"" /> lies between.</Text></>"	"{""<Text><Latex expression=\""4\"" />{/* Misunderstands consecutive or finding values square roots lie between */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""6\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""7\"" />{/* Misunderstands consecutive or finding values square roots lie between */}</Text>"",""<Text><Latex expression=\""29\"" />{/* Misunderstands finding values square roots lie between */}</Text>"",""<Text><Latex expression=\""31\"" />{/* Misunderstands finding values square roots lie between */}</Text>""}"
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	86c7380d-60a1-457d-a196-b7260bb83a09	True	Subtopic 8.01 Pythagoras’ theorem (LO: altitude divides triangle into two similar ones) relies on knowing when shapes are similar. Question checks prerequisite skill: recognising similarity via equal angles and proportional corresponding sides.	"<>
+  <Text>
+    You are creating an algorithm to determine if two quadrilaterals are
+    similar.
+  </Text>
+  <Text>
+    Which conditions must your algorithm verify to confirm similarity?
+  </Text>
+</>"	"{""<>
+  <Text>
+    {' '}
+    All angles are the same, and all corresponding side lengths are
+    proportional.{' '}
+  </Text>
+  {/* Correct answer. */}
+</>"",""<>
+  <Text>
+    All angles are the same, and all side lengths are exactly the same.
+  </Text>
+  {/* This is incorrect because if side lengths are exactly the same, that implies congruence rather than just similarity.   */}
+</>"",""<>
+  <Text>
+    {' '}
+    Only the angles need to be the same; side lengths do not matter at all.
+  </Text>
+  {/* This is incorrect because while angles must match, the side lengths must also be proportional for similarity.
+   */}
+</>"",""<>
+  <Text>
+    Only the side lengths need to be in proportion; angles do not matter.
+  </Text>
+  {/* This is incorrect because angles must match as well; proportional sides alone do not guarantee the same.  */}
+</>""}"
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	3a0ba047-e466-4696-af12-c03a06082a1a	True	Pythagoras’ theorem topic 8.01 needs learners to ‘apply the theorem to find side lengths’, i.e. compute √(a²+b²). Evaluating √144 and √64 tests the prerequisite skill of taking square roots of perfect squares, essential for that objective.	"<>{/* evaluateSquareRootExpressionsAU */}<Text>Evaluate <Latex expression=""\sqrt{144} + \sqrt{64}"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	4a5da4d6-c514-4a36-8f41-7fa2a134326c	False	Simplifying a numerical ratio (30:70 → 3:7) is not a foundational skill for applying Pythagoras’ theorem or using sine, cosine, and tangent; these topics rely more on right-triangle geometry, squares and square roots than on ratio simplification.	"<> {/* simplifyRatiosAU */}<Text>Enter <Latex expression=""30"" /> to <Latex expression=""70"" /> as a fully simplified ratio.</Text></>"	{}
+1240	23147	LanternOutcome-26877	AC9M7N01	Squares and square roots	2	3477868d-16ec-4058-921a-5bb5c39baf61	True	For subtopic 8.01 Pythagoras’ theorem, LO: apply the theorem to find a hypotenuse requires squaring side lengths and taking their square root. The item checks that prerequisite arithmetic skill with squares and square roots of integers.	"<>{/* evaluateSquareRootExpressionsAU */}<Text>Evaluate <Latex expression=""\sqrt{6^{2} + 8^{2}}"" />.</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	df2cab31-3a04-4733-bc9e-4ea0a52210d4	True	Subtopic 8.02 Trigonometric ratios (LO: express sine, cosine, tangent as fractions of side lengths) requires fluency with expressing part-to-whole relationships as fractions; the question tests that basic ratio/fraction skill.	"<>{/* quantityAsFractionAU */}<Text>Hiro received <Latex expression=""\$ 60"" /> as his salary from his part-time job. He saves <Latex expression=""\$ 39"" /> into his bank account. </Text><Text>What fraction of his salary is he saving? </Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	30e75d7e-b3a9-42c3-9db2-6c5ce788fb28	True	Subtopic 8.02 Trigonometric ratios – LO: “define and use the trigonometric ratios … as fractions of side lengths.”  Question checks the prerequisite skill of interpreting and solving numerical ratios, essential before working with side-length ratios like sin, cos, tan.	"<> {/*ratioProblem2PartsAU*/}<Text>Two kinds of pine trees, Bristlecone and Aleppo, are planted in rows. In each row the ratio of Bristlecone to Aleppo is <Latex expression=""10:9"" />.
+Altogether, <Latex expression=""3800"" /> trees are planted.</Text>
+
+<Text>How many Aleppo pines are planted?</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	2480ff79-4d88-424e-adfd-5d1932e49440	True	Subtopic 8.02 Trigonometric ratios needs students to “define and use sine, cosine, tangent as fractions of side lengths.” Simplifying 0.21 : 0.56 tests the prerequisite skill of forming and reducing numerical ratios, essential before applying trig ratios.	"<> {/* simplifyRatioDecimalAU*/}<Text>Enter <Latex expression=""0.21"" /> to <Latex expression=""0.56"" /> as a fully simplified ratio.</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	79c8436f-1d7c-4007-98d3-01d287ab1140	True	Trigonometric ratios (8.02) require defining sine, cosine, tangent as ratios of side lengths; this item checks the prerequisite ability to form and write a simple ratio (WALK:DON’T WALK), confirming foundational ratio‐representation skills.	"<> {/* writeRatiosAU */}<Text>The pedestrian crossing at a busy intersection displays the green WALK sign for one minute for every <Latex expression=""4"" /> minutes the red DON'T WALK sign is displayed. </Text><Text>Write a ratio for the time the WALK sign is displayed to the time the DON'T WALK sign is displayed.</Text></>"	{}
+1240	23147	LanternOutcome-26919	AC9M8SP04	Algorithms for congruency and similarity	1	77ebd2de-862b-439f-a650-54b66ea977bb	True	Topic Trigonometry – LO: define and use sine, cosine, tangent relies on similar right-triangles. Question checks prerequisite skill of distinguishing similarity (same shape, different size) from congruence, ensuring students grasp triangle similarity before trig ratios.	"<>
+  <Text>An algorithm classifies pairs of quadrilaterals.</Text>
+  <Image
+    path=""/diagnostic-questions/algorithmsCongSimilarityv9-mbl-3.svg?versionId=3XFRjPQjtx5eb7Tpek1epjBPTw56qEHk""
+    width={260}
+    height={360}
+    accessibilityDescription=""A flowchart determining whether two quadrilaterals are congruent, similar, or neither. It begins with a Start oval at the top, leading to a parallelogram labeled Two quadrilaterals. From there, an arrow points downward to a diamond-shaped decision box asking, The two quadrilaterals are the same type. If No, the path leads to a rectangle stating, The quadrilaterals are neither congruent nor similar. If Yes, the flow continues downward to another decision box asking, All corresponding angles are equal. If No, the path again leads to The quadrilaterals are neither congruent nor similar. If Yes, the flow moves downward to another decision box asking, All corresponding sides are equal. If Yes, it leads to a rectangle stating, The quadrilaterals are congruent. If No, the path moves to another decision box asking, All corresponding sides are proportional. If No, it leads to The quadrilaterals are neither congruent nor similar. If Yes, it leads to a rectangle stating, The quadrilaterals are similar.""
+  />
+  <Text>
+    Which of the following best describes the classification made by this
+    algorithm when comparing two rectangles of different sizes but the same
+    shape?
+  </Text>
+</>"	"{""<>
+  <Text>They are congruent.</Text>
+  {/* Student may think same shape implies congruence regardless of size.  */}
+</>"",""<>
+  <Text>They are similar.</Text>
+  {/* Correct Answer  */}
+</>"",""<>
+  <Text>They are neither congruent nor similar.</Text>
+  {/* Student may think same shape implies congruence regardless of size.  */}
+</>"",""<>
+  <Text>The algorithm cannot classify them. </Text>
+  {/* Student may think same shape implies congruence regardless of size.  */}
+</>""}"
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	b515d45f-2ba8-49c7-8858-5fab983de05d	True	Trigonometric ratios (8.02) require students to interpret and manipulate ratios of side lengths (e.g., sin θ = opposite/hypotenuse). This item checks the prerequisite skill of working with ratios quantitatively, confirming readiness for those objectives.	"<> {/* divideQuantityByRatio3PartsAU*/}<Text>A restaurant makes a salad dressing using a  <Latex expression=""1:2:6"" /> ratio of mustard to vinegar to oil.</Text>
+
+<Text>If they need to make <Latex expression=""1800"" /> mL of dressing for the night, how many mL of oil should be added?</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	8cda5bc7-91cc-493a-87c6-e4bc59f2b312	True	Subtopic 8.02 Trigonometric ratios needs students to “express the trigonometric ratios as fractions of side lengths.” Forming the fraction 14/20 (and simplifying) checks the prerequisite skill of representing a part-whole situation as a fraction/ratio.	"<>{/* quantityAsFractionAU */}<Text> Jun scores <Latex expression=""14"" /> marks on a test with <Latex expression=""20"" /> questions.  </Text><Text>What fraction of the questions did Jun answer correctly? </Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	a1f9c884-dae8-4803-af3b-1e9f60d6aab1	False	Simplifying the ratio of two fractions is not essential to applying Pythagoras’ theorem or basic trigonometric ratios; students can progress without this particular fraction-ratio manipulation skill.	"<> {/* simplifyRatioFractionAU   */}<Text>Enter <Latex expression=""\dfrac{1}{5}"" /> to <Latex expression=""\dfrac{8}{9}"" /> as a fully simplified ratio.</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	480c2e7f-216c-4891-bf34-f74894eabf7d	True	Subtopic 8.02 Trigonometric ratios (LO: define and use sine, cosine, tangent) requires fluency with ratios; this item checks the prerequisite skill of scaling and interpreting a given ratio to find an unknown quantity.	"<>  {/* ratioProblem2PartsAU */}<Text>At a sporting event, the ratio of security guards to spectators is <Latex expression=""1:120"" />. If <Latex expression=""8400"" /> spectators attend the event, how many security guards will be required?</Text></>"	{}
+1240	23147	LanternOutcome-26884	AC9M7N08	Recognise, represent and use ratios	2	b062296d-c546-4035-88b9-26626d8dbce5	True	Trigonometry 8.02 requires students to “express trigonometric ratios as fractions of side lengths.” Computing 112⁄250 from counts tests the prerequisite skill of forming and simplifying fractions/ratios, confirming readiness for ratio-based trigonometric work.	"<>{/* quantityAsFractionAU */}<Text>A manager of a department store surveyed <Latex expression=""250"" /> of its customers. <Latex expression=""138"" /> said they were satisfied with their shopping experience.</Text><Text>What fraction of the customers said they were <Bold>not</Bold> satisfied with their shopping experience? </Text></>"	{}

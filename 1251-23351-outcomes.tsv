@@ -1,0 +1,3 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1251	23351	LanternOutcome-26935	AC9M9SP01	Define sine, cosine and tangent ratios	1	False	Circle theorems, similarity, congruence don’t rely on defining sine/cosine; trig ratios exceed prerequisite needs here.
+1251	23351	LanternOutcome-26933	AC9M9M03	Right-angled triangle problems 9	2	True	Similarity and angle skills in right triangles underpin triangle similarity tests and proofs, foundational for many objectives on similarity, congruence and circle geometry.

@@ -1,0 +1,317 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	6f0ab54d-066d-458d-bcc9-61ae79ee06aa	False	Directly tests LO 15.02 (calculate probability and express as percentage), so not just prerequisite knowledge but the target content itself.	"<>{/* probFracDecPerAU */}<Text>Yuri has a bag of <Latex expression=""10"" /> marbles. <Latex expression=""1"" /> of them is blue.</Text><Text>Yuri reaches into the bag and pulls out one marble.</Text><Text>What is the probability of Yuri picking the blue marble as a percentage?</Text></>"	{}
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	548065b2-71f2-4873-8c4f-810bb73808d5	True	Subtopic 15.02 Probability as a number: to calculate event probabilities, students must first recognise 1/2 probability from simple cases. Item checks prerequisite skill of computing probability from basic sample space and interpreting it on 0–1 scale.	"<>{/* probFracDecPerAU */}<Text>Which event has a probability of <Latex expression=""\frac{1}{2}"" />?</Text></>"	"{""<Text>Picking a blue marble out of a jar which has an equal number of blue, red, and green marbles.{/* A student might choose this option if they read 'equal number' but don't realise that there are three different colours of marble present. */}</Text>"",""<Text>Rolling a standard six-sided die and getting an even number.{/* Correct response */}</Text>"",""<Text>Being randomly chosen out of a group of <Latex expression=\""4\""/> people.{/* This distractor could do with some work. */}</Text>""}"
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	f449ad37-9792-4276-9c99-0f83b966edc4	True	Subtopic 15.02 Probability as a number aims to calculate event probabilities. This item checks the prerequisite skill of using complementary events (total probability =1) and handling fractions—essential before applying the probability formula in new contexts.	"<> {/* sumProbabilitiesAU*/}<Text>A jar contains <Latex expression=""10"" /> marbles in total. Some of the marbles are blue and the rest are red.</Text><Text>If the probability of picking a red marble is <Latex expression=""\frac{9}{10}"" />, what is the probability of picking a blue marble?</Text></>"	{}
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	c81fb974-4ed2-43c8-ade5-b8381b49c633	False	Question tests identifying events with probability near 1, which is part of upcoming objective “understand probability on a number line”; it assesses the new content, not a prior prerequisite skill.	"<>{/*probabilityRangeAU*/}<Text>Which of these events has a probability closest to <Latex expression=""1"" />?</Text></>"	"{""<Text>The sun will not come up tomorrow.</Text>"",""<Text>The sun will come up tomorrow.</Text>"",""<Text>It will be cloudy tomorrow.</Text>"",""<Text>It will be raining tomorrow.</Text>""}"
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	e6c98c20-5782-42c8-b791-ad20fdec8c1a	False	Requires calculating theoretical probability and expressing as %, which is a core objective of upcoming subtopics, not a prior foundational skill.	"<>{/* probFracDecPerAU */}<Text>The spinner shown below is spun once.</Text><Image path=""/owl-dq-images/fe7a7862-c2be-4cf7-9ada-d2417fc37c6c.svg?versionId=MHKm2zDMDgoRrp0IM5Enh6GZc_BrAAZx"" width={260} height={260}  accessibilityDescription=""A spinner divided into 10 coloured regions of equal size. Moving clockwise, the colours of the parts are red, blue, yellow, blue, green, green, blue, red, blue, and red.""/><Text>What is the probability that it lands on blue as a percentage?</Text></>"	{}
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	78ff9c7b-5ff1-49b1-b8c1-d393963093a7	False	Interpreting a probability of 0 is itself one of the stated learning objectives (15.02: understand significance of probability on a number line), so the item tests the new content rather than prerequisite knowledge.	"<> {/*probabilityRangeAU*/}<Text>A probability of <Latex expression=""0"" /> means:</Text></>"	"{""<Text>an event is impossible.</Text>"",""<Text>an event is certain to occur.</Text>"",""<Text>an event is unlikely to occur.</Text>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	67ef3ebd-27a2-4140-82ec-2509e9645843	True	Probability topic – before calculating or interpreting theoretical/experimental probabilities students must grasp that small-sample rolls vary. Checks prerequisite skill of recognising variation in repeated chance experiments, supporting objectives like predicting outcomes and analysing experimental data.	"<>
+  <Text>
+    When you roll a six-sided die <Latex expression=""12"" /> times, what would
+    you most likely observe?
+  </Text>
+</>"	"{""<>
+  <Text>Exactly two rolls for each number.</Text>
+  {/*Suggests perfect even distribution. Misunderstanding chance variation. .*/}
+</>"",""<>
+  <Text>Some numbers rolled more times than others.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>No numbers repeated.</Text>
+  {/*Implies impossible scenario. Not recognising probability.*/}
+</>"",""<>
+  <Text>Always rolling the same number.</Text>
+  {/*Shows lack of understanding about random events. Thinking chance events are predictable. */}
+</>""}"
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	eb75ece6-3b82-49d5-b2e6-df83bd784441	False	Item directly requires computing theoretical probabilities, a core aim of subtopic 15.03, not a distinct prerequisite skill; thus it assesses the upcoming learning objective rather than readiness for it.	"<>{/*probabilityRangeAU*/}<Text>A jar containing <Latex expression=""20"" /> marbles has <Latex expression=""5"" /> blue marbles, <Latex expression=""12"" /> yellow marbles, and <Latex expression=""3"" /> red marbles. Arnie pulls out a marble at random.</Text><Text>Which outcome has a probability between <Latex expression=""0.5"" /> and <Latex expression=""1"" />? </Text></>"	"{""<Text>Pulling out a blue marble.</Text>"",""<Text>Pulling out a red marble.</Text>"",""<Text>Pulling out a yellow marble.</Text>"",""<Text>Pulling out a blue or red marble.</Text>""}"
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	44680bc9-0ac1-461c-b8ec-34a9d7656f55	False	Requires calculating probability of events—a main upcoming LO—so it assesses the target skill, not a prior prerequisite.	"<>{/* probFracDecPerAU */}<Text>Which of these events has a probability of <Latex expression=""20\%"" />?</Text></>"	"{""<Text>Rolling a <Latex expression=\""1\""/> on a standard die.{/* This option is about 16.6%. A student might choose this option if they think '1 good outcome and 5 bad outcomes means 1 in 5 which is 20%'. */}</Text>"",""<Text>Being randomly chosen out of a group of <Latex expression=\""20\""/> people.{/* A student might choose this option if they think that 20% means 1/20 instead of 20/100. */}</Text>"",""<Text>Randomly choosing the dog from a group of <Latex expression=\""1\""/> dog and <Latex expression=\""4\""/> cats.{/* Correct response */}</Text>""}"
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	e67213e3-a074-4168-aed5-6c20e8229c08	True	Probability as a number: upcoming objectives require calculating P(event)=favourable/total and interpreting 0–1 values. This item checks the prerequisite skill of matching 0.5 to an event comprising half the equally-likely die outcomes.	"<> {/* probabilityRangeAU   */}<Text>Clara rolls a standard six-sided die.</Text><Image path=""/owl-dq-images/edb48a3c-eb7f-4851-a7a1-76b7e78c98aa.svg?versionId=9lWrpfX_78NFVkxzzk9DBFhVnLF60G.e"" width={260} height={260}  accessibilityDescription=""A six-sided die. "" /><Text>Which of the following outcomes has a probability of <Latex expression=""0.5"" />?</Text></>"	"{""<Text>Rolling a <Latex expression=\""1\"" />.</Text>"",""<Text>Rolling a <Latex expression=\""1\"" /> or a <Latex expression=\""2\"" />.</Text>"",""<Text>Rolling a <Latex expression=\""1, 2\"" /> or <Latex expression=\""3\"" />.</Text>"",""<Text>Rolling a <Latex expression=\""1, 2, 3, 4, 5\"" /> or <Latex expression=\""6\"" />.</Text>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	8e6bd4d6-88db-4c30-ae92-245c1d77111b	True	Language of probability – before grouping outcomes into events, students must identify possible outcomes; question checks prerequisite skill of extracting sample-space outcomes from experimental data.	"<>
+  <Text>
+    A spinner was spun <Latex expression=""20"" /> times with these results:
+  </Text>
+  <List type=""bullet"">
+    <ListItem>
+      Red: <Latex expression=""7"" /> times
+    </ListItem>
+    <ListItem>
+      Blue: <Latex expression=""5"" /> times
+    </ListItem>
+    <ListItem>
+      Green: <Latex expression=""8"" /> times
+    </ListItem>
+  </List>
+  <Text>What can you say about the spinner's possible colours?</Text>
+</>"	"{""<>
+  <Text>The spinner only has one colour.</Text>{' '}
+  {/*Ignores the other two colours mentioned in the results.*/}
+</>"",""<>
+  <Text>The spinner has red, blue, and green sections.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The spinner has two colours only.</Text>
+  {/*Miscounts the number of colours mentioned in the result.*/}
+</>"",""<>
+  <Text>The spinner has four colours</Text>
+  {/*Miscounts the number of colours mentioned in the result.*/}
+</>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	ee3c6269-8dda-4060-9fb9-cd4fcdfd62fe	True	Subtopic 15.04 Experimental probability — objective: analyse experimental data and interpret results. Question checks prerequisite skill of recognising natural variation in repeated chance trials, essential before calculating or comparing experimental/theoretical probabilities.	"<>
+  <Text>
+    If you toss a coin <Latex expression=""10"" /> times, what would you expect to
+    see in your results?
+  </Text>
+</>"	"{""<>
+  <Text>Always the same result.</Text>
+  {/*Shows lack of understanding about random events. Thinking chance events are predictable. */}
+</>"",""<>
+  <Text>
+    Exactly <Latex expression=\""5\"" /> heads and <Latex expression=\""5\"" /> tails
+    every time.
+  </Text>
+  {/*Suggests perfect even distribution Misunderstanding chance variation. */}
+</>"",""<>
+  <Text>No heads at all.</Text>
+  {/*Implies impossible scenario.Not recognising probability.*/}
+</>"",""<>
+  <Text>Some variation in heads and tails.</Text>
+  {/* Correct answer */}
+</>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	33cb39d2-3886-4ef8-8e92-b984d548c538	True	Probability; upcoming LOs include analysing experimental probability and grouping outcomes. Item checks prerequisite ability to recognise variability in repeated spinner trials, a foundational concept before calculating or interpreting probabilities.	"<>
+  <Text>
+    If you spin a spinner with red, blue, and green sections{' '}
+    <Latex expression=""15"" /> times, what might your results look like?
+  </Text>
+</>"	"{""<>
+  <Text>Different numbers of times for each colour.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>Always landing on the same colour.</Text>
+  {/* Shows lack of understanding about random events. Thinking chance events are predictable. */}
+</>"",""<>
+  <Text>No spins on one colour.</Text>
+  {/* Implies impossible scenario. Not recognising probability. */}
+</>"",""<>
+  <Text>
+    Exactly <Latex expression=\""5\"" /> times for each colour.
+  </Text>
+  {/* Suggests perfect even distribution. Misunderstanding chance variation. */}
+</>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	3b099aec-b5dc-4059-92d5-1bcbb266e6f4	False	Question directly assesses calculating experimental probability—an explicit learning objective of subtopic 15.04—rather than a prerequisite skill.	"<> {/* experimentalProbAU*/}<Text>A die is rolled <Latex expression=""100"" /> times. The results are shown in the table.</Text><TabularData columnTitles={['Result', 'Frequency']} columnTitlesAs=""text"" rowData={[['1', '17'], ['2', '11'], ['3', '12'], ['4', '15'], ['5', '17'], ['6', '28']]} rowDataAs=""latex"" /><Text>What was the experimental probability that it landed on a <Latex expression=""2"" />? Express your answer as a decimal.</Text></>"	{}
+1234	23060	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	1	dad97a10-d579-4e5a-81dd-d70223d4d629	False	Question targets upcoming objective (interpreting probability on 0–1 scale as certain/impossible). It assesses the very concept to be taught rather than prior foundational skill, so not suitable as a readiness pre-test item.	"<>{/* probabilityRangeAU */} <Text>The probability of an event can equal any number from    <Latex expression=""0"" /> to <Latex expression=""1"" />.</Text><Text> If the probability of an event is <Latex expression=""1"" />, what is the likelihood of the event? </Text></>"	"{<Text>Impossible</Text>,""<Text>Even chance</Text>"",<Text>Certain</Text>}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	cedc5d7d-4235-471a-93cb-c5b447a72120	False	Directly tests upcoming learning objective (calculate experimental probability), not prerequisite knowledge.	"<> {/*experimentalProbAU*/}<Text><Latex expression=""1000"" /> computers were tested at a factory with <Latex expression=""15"" /> found to be faulty.</Text><Text> What is the experimental probability that a computer at this factory will be faulty? Give your answer as a fraction.</Text></>"	{}
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	0c2d4022-a7ab-4130-90e5-095e496361f3	False	Calculating experimental probability is an explicit objective of the upcoming unit, so the item tests the new content, not prior skills.	"<> {/*experimentalProbAU*/} <Text>A coin was flipped <Latex expression=""100"" /> times with <Latex expression=""61"" /> tails recorded.</Text><Text> What is the experimental probability of flipping tails with this coin? Give your answer as a fraction.</Text></>"	{}
+1234	23060	LanternOutcome-26836	AC9M5N03	Compare and order and plot fractions	2	dfe8507e-64c3-4f2a-a409-01d1e58a60d8	True	Probability-as-number subtopic needs students to interpret probabilities on the 0–1 number line; objective: “understand significance of probability on a number line.” Question checks prerequisite skill of locating/identifying a fraction on that 0–1 line.	"<>
+  {/* plotfFractionsAU */}
+  <Text>What fraction is marked on this number line?</Text>
+  <NumberLine
+    width={260}
+    height={260}
+    min={0}
+    max={1}
+    majorTickInterval={1}
+    minorTickInterval={0.11111}
+    numberFormat={'improperFraction'}
+  >
+    <NLPoint value={0.11111} />
+  </NumberLine>
+</>"	{}
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	3b29b50c-635d-4c63-bc79-2aa8d778ffc3	False	Item directly assesses upcoming objective (calculate experimental probability), not prior knowledge, so it isn’t suitable for readiness check.	"<>{/* experimentalProbAU*/}<Text>James watched cars drive past his house for five minutes. In this time <Latex expression=""20"" /> cars went by, and <Latex expression=""7"" /> of those cars were white.</Text><Text>What is the experimental probability that the next car to drive past will be white? Give your answer as a fraction.</Text></>"	{}
+1234	23060	LanternOutcome-26836	AC9M5N03	Compare and order and plot fractions	2	7c50bf1a-cd55-4c11-ba80-05579fd02d6f	True	Probability as a number/theoretical probability LOs require comparing probabilities on a number line and expressing them as fractions. Ordering unit fractions checks the prerequisite skill of comparing fractional magnitudes, foundational before interpreting which event is more/less likely.	<>{/* orderUnitFractionsAU */}<Text>Which fraction is the smallest?</Text></>	"{""<> <Latex expression=\""\\dfrac{1}{2}\"" />{/* Mistaking the smallest number in the denominator for the smallest fraction*/}</>"",""<> <Latex expression=\""\\dfrac{1}{3}\"" />{/* Another distractor*/}</>"",""<> <Latex expression=\""\\dfrac{1}{4}\"" />{/* Another distractor*/}</>"",""<> <Latex expression=\""\\dfrac{1}{5}\"" />{/* Correct response*/}</>""}"
+1234	23060	LanternOutcome-26836	AC9M5N03	Compare and order and plot fractions	2	5a40b9b7-af63-401d-8606-a77aae19ee54	True	Subtopic 15.02 Probability as a number (LO: interpret probability values on a number line) requires comparing magnitudes of fractions between 0 and 1. Ordering unit fractions tests that prerequisite fraction-comparison skill, ensuring students can judge which probability is larger.	<>{/*orderUnitFractionsAU  */}<Text>Select the two fraction lists that are ordered from largest to smallest.</Text></>	"{""<><Latex expression=\""\\dfrac{1}{2},\\,\\dfrac{1}{5},\\,\\dfrac{1}{8}\"" />{/* Correct response*/}</>"",""<><Latex expression=\""\\dfrac{1}{10},\\,\\dfrac{1}{9},\\,\\dfrac{1}{8}\"" />{/* smallest to largest*/}</>"",""<><Latex expression=\""\\dfrac{1}{3},\\,\\dfrac{1}{4},\\,\\dfrac{1}{5}\"" />{/* Correct response */}</>"",""<><Latex expression=\""\\dfrac{1}{4},\\,\\dfrac{1}{6},\\,\\dfrac{1}{5}\"" />{/* no order*/}</>"",""<><Latex expression=\""\\dfrac{1}{4},\\,\\dfrac{1}{3},\\,\\dfrac{1}{2}\"" />{/* smallest to largest*/}</>"",""<><Latex expression=\""\\dfrac{1}{6},\\,\\dfrac{1}{8},\\,\\dfrac{1}{3}\"" />{/* no order*/}</>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	edb74678-2ae8-4079-8d38-94d72f247cd1	False	Assesses predicting outcomes using probability—an explicit upcoming learning objective, not a prerequisite skill.	"<>{/*conductChanceExpLargeTrialsAU */}<Text>Georgia is drawing a card out of a deck of ten cards, labelled from <Latex expression=""1"" />  to <Latex expression=""10"" /> .</Text>
+
+<Text>She drew a card and returned it ten times.  Five times she pulled out the card labelled <Latex expression=""6"" />.</Text><Text>If Georgia were to draw and return another one hundred cards then which of the following statements are correct?</Text></>"	"{""<Text>She is likely to draw the card labelled <Latex expression=\""6\"" /> five times. {/* A student might choose this option if they assume that because the 6 card has already been drawn so many times it won't be drawn again. */} </Text>"",""<Text>She is likely to draw the card labelled <Latex expression=\""6\"" /> ten times.  {/* Correct response. */} </Text>"",""<Text>She is likely to draw the card labelled <Latex expression=\""6\"" /> fifty times.  {/* A student might choose this option if they assume the experimental probability will not tend towards the expected probability. */} </Text>""}"
+1234	23060	LanternOutcome-26833	AC9M4P02	Describe results for repeated chance experiments	2	aed4507a-95c9-4a77-ad43-2b198e207d00	False	Predicting long-run coin-toss outcomes is itself an objective in Experimental/Theoretical probability, not a foundational prerequisite skill.	"<> {/*conductChanceExpLargeTrialsAU */}<Text>Tori tossed a coin <Latex expression=""10"" /> times and had <Latex expression=""8"" /> heads and <Latex expression=""2"" /> tails.  Choose the correct statement. </Text></>"	"{""<Text>If Tori tossed the coin <Latex expression=\""100\"" /> times she would get exactly <Latex expression=\""80\"" /> heads and <Latex expression=\""2\"" /> tails. {/* A student might choose this option if they assume the experimental probability will not tend towards the expected probability. */}</Text>"",""<Text>If Tori tossed the coin <Latex expression=\""100\"" /> times the result would be closer to <Latex expression=\""50\"" /> of each.{/* Correct response. */}</Text>"",""<Text>If Tori tossed the coin <Latex expression=\""100\"" /> times she would get nearly <Latex expression=\""100\"" /> heads, as heads is most popular.{/* A student might choose this option if they assume the unexpected experimental probability will become more extreme. */}</Text>"",""<Text>If Tori tossed the coin <Latex expression=\""100\""/> times she would get exactly <Latex expression=\""50\"" /> heads and <Latex expression=\""50\"" /> tails.{/* A student might choose this option if they do not realise there is an expected probability of fifty percent. */}</Text>""}"
+1234	23060	LanternOutcome-26836	AC9M5N03	Compare and order and plot fractions	2	446037a4-927e-46d2-bbce-56c28da67b0a	True	Subtopic 15.02 (probability as a number) expects students to interpret probabilities on a 0–1 number line. Identifying 1⁄6’s position checks the prerequisite skill of plotting common fractions on a number line, needed before tackling those learning objectives.	"<>
+  {/* plotfFractionsAU */}
+  <Text>
+    Which of these images shows <Latex expression=""\dfrac{1}{6}"" /> on a number
+    line?
+  </Text>
+</>"	"{""<>
+  {' '}
+  <NumberLine
+    width={260}
+    height={260}
+    min={0}
+    max={1}
+    majorTickInterval={1}
+    minorTickInterval={0.2}
+  >
+    <NLPoint value={0.2} />
+  </NumberLine>
+  {/* Mistakenly thinking the 6 marks makes sixths not fifths*/}
+</>"",""<>
+  {' '}
+  <NumberLine
+    width={260}
+    height={260}
+    min={0}
+    max={1}
+    majorTickInterval={1}
+    minorTickInterval={0.166667}
+  >
+    <NLPoint value={0.166667} />
+  </NumberLine>
+  {/* Correct response*/}
+</>"",""<>
+  {' '}
+  <NumberLine
+    width={260}
+    height={260}
+    min={0}
+    max={1}
+    majorTickInterval={1}
+    minorTickInterval={0.142857}
+  >
+    <NLPoint value={0.142857} />
+  </NumberLine>
+  {/* Mistakenly thinking the 8 marks makes sixths not sevenths*/}
+</>"",""<>
+  {' '}
+  <NumberLine
+    width={260}
+    height={260}
+    min={0}
+    max={1}
+    majorTickInterval={1}
+    minorTickInterval={0.125}
+  >
+    <NLPoint value={0.125} />
+  </NumberLine>
+  {/* Mistakenly thinking the 6 marks makes sixths not eighths*/}
+</>""}"
+1234	23060	LanternOutcome-26836	AC9M5N03	Compare and order and plot fractions	2	82b6e3e9-6ea3-4dac-95d7-7d1b7255e009	True	15.02 Probability as a number: students must interpret and compare probability values on a number line. Comparing 1/3 and 1/4 checks the prerequisite skill of ordering fractions before judging which event is more likely.	"<>
+  {/* compareUnitFractionsAU */}
+  <Text>
+    Jan is comparing two fractions, but is unsure which symbol goes in the box.{' '}
+    <Latex displayMode expression=""\dfrac{1}{3} ⬚  \dfrac{1}{4}"" />
+  </Text>
+  <Text>Choose the correct symbol to make the statement true.</Text>{' '}
+</>"	"{""<>
+  {' '}
+  <Latex expression=\""=\"" />
+  {/* Another distractor */}
+</>"",""<>
+  {' '}
+  <Latex expression=\""<\"" />
+  {/* Mistaking the smallest number in the denominator for the smallest fraction */}
+</>"",""<>
+  {' '}
+  <Latex expression=\"">\"" />
+  {/* Correct response */}
+</>""}"
+1234	23060	LanternOutcome-26855	AC9M5P02	Use frequency to compare outcomes	2	ff712365-490f-4bdf-9fd4-ccf22402ac0b	True	Probability (subtopics 15.01–15.03) need students to calculate probability using counts and identify most-likely events. Question checks prerequisite skill: counting outcomes and comparing frequencies to judge likelihood before formal probability calculations.	"<>
+  <Text>
+    A bag contains <Latex expression=""4"" /> red, <Latex expression=""3"" /> blue,
+    and <Latex expression=""2"" /> green marbles.
+  </Text>
+  <Text>
+    If a marble is randomly selected from the bag, which colour is most likely
+    to be drawn?
+  </Text>
+</>"	"{""<Text>
+  Red, with probability <Latex expression=\""\\frac{4}{9}\"" />
+  {/* Correct answer */}
+</Text>"",""<Text>
+  Blue, with probability <Latex expression=\""\\frac{3}{9}\"" />
+  {/*They miscalculated or overlooked that red has a higher probability */}
+</Text>"",""<Text>
+  Green, with probability <Latex expression=\""\\frac{2}{9}\"" />
+  {/*Students might have correctly calculated the probability for green marbles but misinterpret the question */}
+</Text>"",""<Text>
+  They are all equally likely.
+  {/*Students might assume all colours are equally likely, ignoring the different quantities */}
+</Text>""}"
+1234	23060	LanternOutcome-26855	AC9M5P02	Use frequency to compare outcomes	2	98c77e3b-11d6-4cfa-aa25-3fda874142d1	True	For Probability as a Number / Language of Probability, LO: “calculate the probability of an event” and “group outcomes into events.” Question checks prerequisite skill of comparing counts/frequencies to decide which event is likeliest before formal probability calculations.	"<>
+  <Text>
+    A fish tank contains <Latex expression=""4"" /> goldfish,{' '}
+    <Latex expression=""4"" /> guppies, and <Latex expression=""2"" /> angelfish.
+  </Text>
+  <Text>
+    If a fish is randomly caught from the tank, which type of fish is most
+    likely to be caught?
+  </Text>
+</>"	"{""<Text>
+  Goldfish and guppies
+  {/* Correct answer */}
+</Text>"",""<Text>
+  Guppies and angelfish
+  {/*Incorrect calculation of the probabilities. Goldfish and guppies have the same quantity.*/}
+</Text>"",""<Text>
+  Angelfish and goldfish
+  {/*Incorrect calculation of the probabilities. Goldfish and guppies have the same quantity. */}
+</Text>"",""<Text>
+  Goldfish, guppies and angelfish
+  {/*Students might assume all fish are equally likely, overlooking the different quantities of each type */}
+</Text>""}"
+1234	23060	LanternOutcome-26855	AC9M5P02	Use frequency to compare outcomes	2	0c40e789-193e-4f72-8978-e93634db276c	False	Question directly assesses calculating/comparing probabilities, which is an upcoming learning objective (15.01–15.02), not a foundational skill from earlier coursework.	"<>
+  <Text>
+    A bag contains <Latex expression=""3"" /> red marbles and{' '}
+    <Latex expression=""5"" /> blue marbles.
+  </Text>
+  <Text>
+    If a marble is randomly selected from the bag, which colour is more likely
+    to be drawn?
+  </Text>
+</>"	"{""<Text>
+  Red, with probability <Latex expression=\""\\frac{3}{8}\"" />
+  {/*calculated 𝑃(Red)=3/8 but didn’t compare it to 𝑃(Blue)=5/8 */}
+</Text>"",""<Text>
+  Blue, with probability <Latex expression=\""\\frac{5}{8}\"" />
+  {/* Correct answer */}
+</Text>"",""<Text>
+  Both colours are equally likely
+  {/*They assumed red and blue marbles were equal in number */}
+</Text>"",""<Text>
+  Not enough information to determine
+  {/*Students may think additional details, like the size of the bag or prior outcomes, are necessary to decide which colour is more likely */}
+</Text>""}"
+1234	23060	LanternOutcome-26855	AC9M5P02	Use frequency to compare outcomes	2	1675b28d-9bf0-463f-a659-9984bce31a67	True	Probability topic (15.01 Language of probability) needs learners to ‘group outcomes … and sort them into categories of likelihood.’ Item checks prerequisite skill of comparing counts to recognise equally likely events, underpinning later probability calculations.	"<>
+  <Text>
+    A drawer contains <Latex expression=""3"" /> pairs of black socks,{' '}
+    <Latex expression=""3"" /> pairs of white socks, and <Latex expression=""3"" />{' '}
+    pairs of grey socks.
+  </Text>
+  <Text>
+    If a pair of socks is randomly taken from the drawer, which colour is most
+    likely to be chosen?
+  </Text>
+</>"	"{""<Text>
+  Black, with probability <Latex expression=\""\\frac{3}{9}\"" />
+  {/*Students calculate 3/9 for black but ignored that all colours have the same probability */}
+</Text>"",""<Text>
+  White, with probability <Latex expression=\""\\frac{3}{6}\"" />
+  {/*Students miscalculated the total */}
+</Text>"",""<Text>
+  Grey, with probability <Latex expression=\""\\frac{3}{12}\"" />
+  {/*Students miscalculated the total */}
+</Text>"",""<Text>All colours are equally likely.{/* Correct answer */}</Text>""}"
+1234	23060	LanternOutcome-26855	AC9M5P02	Use frequency to compare outcomes	2	960a779e-08ff-4f16-9b7a-d5c305627a47	False	Question directly covers LO ‘calculate/apply probability in real-world situations’ and ‘identify most likely event’, so it tests the new content, not a pre-requisite skill.	"<>
+  <Text>
+    A basket contains <Latex expression=""2"" /> apples, <Latex expression=""3"" />{' '}
+    oranges, and <Latex expression=""5"" /> bananas.
+  </Text>
+  <Text>
+    If a fruit is randomly selected from the basket, which type of fruit is most
+    likely to be chosen?
+  </Text>
+</>"	"{""<Text>
+  Apples, with probability <Latex expression=\""\\frac{2}{10}\"" />
+  {/*Students overlooked the biggest quantity */}
+</Text>"",""<Text>
+  Apples, with probability <Latex expression=\""\\frac{2}{8}\"" />
+  {/*Students used the quantity of apples as numerator and added the quantities of oranges and bananas as denominator */}
+</Text>"",""<Text>
+  Oranges, with probability <Latex expression=\""\\frac{3}{10}\"" />
+  {/*Students overlooked the biggest quantity */}
+</Text>"",""<Text>
+  Oranges, with probability <Latex expression=\""\\frac{3}{7}\"" />
+  {/*Students used the quantity of oranges as numerator and added the quantities of apples and bananas as denominator */}
+</Text>"",""<Text>
+  Bananas, with probability <Latex expression=\""\\frac{5}{10}\"" />
+  {/* Correct answer */}
+</Text>"",""<Text>
+  Bananas, with probability <Latex expression=\""\\frac{5}{5}\"" />
+  {/*Students may have focused only to Bananas*/}
+</Text>""}"

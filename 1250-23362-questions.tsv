@@ -1,0 +1,232 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	e7fa50aa-db92-4919-b898-3d47e7fe3eb9	True	Quadratics require manipulating numeric coefficients (e.g., in discriminant b²–4ac or factorising 0.3x²+2x). LO: solve quadratic equations; prerequisite: fluent multiplication of decimals with integers to handle coefficients accurately.	"<>{/* multiplyDecimalWholeAU */}<Text>What is <Latex expression=""2 \times 0.3"" />?</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	e61f626d-4935-4d89-94b1-d273eaf85e99	False	Decimal division is not a fundamental prerequisite for solving or graphing quadratics; algebraic manipulation skills are needed instead.	"<>{/* divideDecimalsAU */}<Text>Fred is reading books for charity. For every book that he reads, his sponsors give him <Latex expression=""\$8.20"" />. So far he has raised <Latex expression=""\$90.20"" />. How many books has he read?</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	8f9750cd-2eb6-4082-b9d1-f525de3a2c94	False	Exact decimal division is routine arithmetic, not a key foundational skill for factorising, graphing, or solving quadratic equations.	"<>{/* divideDecimalsAU */}<Text>Evaluate <Latex expression=""63.9 \div 3"" /> as a decimal.</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	65f990f2-11c7-4fc4-af57-15f170669cc5	True	Quadratics (e.g. completing the square) require dividing coefficients by numbers; LO: “solve quadratic equations by completing the square.” Item checks prerequisite arithmetic skill: accurate division of positive rational numbers (24÷15).	"<>{/* divideWholeEqualDecimalAU */}<Text>What is <Latex expression=""24 \div 15"" />?</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	b09f571f-fd2f-4cb9-b083-8238707d6f04	True	Quadratics (e.g. 4.05 quadratic formula: “solve quadratic equations using the quadratic formula”) demand accurate arithmetic with rational numbers; dividing 41.4 ÷ 4 checks the prerequisite skill of operating with decimals needed when computing coefficients and roots.	"<>{/* divideDecimalsAU */}<Text>Evaluate <Latex expression=""41.4\div 4"" /> as a decimal.</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	f6921ae4-1131-478c-9d9c-a6f4d5297326	True	Quadratic topics (solving, graph features) demand routine manipulation of rational coefficients; dividing 3 by 4 assesses the prerequisite skill of basic fraction/decimal arithmetic needed before applying null-factor law or completing the square.	"<>{/* divideWholeEqualDecimalAU */}<Text>What is <Latex expression=""3 \div 4"" />?</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	e1a2bab8-b8bc-4344-be4d-8dff362d07db	True	Quadratic equations/graphs require arithmetic such as computing b²–4ac or expanding (k·x). LO: solve quadratic equations by formula/completing square. Item checks prerequisite skill: accurately multiplying a decimal by a whole number.	"<>{/* multiplyDecimalWholeAU */}<Text>What is <Latex expression=""4.9 \times 4"" />?</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	804b1d87-2a5e-4a4f-a575-c19a1d34b13c	True	Quadratic equations/graphs often require numeric work (e.g., completing the square, using quadratic formula) to meet objectives like “solve quadratic equations”. Accurate division and rounding of decimal numbers is a prerequisite computational skill being checked.	"<>{/* solveMultDivDecimalStoryAU */}<Text>A piece of timber is <Latex expression=""98.4"" /> centimetres in length. Bassam wants to cut it into <Latex expression=""8"" /> equal pieces.</Text><Text>How long will each piece be? Give your answer in centimetres to one decimal place.</Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	2897c3c9-e73d-4c16-ba16-096393452a22	True	Quadratics 4.03 Solve by factorisation requires students to “solve quadratic equations by factorisation” and 4.01 to “apply the null factor law”. Factorising 36−12x+x² checks the prerequisite skill of factorising a monic quadratic expression.	"<> {/* factorisePerfectSquaresAU */}<Text>Factorise: <Latex expression=""36 -  12 x + x^{2}"" /></Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	257804c0-d992-47e4-aa81-808cef9bdbb8	True	Quadratics topic: to “solve quadratic equations by factorisation” (4.03 LO) students must fluently use the distributive law to expand/simplify expressions. Item checks that foundational expansion skill before tackling quadratic factorisation and graph links.	"<> {/* distributiveLawAlgebraAU */}<Text>Expand and simplify the expression: <Latex expression=""-  5 a \left( 3 a - 4\right)"" /></Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	8f57fa5b-d172-4ee1-b60d-42b9460a159f	True	Quadratics subtopic 4.03 (solve by factorisation) requires manipulating quadratic expressions; learning objective: ‘solve quadratic equations by factorisation.’ Expanding 3(y+3)(y+5) checks prerequisite algebraic skill of expanding binomial products, foundational before solving or graphing quadratics.	"<> {/* distributiveBinomialAU */}<Text>Expand and simplify the expression: <Latex expression=""3 \left(y + 3\right) \left(y + 5\right)"" /></Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	59270c6c-d9d6-46a9-8ff2-b5404b97392d	False	Completing the square is itself a target objective (4.04), so the item tests the new skill rather than prerequisite knowledge.	"<>{/* factoriseCompSquareAU */}<Text>Using the method of completing the square, rewrite  <Latex expression=""x^{2}-10x+30"" /> in the form <LatexTextAtom expression=""\left(x+b\right)^2+c"" text=""."" /></Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	600cd8f4-57be-4abd-8471-b20a46152633	True	Quadratics – before solving or graphing quadratics (e.g. ‘expand then factorise’ or compare ax^2+bx+c forms) students must fluently apply the distributive law to expand and simplify algebraic expressions; this item checks that foundational expansion skill.	"<> {/* distributiveLawAlgebraAU*/}<Text>Expand and simplify the expression: <Latex expression=""5 \left( 9 x -  6 y\right) -  3 \left( 8 y +  2 x\right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	3b2703bd-e357-4246-b7e9-a436bbc62fe2	True	Quadratics – Solve by factorisation LO: solve quadratic equations by factorisation. Using the null-factor law requires prior ability to factorise monic quadratics; the item tests that essential prerequisite skill.	"<>
+  {/* factoriseCommFactorsAU */}{' '}
+  <Text>
+    Factorise: <Latex expression=""x^{2} -  17 x + 60"" />
+  </Text>
+</>"	[]
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	37fe2150-b703-4160-9643-b0b942d4f221	True	Subtopics 4.01/4.03: objectives include “apply the null factor law” and “solve quadratic equations by factorisation.” This item tests the prerequisite ability to factorise a quadratic (difference of squares), required before using factors to find roots.	"<>{/* factoriseDiffSquaresAU */}<Text>Factorise: <Latex expression=""64 - m^2"" /></Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	3d60c17f-40b2-48ac-9a5b-e44092870a6e	True	Quadratics: to “solve quadratic equations by factorisation” and “apply the null factor law”, students must already factorise monic quadratics. v^2−49 checks the essential difference-of-squares factorisation prerequisite.	"<>
+  {' '}
+  {/* factoriseDiffSquaresAU */}
+  <Text>
+    Factorise: <Latex expression=""v^{2} - 49"" />
+  </Text>
+</>"	[]
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	a9d18be6-fbf3-4a22-bfef-e14c99d10a91	True	Quadratics 4.04 Completing the square and 4.05 Quadratic formula both require handling fractional coefficients; this item checks prerequisite rational-number arithmetic (dividing fractions) essential before applying those algebraic solution methods.	"<>{/* divideFractionsAU */}<Text>Evaluate <Latex expression=""\dfrac{1}{8} \div \dfrac{1}{5}"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	d27f9b5d-e4c0-427f-9e48-e49cc100a83e	False	Directly assesses learning objective (apply null factor law) rather than its prerequisites.	"<> {/* quadEqFactoringAU */}<Text>Solve <Latex expression=""\left(x - 6\right) \left(x + 7\right) = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	90e05c5b-98bc-4bd1-95f9-ff618ed3ba8b	False	Question tests null factor law, which is itself a target learning objective, not prerequisite skill.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""\left( 10 x - 9\right)^{2} = 0"" /> for <Latex expression=""x"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	07325e3e-ace0-4903-90d7-5e57bbc1cd2e	True	Quadratics – Subtopic 4.03 Solve by factorisation: objective “solve quadratic equations by factorisation”. Students must fluently expand products using the distributive law; this item checks that foundational algebraic-expansion skill before tackling quadratic factorisation and solution methods.	"<> {/* distributiveLawAlgebraAU */}<Text>Expand and simplify the expression: <Latex displayMode expression=""6 w y \left(y + w\right)"" /></Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	7887c274-ea5c-45d5-bf6e-78d7d3442b5b	False	Item requires solving a quadratic equation, which is central to forthcoming objectives (e.g. ‘solve quadratic equations by factorisation/completing the square’). It assesses the target skills, not prerequisite knowledge, so not suitable for readiness.	"<> {/* simpleQuadraticEquationsAU*/}<Text>Solve <Latex expression=""\left(2 - x\right)^{2} = 81"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23362	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	02de1c23-e191-4e1d-80f0-5a40cba84bb2	True	Quadratics units 4.01–4.04 often contain rational coefficients; learning objectives require solving and graphing equations. Accurately multiplying fractions with whole numbers (9/10×6) checks prerequisite facility with rational-number arithmetic, foundational before manipulating quadratic expressions.	"<>{/* fractionQuantityAU */}<Text>Find <Latex expression=""\dfrac{9}{10}"" /> of <Latex expression=""6"" /> L in mL.</Text></>"	{}
+1250	23362	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	1	3549f629-7cec-46fe-a3c7-ad2c968a2053	True	Quadratic equations topic: to “apply the null factor law to solve quadratic equations,” students must already factorise monic quadratics. This item checks that prerequisite algebraic skill before tackling solving and graph‐based objectives.	"<>
+  {/* factoriseCommFactorsAU */}{' '}
+  <Text>
+    Factorise: <Latex expression=""x^{2} -  3 x - 70"" />
+  </Text>
+</>"	[]
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	69b0447b-78f7-495c-849c-9b480ee8142f	False	Finding a quadratic’s y-intercept is itself part of the upcoming objectives (identifying key graph features); it does not test prior prerequisite skills beyond simple substitution, so it is not a readiness item.	"<>{/*yInterceptParabolaAU */}<Text>Determine the  <Latex expression=""y"" />-intercept of the graph of the quadratic equation: <Latex expression=""y =  x^{2} +7x + 2"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	bbd69d33-9b2f-48eb-a947-a21f1cade104	False	Solving x²–10=15 directly assesses the target skill of solving quadratic equations, which is itself a learning objective in the Quadratics unit, rather than a prerequisite concept needed beforehand.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""x^{2} - 10 = 15"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	4b3c5dcb-f25a-4e0a-a3df-57ee15e55970	False	Solving 17x² = 3x requires applying the null-factor law—an explicit learning objective in the upcoming Quadratics unit—so it tests the objective itself, not a prerequisite concept.	"<>
+  {' '}
+  {/* simpleQuadraticEquationsAU */}
+  <Text>
+    Solve <Latex expression=""17 x^{2} =  3 x"" /> for <Latex expression=""x"" />.
+  </Text>
+  <Text>Enter each solution as an equation, separated by a comma.</Text>
+</>"	[]
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	a8f7e55c-ca5e-41f0-9d3d-065b8a45173a	False	Question requires solving a quadratic, which is itself an upcoming learning objective, not prerequisite knowledge.	"<> {/* quadEqComplSquareAU */}<Text>Solve <Latex expression=""4 x^{2} -  32 x + 60 = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution as an equation, separated by a comma.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	135cc3b9-c177-45ff-8589-2faf8d19d8b0	True	Subtopic 4.01 Quadratic equations: before applying the null-factor law or other methods, students must rearrange and solve simple quadratics. Item tests prerequisite skills—isolating k^2 and taking square roots—needed for upcoming objectives.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""81 k^{2} + 8 = 24"" /> for <Latex expression=""k"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1250	23362	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	4d4f8de9-fad3-4279-bf92-9dba0f0fa2c1	False	Transformations of y=x^2 (reflections, stretches, translations) are explicitly part of subtopic 4.02 learning objectives, so the item assesses the upcoming content itself, not prior foundational skills.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> is transformed to{' '}
+    <Latex expression=""{y=-2x^{2}+1}"" />.
+  </Text>
+  <Text>What is the effect of the transformations?</Text>
+</>"	"{""<Text>
+  A reflection in the horizontal axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/* Correct answer */}
+</Text>"",""<Text>
+  A reflection in the horizontal axis, vertical compression by{' '}
+  <Latex expression=\""2\"" />, and shift down <Latex expression=\""1\"" /> unit.
+  {/*Incorrect compression and direction of shift. */}
+</Text>"",""<Text>
+  A reflection in the vertical axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/*Incorrect reflection axis. */}
+</Text>"",""<Text>
+  A vertical stretch by <Latex expression=\""2\"" />, no reflection, and shift up{' '}
+  <Latex expression=\""1\"" /> unit.
+  {/*Misses the reflection entirely. */}
+</Text>""}"
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	83bb9a03-bb15-4ee3-8fb0-75b7b24e45ed	False	Question tests identifying concavity—a key feature addressed in upcoming quadratic graph objectives rather than prior prerequisite skill.	"<>{/*featuresGraphQuadraticAU*/}<Text>Consider the parabola described by the function <Latex expression=""y =  -  \dfrac{1}{3} \left(x - 2\right)^{2}  + 2"" /></Text><Text>Is the parabola concave up or down?</Text></>"	"{""<Text>Concave up</Text>"",""<Text>Concave down</Text>"",""<Text>Not enough information to say</Text>""}"
+1250	23362	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	87d22029-acc6-4314-bfb6-311783832c98	True	Subtopic 4.02 Quadratic graphs needs students to “understand the transformations of a parabola.” This item checks the prerequisite skill of recognising a vertical translation (y=f(x)+k), ensuring readiness to study quadratic graph transformations.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{3}}"" /> is shifted up{' '}
+    <Latex expression=""3"" /> units.
+  </Text>
+  <Text>Select the equation of the new graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=3x^{3}}\"" />
+  {/*They confused \""shift up\"" with multiplying by 3 */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}+3}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}-3}\"" />
+  {/*They shifted the graph down instead of up */}
+</>"",""<>
+  <Latex expression=\""{y=(x+3)^{3}}\"" />
+  {/*They shifted the graph left instead of up */}
+</>""}"
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	86d190ea-75ba-489b-9b01-3211306075b1	True	Subtopics 4.01–4.04 need students to simplify quadratic expressions when applying the null-factor law or completing the square; LO: “solve quadratic equations by factorisation.” This item tests the prerequisite distributive property/expansion skill essential for those processes.	"<> {/* bracketsSimplifyAU*/}<Text>Expand and simplify the expression <Latex expression=""34 +  9 \left( 4 x - 5\right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	6e21a7fa-b623-4bee-8b3b-5ec8965b5631	False	Question directly requires solving a non-factorable quadratic (quadratic formula), which is itself an upcoming learning objective, not a foundational skill needed beforehand.	"<> {/* quadEqQuadFormulaAU*/}<Text>Solve <Latex expression=""4 x^{2} -  13 x + 2 = 0"" /> for <Latex expression=""x"" />.</Text></>"	"{""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/* Forgot to take the negative of -13 */}</Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/*Forgot to take the negative of -13 and forgot to multiply 2 by 4 in the denominator*/} </Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/*correct response */}</Text>"",""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/* Forgot to multiply 2 by 4 in the denominator */}</Text>""}"
+1250	23362	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	fb6e7cb5-3bd8-4708-beea-4aac26c4ea2f	False	Item tests parabola dilation, which is directly an upcoming learning objective (“understand the transformations of a parabola”). Therefore it assesses the target content itself, not a prerequisite skill.	"<>
+  <Text>
+    Select the equation of the graph that is narrower than{' '}
+    <Latex expression=""{y=x^{2}}"" />.
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""{y=-x^{2}}\"" />
+  {/*A reflection does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=x^{2}-1}\"" />
+  {/*A translation does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=\\frac{1}{2}x^{2}}\"" />
+  {/*½ is a compression, which makes the graph wider */}
+</>"",""<>
+  <Latex expression=\""{y=3x^{2}}\"" />
+  {/* Correct answer */}
+</>""}"
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	45cc67a6-a11e-479c-976f-fe36ea5c375d	True	Quadratics – 4.03 Solve by factorisation requires expanding and simplifying to move between factored and standard forms; LO: “solve quadratic equations by factorisation.” Question checks prerequisite distributive-law expansion of algebraic expressions.	"<> {/*distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""6 m \left( 2 n + 3\right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	09ff77cc-d84d-4193-8b1e-6958afbfbdf0	True	Quadratics topic: to apply null-factor law and factorise quadratics, students must recognise and combine like terms. Item checks prerequisite algebraic simplification (commutative property) needed before tackling quadratic factorisation and graph features.	"<> {/*rewriteExpressionsAU */}<Text>Simplify the expression: <Latex expression=""9 x y +  12 y x"" /></Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	5e8957dc-549b-4a2f-8b32-d7ce87fa5c46	True	Quadratics topic (factorisation, completing square) needs learners to expand brackets when checking factors or rearranging ax²+bx+c=0. LO: “solve quadratic equations by factorisation”. Question assesses prerequisite distributive property/algebraic expansion competence.	"<> {/* distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""4 a \left( 4 b +  6 c\right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	e31e6dad-b4ff-4e25-8319-72f22e0065e7	False	Identifying horizontal and vertical shifts of y=x^2 is itself a learning objective in Quadratic Graphs (transformations of a parabola), so success shows mastery of the target content, not just prerequisite knowledge.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> was transformed to the graph
+    shown.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 2,
+      unit: '',
+      numberFormat: 'improperFraction',
+      label: 'x',
+    }}
+    yAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 4,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'y',
+    }}
+  >
+    <FunctionPlot f={(x) => (x - 4) ** 2 + 2} />
+  </CartesianPlane>
+  <Text>Select the equation of the transformed graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=(x-4)^{2}+2}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=(x+4)^{2}+2}\"" />
+  {/*Incorrect direction of horizontal shift, (x+4) should be (x-4)*/}
+</>"",""<>
+  <Latex expression=\""{y=(x-2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged.*/}
+</>"",""<>
+  <Latex expression=\""{y=(x+2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged. And incorrect direction of horizontal shift*/}
+</>""}"
+1250	23362	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	6835a4c8-f2cf-45fd-a095-db2b2fe544a0	True	Quadratic-graph objectives include “understand the transformations of a parabola.” Recognising that altering the leading coefficient changes vertical scale is foundational. The item checks this prerequisite skill on linear functions before extending it to quadratics.	"<>
+  <Text>
+    What is the effect of changing <Latex expression=""a"" /> in the linear
+    function <Latex expression=""{y=ax+b}"" /> when{' '}
+    <Latex expression=""{a\gt 1}"" />?
+  </Text>
+</>"	"{""<Text>Vertical compression{/*This occurs when 0 < a < 1 */}</Text>"",""<Text>Vertical enlargement{/* Correct answer */}</Text>"",""<Text>
+  Horizontal translation
+  {/*This is not related to changing a */}
+</Text>"",""<Text>Reflection in the vertical axis{/*This is when a<0 */}</Text>""}"
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	57e37103-b8f1-4ea7-872c-260de6fccb0b	True	Quadratics: to ‘solve quadratic equations by factorisation’ (4.03) students must collect like terms after expansion. Item checks the prerequisite skill of simplifying linear expressions by combining coefficients of identical variables.	"<> {/* rewriteExpressionsAU */}<Text>Fully simplify the expression: <Latex expression=""3 c +  4 c +  7 c"" /></Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	4590a7c5-98c4-4a0c-9bd9-23be61283e55	True	Quadratics subtopic: solving by factorisation requires expanding/factorising ax^2+bx+c; learning objective: apply null factor law & solve quadratic equations. Question checks prerequisite distributive expansion skill (applying 2(5x−3)).	"<> {/* distributiveExpansionAU*/}<Text>Expand and simplify the expression <Latex expression=""  2 \left( 5 x - 3\right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	19352a59-3e10-49d6-a911-2005f98aa803	True	Quadratics 4.03 (solve by factorisation) needs students to rewrite quadratics as products of factors. This item checks the prerequisite skill of extracting a common factor from a multi-term expression, foundational before applying null factor law or factoring quadratics.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""-  8 w  -  18 y -  10 z"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	fbe6bd4a-eb0e-4dd6-b397-105eb83f7dc2	True	Quadratics 4.03 Solve by factorisation requires fluency with multiplying coefficients and variables to expand/simplify expressions. This item checks that prerequisite skill—simplifying a product with negatives—needed before applying the null-factor law or factorisation to quadratic equations.	"<> {/*simplifyAlgebraicExpressionsAU */}<Text>Fully simplify the expression <Latex expression=""10 \times \left( - r \right) \times s \times \left( - 5 \right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	1ea35e8e-46e2-48a4-bb9a-3ee8ed3db2c3	True	Quadratics—e.g. LO ‘solve quadratic equations by factorisation’—requires confidently simplifying algebraic expressions. Combining like terms (8x−4x, 6y−2y) checks that foundational manipulation skill before tackling factoring or completing-the-square steps.	"<> {/*rewriteExpressionsAU  */}<Text>Simplify the expression: <Latex expression=""8 x +  6 y -  2 y -  4 x"" /></Text></>"	{}
+1250	23362	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	9db47148-4e9e-47b1-b5ea-b3283e1d9a55	True	Quadratics 4.03 (solve quadratic equations by factorisation) requires factoring quadratics; extracting the highest common factor from 14y+4w tests basic common-factor factorisation, a prerequisite algebraic skill for quadratic factorisation and the null factor law.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""14 y +  4 w"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	dd6e8de8-63f7-4e2a-a71c-ce7680a11ade	True	Quadratic Equations/Factorisation objectives require rearranging expressions and isolating x to apply null-factor law or complete the square; this item checks prerequisite skill of algebraic manipulation—solving a linear equation with fractional terms—fundamental before tackling quadratic solutions.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x + 5}{x + 2} = \dfrac{x + 8}{x + 6}"" /></Text></>"	{}
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	1e052ae3-4c8c-4508-a943-b7946c4ae007	True	Quadratics topic (null factor law, graph features) presumes fluency solving simple linear equations/inequalities; item checks ability to isolate x through inverse operations, a prerequisite algebra skill for later quadratic solution steps.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x + 9}{8} \geq 9"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\geq  63\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\geq  \\dfrac{63}{8}\"" />{/*Subtracted 9/8 at the start to isolate x*/}</Text>"",""<Text><Latex expression=\""x \\geq  -\\dfrac{63}{8}\"" />{/*Divided the RHS by 8, instead of multiplying*/}</Text>"",""<Text><Latex expression=\""x \\geq  8\"" />{/*Subtracted 8 from the RHS, instead of multiplying*/}</Text>""}"
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	fa51c122-318a-4a25-8d8e-2b13d62f0eff	True	Quadratics topic needs solving resulting linear factors (LO: apply null factor law, solve quadratics by factorisation). Question checks prerequisite skill: isolating variable in a linear equation, fundamental algebra for all quadratic solution methods.	"<>{/* linEqnBothSidesAU */}<Text>Solve the equation <LatexTextAtom expression=""5 x - 3 =  -  4 x  + 33"" text="".""/></Text></>"	{}
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	c5db14ac-a8b3-47e5-a82c-e1ea758d16d1	True	Quadratic graphs subtopic needs students to read Cartesian-plane graphs and link equations to their plots (LO: identify key features, sketch parabolas). Selecting the correct graph for r = 3h checks prerequisite skill: interpreting and graphing simple linear relations.	"<>{/* graphsProportionAU*/}<Text>Yuri is building robots, and can make <Latex expression=""3"" /> robots every hour. This can be represented by the equation <Latex expression=""r=3h"" />, where <Latex expression=""r"" /> is the number of robots made and <Latex expression=""h"" /> is the number of hours.</Text><Text>Which graph shows this relationship?</Text></>"	"{""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => x/3} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3+3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 6*x} /></CartesianPlane>""}"
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	3e402f8f-9bda-4ef8-9333-131a9320cb69	True	Quadratics subtopic 4.02 (graphs) requires sketching parabolas and locating axis of symmetry and intercepts. Learning objectives include identifying key features of graphs. This item checks the prerequisite skill of writing equations of vertical/horizontal lines on the Cartesian plane.	"<>{/* equationHorizVertLineAU */}<Text>Write the equation of a line that is perpendicular to the <Latex expression=""y"" />-axis and passes through <Latex expression=""\left( - 8 ,  - 8 \right)"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	a166e3db-3ebf-45d5-801c-157d018ba58a	True	Quadratic graphs subtopic: LO ‘identify the key features of quadratic graphs’. Understanding intercepts requires prior skill of finding a y-intercept in linear equations, which this item checks.	"<>{/* yInterceptAU */}<Text>Consider the equation of the line <Latex expression=""y =  9 x+3"" />.</Text><Text>What is the value of the <Latex expression=""y"" />-intercept?</Text></>"	{}
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	ec34bae2-d8c7-440b-af31-02d28a3f50cc	False	Recognising direct proportion (zero intercept) is not a foundational prerequisite for solving, factoring or graphing quadratics; it assesses proportional-reasoning, not the linear-equation graphing and algebraic manipulation skills directly needed for upcoming quadratic objectives.	"<> {/* proportionProblemsAU*/}<Text>A mobile phone company is offering a new plan that costs <Latex expression=""\$ 30"" /> on sign-up and a monthly cost of <Latex expression=""\$10"" />. Is the cost of the plan directly proportional to the number of months?</Text></>"	"{""<Text>Yes, the relationship is directly proportional.</Text>"",""<Text>No, the relationship is not directly proportional</Text>"",""<Text>There is not enough information to tell.</Text>""}"
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	70bc2584-b49d-44ee-8dfa-acdeea90165c	False	Scientific notation (base-10 exponents) is not essential for factoring, graphing, or solving quadratics; it does not check the algebraic exponent manipulation needed for x² terms.	"<>{/*scientificNotationAU */}<Text>Select the option that shows <Latex expression=""84\,626\,000"" /> written using scientific notation.</Text></>"	"{""<Text><Latex expression=\""8.4626 \\times 10^{5}\"" />{/* miscalculated the magnitude*/}</Text>"",""<Text><Latex expression=\""8.4626 \\times 10^{6}\"" />{/* miscalculated the magnitude*/}</Text>"",""<Text><Latex expression=\""8.4626 \\times 10^{7}\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""8.4626 \\times 10^{8}\"" />{/* miscalculated the magnitude*/}</Text>""}"
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	59e8edf5-f5f5-4de3-91ab-141634252c63	True	Quadratics work (e.g. factorising or expanding to use null-factor law in 4.01/4.03) needs correct combination of exponents when multiplying like bases. Item checks prerequisite exponent-law skill: add powers while multiplying monomials, fundamental before manipulating quadratic terms.	"<>  {/* prodIndexVarAU */}<Text>Simplify the following expression:</Text>
+
+<Text><Latex expression=""4 y^{2} \times  5 y^{9}"" /></Text></>"	"{""<Text><Latex expression=\""9 y^{11}\"" />{/*added the coefficients*/}</Text>"",""<Text><Latex expression=\""9 y^{18}\"" />{/*added the coefficients and multiplied the indices*/}</Text>"",""<Text><Latex expression=\""20 y^{11}\"" />{/* correct response */}</Text>"",""<Text><Latex expression=\""20 y^{18}\"" />{/*multiplied the indices*/}</Text>""}"
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	b137daa2-c077-426f-b1e4-fd8f2bd597f6	False	Direct proportionality (linear) identification is not a fundamental prerequisite for learning quadratic equations, graphs, or factorisation; algebraic manipulation and understanding of parabolas are more essential.	"<> {/*identifyProportionTableAU   */}<Text>Consider the values in each table. Which of them could represent a directly proportional relationship between <Latex expression=""x"" /> and <Latex expression=""y"" />?</Text></>"	"{""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['20', '16', '12', '8']]} rowDataAs=\""latex\"" />{/*This is linear but is decreasing and does not pass through the origin.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['5', '10', '15', '20']]} rowDataAs=\""latex\"" />{/*This appears proportional if you don't notice the x values increase by 2 and not 1.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '8', '18', '32']]} rowDataAs=\""latex\"" />{/*This passes through the origin but is quadratic not linear */}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '4', '6', '8']]} rowDataAs=\""latex\"" />{/*Correct Response   */}</>""}"
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	9b4e9015-8244-4110-8390-845607f9731d	False	Recognising a line’s gradient is not a foundational skill specifically required before learning to solve or graph quadratics; factorisation, intercepts, and basic algebra are more directly prerequisite.	"<>{/* gradientLineAU */}<Text>What is the gradient of the line with equation <Latex expression=""y =  -  7 x  + 5"" />?</Text></>"	"{""<Text><Latex expression=\""-7\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""7\"" />{/* Misunderstands the negative belongs with the gradient */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Confuses the y intercept with the gradient */}</Text>"",""<Text><Latex expression=\""-5\"" />{/* Distractor value */}</Text>""}"
+1250	23362	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	7b56e2f1-6ee5-47b5-824b-4bfae0bc7cdb	True	Quadratic equations/graphs require, per objective ‘apply the null-factor law to solve quadratic equations’, isolating x after factorisation. This item checks the prerequisite skill of manipulating algebraic fractions and solving linear inequalities/equations, ensuring students can handle the resulting linear factors.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x}{9} - \dfrac{x}{7} < 0"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\lt  0\"" />{/*Didn't cross multiply, getting the sign wrong*/}</Text>"",""<Text><Latex expression=\""x \\gt  0\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\lt  63\"" />{/*Multiplied 9 and 7 on both sides*/}</Text>"",""<Text><Latex expression=\""x \\gt  63\"" />{/*Multiplied 9 and 7 on both sides and got the sign wrong*/}</Text>""}"
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	ca1d840b-4545-42df-8455-226e0ba7b851	False	Scientific-notation conversion is not needed for solving, graphing, or factorising quadratics; thus it doesn’t assess prerequisite skills for the Quadratics subtopics.	"<>{/* writeNumbersScientificAU */}<Text>Enter <Latex expression=""3.62 \times 10^{ - 4 }"" /> as a basic numeral.</Text></>"	{}
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	25080e0e-cff6-4929-9f3d-20e7f8b12824	True	Quadratics – e.g. 4.03 Solve by factorisation – requires manipulating terms like (2x)^2 or x^2·x, so students must know exponent laws (product and power rules). The item checks this prerequisite simplification skill, not the quadratic objectives themselves.	"<>
+  {' '}
+  {/*indexLawsVarAU*/}
+  <Text>Simplify the following expression:</Text>
+  <Text>
+    {' '}
+    <Latex expression=""\left( 3 a^{2} \times a^4\right)^{3}"" />.
+  </Text>
+</>"	{}
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	4b46571c-0745-4df4-825e-9f795d84fd66	True	Quadratics topic; LO: solve and manipulate quadratic equations. Prerequisite skill: applying exponent quotient rule to simplify variable expressions, essential for rearranging and factoring quadratic terms.	"<> {/* divIndexVarAU */}<Text>Simplify the following expression:</Text>
+
+<Text><Latex expression=""\dfrac{3 a^{3}b}{a b}"" /></Text></>"	{}
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	2998ab31-56ca-47b5-a56a-dc0b3750ed89	False	Scientific notation recognition isn’t needed for factoring, graphing, or solving quadratics; it doesn’t assess a fundamental prerequisite skill for these objectives.	<>{/* scientificNotationAU */}<Text>Which of the following is written in scientific notation?</Text></>	"{""<Text><Latex expression=\""8.56 \\times 10^{14}\"" />{/* Correct response*/}</Text>"",""<Text><Latex expression=\""0.658 \\times 10^{3}\"" />{/* Does not understand the structure of scientific notation*/}</Text>"",""<Text><Latex expression=\""608.56 \\times 10^{14}\"" />{/*Does not understand the structure of scientific notation*/}</Text>""}"
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	d12b9215-adc1-4f3d-ad3f-6b27467efa53	False	Scientific notation for small decimals is not essential to factorising, graphing, or solving quadratics; quadratic work requires algebraic manipulation of powers mainly with integer exponents on variables, not numeric scientific notation.	"<>{/* scientificNotationAU */}<Text>The thickness of coating on a camera lens is <Latex expression=""0.000\,002"" /> metres.</Text><Text> Select the option that expresses the thickness in metres using scientific notation.</Text></>"	"{""<Text><Latex expression=\""2 \\times 10^{6}\\text{ m}\"" />{/* successfully calculated the magnitude but got the sign wrong*/}</Text>"",""<Text><Latex expression=\""2 \\times 10^{-6}\\text{ m}\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""2 \\times 10^{5}\\text{ m}\"" />{/* miscalculated the magnitude and got the sign wrong*/}</Text>"",""<Text><Latex expression=\""2 \\times 10^{-5}\\text{ m}\"" />{/* miscalculated the magnitude but got the sign right*/}</Text>""}"
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	55a8b6b1-b402-485f-bff3-dddc989ae85d	False	Dividing like-base exponents is not essential for solving, factoring, or graphing quadratics; quadratic work requires recognising x² but rarely uses exponent-law operations like subtracting powers.	"<>
+  {/* evaluateNegativeIndicesAU */}
+  <Text>
+    Evaluate <Latex expression=""11^{14} \div 11^{9} \div 11^{7}"" />.{' '}
+  </Text>
+  <Text>
+    Don't leave any powers in your answer. Express your answer in fraction form.
+  </Text>
+</>"	{}
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	eb01c2b9-ec75-4f66-a79c-a04f0087f692	True	Quadratics – especially solving by factorisation (LO: “solve quadratic equations by factorisation”) – presupposes fluency with exponent laws (e.g., x·x = x²). Simplifying y⁷y⁶⁄y³y² tests that foundational exponent-addition/subtraction skill.	"<> {/* indexLawsVarAU  */}<Text>Simplify the following expression: </Text><Text><Latex expression=""\dfrac{y^{7} \times y^{6}}{y^{3} \times y^{2}}"" />.</Text></>"	{}
+1250	23362	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	d8814a07-82d0-4be4-9967-94bd17317934	False	Quadratic work needs basic exponent understanding (e.g., x²·x³), but manipulating scientific notation and large-power arithmetic isn’t required for solving or graphing quadratics, so the item doesn’t validly gauge readiness for this topic.	"<>{/*operationsScientificAU */}<Text>Select the option that shows the answer to  <Latex expression=""\dfrac{3.808 \times 10^{15}}{ 5.6 \times 10^{8}} "" /> using scientific notation.</Text></>"	"{""<Text><Latex expression=\""6.8 \\times 10^{5}\"" />{/* miscalculated the magnitude */}</Text>"",""<Text><Latex expression=\""6.8 \\times 10^{6}\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""6.8 \\times 10^{7}\"" />{/* miscalculated the magnitude */}</Text>"",""<Text><Latex expression=\""0.68 \\times 10^{7}\"" />{/*Calculated it correctly but did not write in correct scientific notation*/}</Text>""}"

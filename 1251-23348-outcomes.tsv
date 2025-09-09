@@ -1,0 +1,5 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1251	23348	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	2	False	Exploring parameters in linear functions is not fundamental to understanding circle equations, radius, graphing, or completing the square.
+1251	23348	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	True	Knowing how changing parameters affects graphs underpins recognising centre/radius changes in circle equations and translations; essential foundational skill for listed objectives.
+1251	23348	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	True	Coordinate-plane familiarity and substitution skills from linear graphs underpin plotting circles and checking point–circle positions.
+1251	23348	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	True	Ability to graph/solve quadratics and complete the square underpins converting circle equations, recognising squared terms, and graphing circles—essential for all listed objectives.

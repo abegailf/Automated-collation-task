@@ -1,0 +1,3 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1240	23149	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	1	True	Skills in listing outcomes and computing probabilities via tables/diagrams directly underpin constructing/using tree diagrams for multi-stage and replacement contexts.
+1240	23149	LanternOutcome-26923	AC9M8P01	Complementary events	2	True	Knowing P(A)+P(not A)=1 underpins assigning branch probabilities in tree diagrams and checking calculations, forming a basic probability principle required for all listed objectives.

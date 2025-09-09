@@ -1,0 +1,254 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	0f215a3f-25f6-4d43-95a3-521aeb7e035d	False	Midpoint formula is not required for graphing lines or finding intersections; coordinate plotting and slope suffice.	"<>{/* midpointFormulaAU */}<Text><Latex expression=""M"" /> is the midpoint of <Latex expression=""A\left( - 13 ,  - 12 \right)"" /> and <Latex expression=""B\left(5,  - 2 \right)"" />.</Text><Text>Find the coordinates of <Latex expression=""M"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	2462e551-96cd-457c-a45c-043bb5ddfe63	False	Midpoint formula is not used in graphing or solving intersections; coordinate-reading is needed, but computing midpoints isn’t a foundational prerequisite for simultaneous equations topics.	"<>{/* midpointAU */}<Text>Find the coordinates of the midpoint of the segment <Latex expression=""AB"" /> shown below.</Text><CartesianPlane width={260} height={260} xAxis={{ min: 0, max: 10, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""x"", }} yAxis={{ min: -2, max: 8, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""y"", }} ><LineSegment p1={[2, 5]} p2={[6, -1]} /><Point x={2} y={5} labelLatex=""A""/><Point x={6} y={-1} labelLatex=""B""/></CartesianPlane></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	c440528a-c1c1-4b01-a1a4-e1b42b238a83	True	8.01 Solve graphically needs students to “recognise the significance of parallel lines,” which requires knowing a line’s gradient. Finding slope from a graph checks that prerequisite skill before tackling intersections and simultaneous equations.	"<>{/* gradientRiseRunAU */}<Text>Find the gradient of the line shown below.</Text><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""x"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""y"", }} ><FunctionPlot f={x => -2/5*x-1} /></CartesianPlane></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	3dd84a10-2486-46c1-a126-50ca928f1112	True	Intersections & simultaneous eqns topic needs plotting linear graphs and recognising parallel lines (LO: plot pairs of linear equations; recognise significance of parallel lines). Computing the gradient between two points is the prerequisite skill assessed here.	"<>{/* gradientFormulaAU */}<Text>What is the gradient of the interval joining <Latex expression=""A\left( - 9 , 4\right)"" /> and <Latex expression=""B\left( - 3 ,  - 5 \right)"" />?</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	6ceaf636-e2af-41ec-8204-849d10eff849	False	Distance formula not required for plotting lines or solving simultaneous equations; assessing it doesn’t gauge prerequisite skills like coordinate reading or line gradient understanding.	"<>{/* distancePointsAU */}<Text>Find the distance from point <Latex expression=""A \left(3, 1\right)"" /> to point <Latex expression=""C \left(15,  - 7 \right)"" />.</Text><Text> Round your answer to one decimal place.</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	48f7a6a6-1b41-4526-aaed-fb128df916b2	False	Midpoint calculation is not required for plotting lines, identifying intersections, or solving simultaneous equations; thus it is not a fundamental prerequisite for the listed learning objectives on graphing and intersections.	"<>{/* midpointFormulaAU */}<Text><Latex expression=""M"" /> is the midpoint of <Latex expression=""A\left( - 7 , 3\right)"" /> and <Latex expression=""B\left(1,  - 7 \right)"" />.</Text><Text>Find the coordinates of <Latex expression=""M"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	6ecfd6d5-038a-48d5-a81a-9c6534d88d42	False	Distance-formula skills aren’t needed to plot lines or interpret their intersections; upcoming objectives focus on graphing, recognising gradients and solutions, not measuring segment lengths. So correctness here doesn’t demonstrate readiness for simultaneous-equation work.	"<>{/* distancePointsAU */}<Text>Consider the interval <Latex expression=""AC"" /> that has been graphed on the number plane.</Text><CartesianPlane width={260} height={260} xAxis={{ min: -2, max: 8, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""x"", }} yAxis={{ min: -2, max: 8, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""y"", }} ><LineSegment p1={[2, 6]} p2={[4, 1]} /><Point x={2} y={6} labelLatex=""A "" /><Point x={4} y={1} labelLatex=""C "" /></CartesianPlane><Text>Find the length of interval <Latex expression=""AC"" />, rounding your answer to two decimal places.</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	4555ef6c-a4e8-4e0f-bde0-73ee98ebefea	False	Distance formula isn’t required for plotting lines or locating their intersection; simultaneous‐equations objectives rely on coordinate plotting and slope recognition, not measuring segment lengths.	"<>{/* distancePointsAU */}<Text>Consider the interval <Latex expression=""AC"" /> that has been graphed on the number plane.</Text><CartesianPlane width={260} height={260} xAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""x"", }} yAxis={{ min: -5, max: 5, scale: 1, interval: 1, intervalSubdivisions: 2, unit: """", numberFormat: ""decimal"", label: ""y"", }} ><LineSegment p1={[-4, -2]} p2={[4, 4]} /><Point x={-4} y={-2} labelLatex=""A "" /><Point x={4} y={4} labelLatex=""C"" /></CartesianPlane><Text>Find the length of interval <Latex expression=""AC"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	7887c274-ea5c-45d5-bf6e-78d7d3442b5b	True	Subtopic 8.02 Intersections of curves aims to “use algebraic methods to solve linear-quadratic simultaneous equations.” Solving (2−x)^2=81 checks the prerequisite skill of algebraically solving quadratic equations, essential before tackling those simultaneous problems.	"<> {/* simpleQuadraticEquationsAU*/}<Text>Solve <Latex expression=""\left(2 - x\right)^{2} = 81"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	135cc3b9-c177-45ff-8589-2faf8d19d8b0	True	For 8.02 Intersections of curves, LO: “use both graphical and algebraic methods to solve linear-quadratic simultaneous equations.” Solving such systems requires isolating and solving the resulting quadratic; this item checks the prerequisite skill of solving quadratic equations algebraically.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""81 k^{2} + 8 = 24"" /> for <Latex expression=""k"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	d27f9b5d-e4c0-427f-9e48-e49cc100a83e	True	Intersections of curves (Subtopic 8.02) requires students to “use graphical and algebraic methods to solve linear-quadratic simultaneous equations.” That algebraic step demands the prerequisite skill of solving quadratic equations, here tested via simple factor-and-zero-product roots.	"<> {/* quadEqFactoringAU */}<Text>Solve <Latex expression=""\left(x - 6\right) \left(x + 7\right) = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	90e05c5b-98bc-4bd1-95f9-ff618ed3ba8b	True	Subtopic 8.02 Intersections of curves requires ‘use algebraic methods to solve linear-quadratic simultaneous equations.’ Solving (10x−9)^2=0 checks the prerequisite skill of algebraically solving quadratic equations, foundational before tackling intersections.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""\left( 10 x - 9\right)^{2} = 0"" /> for <Latex expression=""x"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	69b0447b-78f7-495c-849c-9b480ee8142f	True	Subtopic 8.02 Intersections of curves requires graphing a parabola to “use graphical and algebraic methods to solve linear–quadratic simultaneous equations.” Finding a quadratic’s y-intercept is a prerequisite graphing skill underpinning accurate sketches for intersection analysis.	"<>{/*yInterceptParabolaAU */}<Text>Determine the  <Latex expression=""y"" />-intercept of the graph of the quadratic equation: <Latex expression=""y =  x^{2} +7x + 2"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	6d1ae933-fafb-49ec-984e-a3110eb46c6b	False	Distance between two points isn’t needed to graph lines or locate their intersections; the item omits critical skills like plotting and gradient, so it doesn’t validly gauge readiness for simultaneous-equation objectives.	"<>
+  {/* vertHorizDistAU */}
+  <Text>
+    The horizontal interval joining{' '}
+    <Latex expression=""A \left( - 5 ,  - 4 \right)"" /> and{' '}
+    <Latex expression=""B\left(9,  - 4 \right)"" /> has been graphed on the number
+    plane.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10, interval: 2, intervalSubdivisions: 2 }}
+    yAxis={{ min: -10, max: 10, interval: 2, intervalSubdivisions: 2 }}
+  >
+    <LineSegment p1={[-5, -4]} p2={[9, -4]} />
+    <Point x={-5} y={-4} labelLatex=""A"" />
+    <Point x={9} y={-4} labelLatex=""B"" />
+  </CartesianPlane>
+  <Text>
+    Find the length of <Latex expression=""AB"" />.
+  </Text>
+</>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	bbd69d33-9b2f-48eb-a947-a21f1cade104	True	For 8.02 Intersections of curves, learners must solve linear-quadratic simultaneous equations algebraically. This requires the prerequisite skill of solving basic quadratic equations like x²–10=15. Correctly answering confirms that foundational ability.	"<> {/* simpleQuadraticEquationsAU */}<Text>Solve <Latex expression=""x^{2} - 10 = 15"" /> for <Latex expression=""x"" />.</Text>
+
+
+<Text>Enter each solution on the same line, separated by a comma.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	a8f7e55c-ca5e-41f0-9d3d-065b8a45173a	True	Subtopic 8.02 Intersections of curves expects algebraic solution of linear–quadratic simultaneous equations; this needs facility with solving quadratic equations. Question checks that prerequisite quadratic-solving skill before tackling intersections content.	"<> {/* quadEqComplSquareAU */}<Text>Solve <Latex expression=""4 x^{2} -  32 x + 60 = 0"" /> for <Latex expression=""x"" />.</Text>
+
+<Text>Enter each solution as an equation, separated by a comma.</Text></>"	{}
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	83bb9a03-bb15-4ee3-8fb0-75b7b24e45ed	True	Intersections of curves – LO: sketch and analyse line–parabola intersections. Prerequisite skill: recognising parabola concavity, a basic quadratic-graph feature needed to plot/interpret graphs for intersection analysis.	"<>{/*featuresGraphQuadraticAU*/}<Text>Consider the parabola described by the function <Latex expression=""y =  -  \dfrac{1}{3} \left(x - 2\right)^{2}  + 2"" /></Text><Text>Is the parabola concave up or down?</Text></>"	"{""<Text>Concave up</Text>"",""<Text>Concave down</Text>"",""<Text>Not enough information to say</Text>""}"
+1251	23349	LanternOutcome-26928	AC9M9A03	Gradient, midpoint and distance	1	9ead5d13-f7c7-44ad-9e88-99d347a94237	True	Subtopic 8.02 Intersections of curves needs students to solve line-circle intersections (objective: explore solutions of a line with a circle). Knowing the distance formula in the plane underpins the circle equation x²+y²=r², checking the prerequisite coordinate-geometry skill.	"<>
+  {/* distancePointsAU */}
+  <Text>
+    How far is the point <Latex expression=""P\left( - 5 ,  - 4 \right)"" /> from
+    the origin?
+  </Text>
+  <Text>Round your answer to two decimal places.</Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+    yAxis={{ min: -6, max: 6, interval: 1, intervalSubdivisions: 1 }}
+  >
+    <LineSegment p1={[-5, -4]} p2={[0, 0]} />
+    <Point x={-5} y={-4} labelLatex=""P"" />
+    <Point x={0} y={0} />
+  </CartesianPlane>
+</>"	{}
+1251	23349	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	4d4f8de9-fad3-4279-bf92-9dba0f0fa2c1	True	For Intersections & simultaneous equations, LO: “sketch various intersection scenarios” and “plot pairs of equations.” Students must recognise how parameter changes transform y=x^2; skill checked: interpreting reflections, stretches, shifts—essential before graphing curves for intersections.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> is transformed to{' '}
+    <Latex expression=""{y=-2x^{2}+1}"" />.
+  </Text>
+  <Text>What is the effect of the transformations?</Text>
+</>"	"{""<Text>
+  A reflection in the horizontal axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/* Correct answer */}
+</Text>"",""<Text>
+  A reflection in the horizontal axis, vertical compression by{' '}
+  <Latex expression=\""2\"" />, and shift down <Latex expression=\""1\"" /> unit.
+  {/*Incorrect compression and direction of shift. */}
+</Text>"",""<Text>
+  A reflection in the vertical axis, vertical stretch by{' '}
+  <Latex expression=\""2\"" />, and shift up <Latex expression=\""1\"" /> unit.
+  {/*Incorrect reflection axis. */}
+</Text>"",""<Text>
+  A vertical stretch by <Latex expression=\""2\"" />, no reflection, and shift up{' '}
+  <Latex expression=\""1\"" /> unit.
+  {/*Misses the reflection entirely. */}
+</Text>""}"
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	6e21a7fa-b623-4bee-8b3b-5ec8965b5631	True	Subtopic 8.02 Intersections of curves requires using algebraic methods to solve linear–quadratic simultaneous equations; this demands the prerequisite skill of solving general quadratic equations via the quadratic formula, which the item assesses.	"<> {/* quadEqQuadFormulaAU*/}<Text>Solve <Latex expression=""4 x^{2} -  13 x + 2 = 0"" /> for <Latex expression=""x"" />.</Text></>"	"{""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/* Forgot to take the negative of -13 */}</Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/*Forgot to take the negative of -13 and forgot to multiply 2 by 4 in the denominator*/} </Text>"",""<Text><Latex expression=\""x = \\dfrac{13 \\pm \\sqrt{137}}{8}\"" />{/*correct response */}</Text>"",""<Text><Latex expression=\""x = -\\dfrac{13 \\pm \\sqrt{137}}{2}\"" />{/* Forgot to multiply 2 by 4 in the denominator */}</Text>""}"
+1251	23349	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	e31e6dad-b4ff-4e25-8319-72f22e0065e7	True	Intersections & simultaneous equations require plotting lines/curves; LO: “plot pairs of linear equations on a Cartesian plane” and “use graphical methods to solve”. Recognising translations of y=x² checks prerequisite skill of matching equations to graphs.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{2}}"" /> was transformed to the graph
+    shown.
+  </Text>
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 2,
+      unit: '',
+      numberFormat: 'improperFraction',
+      label: 'x',
+    }}
+    yAxis={{
+      min: -1,
+      max: 8,
+      scale: 1,
+      interval: 1,
+      intervalSubdivisions: 4,
+      unit: '',
+      numberFormat: 'decimal',
+      label: 'y',
+    }}
+  >
+    <FunctionPlot f={(x) => (x - 4) ** 2 + 2} />
+  </CartesianPlane>
+  <Text>Select the equation of the transformed graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=(x-4)^{2}+2}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=(x+4)^{2}+2}\"" />
+  {/*Incorrect direction of horizontal shift, (x+4) should be (x-4)*/}
+</>"",""<>
+  <Latex expression=\""{y=(x-2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged.*/}
+</>"",""<>
+  <Latex expression=\""{y=(x+2)^{2}+4}\"" />
+  {/*The number of units shifted horizontally and vertically are interchanged. And incorrect direction of horizontal shift*/}
+</>""}"
+1251	23349	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	fb6e7cb5-3bd8-4708-beea-4aac26c4ea2f	True	Intersections of curves – LO: sketch and analyse line-parabola intersections. Requires plotting quadratics; this item checks the prerequisite skill of recognising how the leading coefficient affects a parabola’s width, vital for accurate graphing.	"<>
+  <Text>
+    Select the equation of the graph that is narrower than{' '}
+    <Latex expression=""{y=x^{2}}"" />.
+  </Text>
+</>"	"{""<>
+  <Latex expression=\""{y=-x^{2}}\"" />
+  {/*A reflection does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=x^{2}-1}\"" />
+  {/*A translation does not affect the shape of the graph */}
+</>"",""<>
+  <Latex expression=\""{y=\\frac{1}{2}x^{2}}\"" />
+  {/*½ is a compression, which makes the graph wider */}
+</>"",""<>
+  <Latex expression=\""{y=3x^{2}}\"" />
+  {/* Correct answer */}
+</>""}"
+1251	23349	LanternOutcome-26929	AC9M9A04	Graph and solve quadratic functions	1	4b3c5dcb-f25a-4e0a-a3df-57ee15e55970	True	Subtopic 8.02 Intersections of curves LO: “use … algebraic methods to solve linear-quadratic simultaneous equations.” Solving 17x²=3x checks the prerequisite skill of factoring/solving quadratic equations needed to find intersection points algebraically.	"<>
+  {' '}
+  {/* simpleQuadraticEquationsAU */}
+  <Text>
+    Solve <Latex expression=""17 x^{2} =  3 x"" /> for <Latex expression=""x"" />.
+  </Text>
+  <Text>Enter each solution as an equation, separated by a comma.</Text>
+</>"	[]
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	af159ac5-1459-4d32-b10b-3d9fcc94749e	True	For 8.04 Solve using substitution (LO: rearrange equations to isolate a variable), students must comfortably simplify algebraic expressions. This item checks the prerequisite skill of applying exponent laws to simplify fractional expressions before solving simultaneous equations.	"<> {/* divAlgebraicFractionsAU */}<Text>Fully simplify the expression: <Latex expression=""\dfrac{10 t^{2} u^{3}}{35 v^{3} w^{3}} \div \dfrac{10 t^{3} u^{2}}{20 w^{3} y}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	6835a4c8-f2cf-45fd-a095-db2b2fe544a0	True	Subtopic 8.01 (graphical solution of simultaneous equations) needs students to plot lines and recognise parallel/steeper ones. Learning objective: “plot pairs of linear equations.” Question checks prerequisite skill: understanding how coefficient a affects a line’s slope (vertical enlargement).	"<>
+  <Text>
+    What is the effect of changing <Latex expression=""a"" /> in the linear
+    function <Latex expression=""{y=ax+b}"" /> when{' '}
+    <Latex expression=""{a\gt 1}"" />?
+  </Text>
+</>"	"{""<Text>Vertical compression{/*This occurs when 0 < a < 1 */}</Text>"",""<Text>Vertical enlargement{/* Correct answer */}</Text>"",""<Text>
+  Horizontal translation
+  {/*This is not related to changing a */}
+</Text>"",""<Text>Reflection in the vertical axis{/*This is when a<0 */}</Text>""}"
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	a7f7e345-8480-4502-9418-0574d7006a47	True	For 8.04 Solve using substitution, LO: rearrange equations to isolate a variable; requires confident algebraic simplification. Task tests prerequisite skill of simplifying fractional linear expressions, essential before manipulating simultaneous-equation terms.	"<> {/* subAlgebraicFractionsAU  */}<Text>Fully simplify the expression:  <Latex expression=""\dfrac{x + 3}{3} - \dfrac{5 x - 7}{12}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	1e5e0143-eae2-4d7c-9869-f30fab08ff46	True	Subtopic 8.04 (Substitution) requires rearranging equations; LO: isolate a variable and solve. Simplifying (4j^3h^0)^2 checks prerequisite exponent-law fluency needed for algebraic manipulation before tackling simultaneous equations.	"<> {/* zeroIndexProdVarAU */}<Text>Simplify the following expression:</Text>
+<Latex expression=""\left( 4j^3 h^{0}\right)^{2} "" /></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	6d1cce4d-d38b-4030-a1ad-e635de8beb26	False	Graphing and solving simultaneous linear/quadratic equations needs plotting, solving systems, basic algebra and factoring. Manipulating negative exponents (index laws) is not essential for identifying intersections or using substitution/elimination, so this item doesn’t validly assess readiness.	"<> {/* negativeIndicesAU */}<Text>Simplify the following, entering your answer with positive indices:</Text>
+
+<Text><Latex expression=""5 y^{4} \times 4 y^{ - 7 }"" /></Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	705edafa-d073-4905-900f-73a4b58bedf8	True	Intersections & Simultaneous Equations (e.g., 8.04 ‘rearrange equations to isolate a variable’) need fluent algebraic manipulation. Simplifying an algebraic fraction sum checks the prerequisite skill of combining like-denominator terms and reducing fractions, foundational before solving simultaneous equations.	"<> {/* addAlgebraicFractionsAU */}<Text>Fully simplify the expression:  <Latex expression=""\dfrac{3 x}{12} + \dfrac{12 x}{12}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	5a621bf4-94f7-45f1-90fd-4182bc634df7	True	Intersections/simultaneous-equations units (e.g., 8.02 solving linear-quadratic systems) require rearranging and simplifying algebraic expressions; this item checks mastery of exponent-quotient law, a prerequisite manipulation skill essential before plotting or solving the systems.	"<>{/* negativeIndicesAU */}<Text>Simplify the following expression:</Text>
+<Latex expression=""\dfrac{9 x^{2}}{3 x^{9}}"" /></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	ed35c16a-df20-4721-a21f-355de9bf3ae1	True	Topic: intersections/simultaneous equations. LO: rearrange and solve equations graphically/algebraically, isolate variables. Prerequisite skill: manipulate algebraic fractions using exponent laws to simplify coefficients/variables when expressing lines (e.g., y = -3/2 x + 4).	"<> {/* multAlgebraicFractionsAU */}<Text>Fully simplify the expression: <Latex expression=""\dfrac{11 a^{2}}{4 b^{2}} \times \dfrac{10 b}{3 a}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26930	AC9M9A06	Parameters in linear and other functions	1	87d22029-acc6-4314-bfb6-311783832c98	True	Intersections and simultaneous equations (8.01, 8.02) require students to plot equations and analyse their intersection points. Identifying that y=f(x)+k shifts a graph vertically is a prerequisite graph-interpretation skill assessed by this transformation question.	"<>
+  <Text>
+    The graph of <Latex expression=""{y=x^{3}}"" /> is shifted up{' '}
+    <Latex expression=""3"" /> units.
+  </Text>
+  <Text>Select the equation of the new graph.</Text>
+</>"	"{""<>
+  <Latex expression=\""{y=3x^{3}}\"" />
+  {/*They confused \""shift up\"" with multiplying by 3 */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}+3}\"" />
+  {/* Correct answer */}
+</>"",""<>
+  <Latex expression=\""{y=x^{3}-3}\"" />
+  {/*They shifted the graph down instead of up */}
+</>"",""<>
+  <Latex expression=\""{y=(x+3)^{3}}\"" />
+  {/*They shifted the graph left instead of up */}
+</>""}"
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	b09f571f-fd2f-4cb9-b083-8238707d6f04	False	Decimal division not fundamental to graphing or solving simultaneous equations; topic requires coordinate plotting and linear-algebra skills, not routine arithmetic.	"<>{/* divideDecimalsAU */}<Text>Evaluate <Latex expression=""41.4\div 4"" /> as a decimal.</Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	25548677-d788-4894-af5c-0781f1a0598b	True	Topic 8.02 requires algebraic solving of linear–quadratic systems; LO: “use both graphical and algebraic methods to solve linear-quadratic simultaneous equations.” Simplifying (3a²c)³ checks the prerequisite skill of applying exponent laws when expanding expressions.	"<> {/*indexProdVarAU*/}<Text>Simplify the following expression: <Latex expression=""\left( 3 a^{2} c\right)^{3}"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	e7fa50aa-db92-4919-b898-3d47e7fe3eb9	False	Decimal multiplication is too low-level; simultaneous-equation work mainly requires algebraic manipulation and graphing skills, not isolated arithmetic facts.	"<>{/* multiplyDecimalWholeAU */}<Text>What is <Latex expression=""2 \times 0.3"" />?</Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	65f990f2-11c7-4fc4-af57-15f170669cc5	True	Topic: Intersections & simultaneous equations; LO: plotting lines and finding intersection solutions require computing coordinates. Question checks prerequisite arithmetic with rational numbers (24÷15) necessary for calculating slopes, points and manipulating equations.	"<>{/* divideWholeEqualDecimalAU */}<Text>What is <Latex expression=""24 \div 15"" />?</Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	16f91fce-4882-4236-845b-766f2b708004	True	Intersections and simultaneous equations demand fluent algebraic manipulation; LO 8.04 expects students to rearrange equations to isolate variables. Adding and simplifying fractions like a/5 + 7a/10 checks the prerequisite skill of combining fractional algebraic terms.	"<> {/* addAlgebraicFractionsAU */}<Text>Fully simplify the expression: <Latex expression=""\dfrac{a}{5} + \dfrac{7a}{10}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	a9d18be6-fbf3-4a22-bfef-e14c99d10a91	False	Dividing fractions isn’t needed to plot or solve simultaneous linear/quadratic equations; arithmetic with simple integers suffices.	"<>{/* divideFractionsAU */}<Text>Evaluate <Latex expression=""\dfrac{1}{8} \div \dfrac{1}{5}"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	e1a2bab8-b8bc-4344-be4d-8dff362d07db	False	Decimal–whole multiplication is basic arithmetic; topic readiness hinges on algebraic manipulation and graphing skills, not this computation.	"<>{/* multiplyDecimalWholeAU */}<Text>What is <Latex expression=""4.9 \times 4"" />?</Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	804b1d87-2a5e-4a4f-a575-c19a1d34b13c	False	Decimal division and rounding are general arithmetic skills, not specific foundational prerequisites for graphing lines, determining intersections, or solving simultaneous equations; students can engage with those topics without this particular calculation ability.	"<>{/* solveMultDivDecimalStoryAU */}<Text>A piece of timber is <Latex expression=""98.4"" /> centimetres in length. Bassam wants to cut it into <Latex expression=""8"" /> equal pieces.</Text><Text>How long will each piece be? Give your answer in centimetres to one decimal place.</Text></>"	{}
+1251	23349	LanternOutcome-26945	AC9M10A01	Solve equations algebraically	1	8e294c3f-64d2-408a-b4de-539b0ee6db18	True	Intersections & Simultaneous Equations (8.04/8.05) require rearranging equations and eliminating variables; LO: “rearrange equations to isolate a variable” & “apply elimination method”. Factoring out a common factor tests the prerequisite algebraic manipulation.	"<> {/* commonFactorAU */}<Text>Factorise the expression: <Latex expression=""11 k m -  m n"" /></Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	8f9750cd-2eb6-4082-b9d1-f525de3a2c94	True	Simultaneous-equations topic (8.04/8.05) requires solving 2-variable systems; LO: “isolate a variable…apply substitution/elimination.”  Dividing 63.9 by 3 checks prerequisite arithmetic fluency with decimal division needed when coefficients are decimal to isolate variables.	"<>{/* divideDecimalsAU */}<Text>Evaluate <Latex expression=""63.9 \div 3"" /> as a decimal.</Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	fa51c122-318a-4a25-8d8e-2b13d62f0eff	True	Intersections / simultaneous equations need LO: identify intersection solutions and rearrange equations for substitution; prerequisite is solving single-variable linear equations, tested here by isolating x in 5x−3=−4x+33.	"<>{/* linEqnBothSidesAU */}<Text>Solve the equation <LatexTextAtom expression=""5 x - 3 =  -  4 x  + 33"" text="".""/></Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	f6921ae4-1131-478c-9d9c-a6f4d5297326	True	Intersections & simultaneous equations—LOs such as “plot pairs of linear equations” and “identify intersection points” often give fractional/decimal coordinates. Calculating 3 ÷ 4 tests rational-number arithmetic, a prerequisite for interpreting and plotting non-integer slopes and intersection values.	"<>{/* divideWholeEqualDecimalAU */}<Text>What is <Latex expression=""3 \div 4"" />?</Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	9b4e9015-8244-4110-8390-845607f9731d	True	Subtopic 8.01 Solve graphically: LO ‘plot pairs of linear equations’ and ‘recognise parallel lines’. Determining gradient from y=mx+c is a prerequisite skill for graphing lines and judging parallelism, making this a valid readiness check.	"<>{/* gradientLineAU */}<Text>What is the gradient of the line with equation <Latex expression=""y =  -  7 x  + 5"" />?</Text></>"	"{""<Text><Latex expression=\""-7\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""7\"" />{/* Misunderstands the negative belongs with the gradient */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Confuses the y intercept with the gradient */}</Text>"",""<Text><Latex expression=\""-5\"" />{/* Distractor value */}</Text>""}"
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	c5db14ac-a8b3-47e5-a82c-e1ea758d16d1	True	Topic 8.01 needs students to plot linear equations and locate intersections. Question checks prerequisite skill of matching r = 3h to its graph, confirming understanding of linear graphs before solving simultaneous equations graphically.	"<>{/* graphsProportionAU*/}<Text>Yuri is building robots, and can make <Latex expression=""3"" /> robots every hour. This can be represented by the equation <Latex expression=""r=3h"" />, where <Latex expression=""r"" /> is the number of robots made and <Latex expression=""h"" /> is the number of hours.</Text><Text>Which graph shows this relationship?</Text></>"	"{""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => x/3} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3+3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 6*x} /></CartesianPlane>""}"
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	ec34bae2-d8c7-440b-af31-02d28a3f50cc	False	Tests direct proportion concept; upcoming topic needs graphing and solving simultaneous equations, not determining proportional relationships, so not a fundamental prerequisite.	"<> {/* proportionProblemsAU*/}<Text>A mobile phone company is offering a new plan that costs <Latex expression=""\$ 30"" /> on sign-up and a monthly cost of <Latex expression=""\$10"" />. Is the cost of the plan directly proportional to the number of months?</Text></>"	"{""<Text>Yes, the relationship is directly proportional.</Text>"",""<Text>No, the relationship is not directly proportional</Text>"",""<Text>There is not enough information to tell.</Text>""}"
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	dd6e8de8-63f7-4e2a-a71c-ce7680a11ade	True	Intersections and simultaneous equations—8.04 substitution LO: “rearrange equations to isolate a variable.” Question tests prerequisite skill of algebraically manipulating fractions and solving one-variable linear equations, essential before tackling simultaneous systems.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x + 5}{x + 2} = \dfrac{x + 8}{x + 6}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	02de1c23-e191-4e1d-80f0-5a40cba84bb2	True	Subtopic 8.01/8.04 require manipulating linear equations whose coefficients/solutions may be fractions; computing 9/10 of 6 tests the prerequisite skill of operating with rational numbers, necessary before graphing or algebraically solving simultaneous equations.	"<>{/* fractionQuantityAU */}<Text>Find <Latex expression=""\dfrac{9}{10}"" /> of <Latex expression=""6"" /> L in mL.</Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	3e402f8f-9bda-4ef8-9333-131a9320cb69	True	Intersections topic: to plot linear pairs and judge parallelism (LO: plot pairs, recognise parallel lines), students must already write equations of lines, incl. those perpendicular to axes. Item checks that fundamental linear-equation skill.	"<>{/* equationHorizVertLineAU */}<Text>Write the equation of a line that is perpendicular to the <Latex expression=""y"" />-axis and passes through <Latex expression=""\left( - 8 ,  - 8 \right)"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	b137daa2-c077-426f-b1e4-fd8f2bd597f6	False	Direct proportionality (y=kx) is too narrow; simultaneous‐equation work needs broader linear skills (slope, intercept, plotting). Identifying proportional tables doesn’t adequately evidence readiness for graphing and intersecting general linear equations.	"<> {/*identifyProportionTableAU   */}<Text>Consider the values in each table. Which of them could represent a directly proportional relationship between <Latex expression=""x"" /> and <Latex expression=""y"" />?</Text></>"	"{""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['20', '16', '12', '8']]} rowDataAs=\""latex\"" />{/*This is linear but is decreasing and does not pass through the origin.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['5', '10', '15', '20']]} rowDataAs=\""latex\"" />{/*This appears proportional if you don't notice the x values increase by 2 and not 1.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '8', '18', '32']]} rowDataAs=\""latex\"" />{/*This passes through the origin but is quadratic not linear */}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '4', '6', '8']]} rowDataAs=\""latex\"" />{/*Correct Response   */}</>""}"
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	a166e3db-3ebf-45d5-801c-157d018ba58a	True	For 8.01 Solve graphically students must plot linear equations and locate intersection points. Identifying a line’s y-intercept from y = mx+b checks the prerequisite skill of interpreting slope-intercept form, essential before graphing simultaneous equations.	"<>{/* yInterceptAU */}<Text>Consider the equation of the line <Latex expression=""y =  9 x+3"" />.</Text><Text>What is the value of the <Latex expression=""y"" />-intercept?</Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	2897c3c9-e73d-4c16-ba16-096393452a22	True	Subtopic 8.02 Intersections of curves aims to “use both graphical and algebraic methods to solve linear-quadratic simultaneous equations.” Algebraic solution often requires rewriting and factorising the quadratic; this item checks that prerequisite skill: factorising a monic quadratic.	"<> {/* factorisePerfectSquaresAU */}<Text>Factorise: <Latex expression=""36 -  12 x + x^{2}"" /></Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	1e052ae3-4c8c-4508-a943-b7946c4ae007	True	For subtopic 8.03 Simultaneous inequalities (LO: find solutions to simultaneous inequalities and represent them graphically), students must already solve single-variable linear inequalities; this item checks that foundational algebraic skill.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x + 9}{8} \geq 9"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\geq  63\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\geq  \\dfrac{63}{8}\"" />{/*Subtracted 9/8 at the start to isolate x*/}</Text>"",""<Text><Latex expression=\""x \\geq  -\\dfrac{63}{8}\"" />{/*Divided the RHS by 8, instead of multiplying*/}</Text>"",""<Text><Latex expression=\""x \\geq  8\"" />{/*Subtracted 8 from the RHS, instead of multiplying*/}</Text>""}"
+1251	23349	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	2	e61f626d-4935-4d89-94b1-d273eaf85e99	True	Subtopics 8.01 & 8.04 need students to rearrange linear equations (LO: isolate a variable, identify intersection point). Dividing 90.20 by 8.20 checks prerequisite arithmetic with decimals, essential for solving and interpreting linear/simultaneous equations.	"<>{/* divideDecimalsAU */}<Text>Fred is reading books for charity. For every book that he reads, his sponsors give him <Latex expression=""\$8.20"" />. So far he has raised <Latex expression=""\$90.20"" />. How many books has he read?</Text></>"	{}
+1251	23349	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	2	7b56e2f1-6ee5-47b5-824b-4bfae0bc7cdb	True	Simultaneous-inequalities topic (LO: “find solutions to simultaneous inequalities and represent them graphically”) presumes facility with basic linear inequality manipulation. Question checks prerequisite skill: algebraically solving a one-variable linear inequality.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x}{9} - \dfrac{x}{7} < 0"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\lt  0\"" />{/*Didn't cross multiply, getting the sign wrong*/}</Text>"",""<Text><Latex expression=\""x \\gt  0\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\lt  63\"" />{/*Multiplied 9 and 7 on both sides*/}</Text>"",""<Text><Latex expression=\""x \\gt  63\"" />{/*Multiplied 9 and 7 on both sides and got the sign wrong*/}</Text>""}"
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	3b2703bd-e357-4246-b7e9-a436bbc62fe2	True	Intersections of curves: objective “use algebraic methods to solve linear-quadratic simultaneous equations”. After substitution, students must factorise the resulting quadratic. Item tests that prerequisite quadratic-factorisation skill, confirming readiness without addressing the new objectives directly.	"<>
+  {/* factoriseCommFactorsAU */}{' '}
+  <Text>
+    Factorise: <Latex expression=""x^{2} -  17 x + 60"" />
+  </Text>
+</>"	[]
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	3549f629-7cec-46fe-a3c7-ad2c968a2053	True	For 8.02 Intersections of curves, LO: “use algebraic methods to solve linear-quadratic simultaneous equations.” Solving such systems requires finding roots of a resulting quadratic; factorising monic quadratics is the prerequisite skill assessed here.	"<>
+  {/* factoriseCommFactorsAU */}{' '}
+  <Text>
+    Factorise: <Latex expression=""x^{2} -  3 x - 70"" />
+  </Text>
+</>"	[]
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	59270c6c-d9d6-46a9-8ff2-b5404b97392d	True	For 8.02 Intersections of curves (LO: use algebraic methods to solve linear-quadratic simultaneous equations), students must manipulate quadratics. Completing the square tests the prerequisite skill of rewriting/solving monic quadratics, enabling algebraic intersection work.	"<>{/* factoriseCompSquareAU */}<Text>Using the method of completing the square, rewrite  <Latex expression=""x^{2}-10x+30"" /> in the form <LatexTextAtom expression=""\left(x+b\right)^2+c"" text=""."" /></Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	600cd8f4-57be-4abd-8471-b20a46152633	True	Intersections & simultaneous equations (e.g., 8.04 substitution) require rearranging equations to isolate variables. This needs basic algebraic manipulation—expanding brackets and collecting like terms—checked by this distributive-law question.	"<> {/* distributiveLawAlgebraAU*/}<Text>Expand and simplify the expression: <Latex expression=""5 \left( 9 x -  6 y\right) -  3 \left( 8 y +  2 x\right)"" />.</Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	257804c0-d992-47e4-aa81-808cef9bdbb8	True	Intersections & simultaneous equations (e.g., 8.04 Substitution) require rearranging equations and expanding products to isolate variables or combine equations. This item checks the prerequisite skill of applying the distributive law to expand and simplify algebraic expressions.	"<> {/* distributiveLawAlgebraAU */}<Text>Expand and simplify the expression: <Latex expression=""-  5 a \left( 3 a - 4\right)"" /></Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	8f57fa5b-d172-4ee1-b60d-42b9460a159f	True	Topic Intersections of curves; LO: use algebraic methods to solve linear–quadratic simultaneous equations. Expanding 3(y+3)(y+5) checks prerequisite algebraic skill of expanding binomial products needed before substituting and simplifying quadratic equations.	"<> {/* distributiveBinomialAU */}<Text>Expand and simplify the expression: <Latex expression=""3 \left(y + 3\right) \left(y + 5\right)"" /></Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	37fe2150-b703-4160-9643-b0b942d4f221	True	Intersections of curves topic; LO: “use graphical and algebraic methods to solve linear-quadratic simultaneous equations.” Solving algebraically often needs factoring quadratics; question checks prerequisite skill of factorising a difference-of-squares quadratic.	"<>{/* factoriseDiffSquaresAU */}<Text>Factorise: <Latex expression=""64 - m^2"" /></Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	07325e3e-ace0-4903-90d7-5e57bbc1cd2e	True	Subtopic 8.02 requires using algebraic methods to solve linear–quadratic simultaneous equations; this needs expanding substituted expressions. The item checks the prerequisite skill of expanding and simplifying a monomial–binomial product, vital before tackling those objectives.	"<> {/* distributiveLawAlgebraAU */}<Text>Expand and simplify the expression: <Latex displayMode expression=""6 w y \left(y + w\right)"" /></Text></>"	{}
+1251	23349	LanternOutcome-26927	AC9M9A02	Expand and factorise monic quadratics	2	3d60c17f-40b2-48ac-9a5b-e44092870a6e	True	Intersections topic (8.02) needs algebraic solutions of linear–quadratic systems; LO: “use graphical and algebraic methods to solve.” Factoring v²–49 tests the prerequisite skill of factorising monic quadratics/difference-of-squares.	"<>
+  {' '}
+  {/* factoriseDiffSquaresAU */}
+  <Text>
+    Factorise: <Latex expression=""v^{2} - 49"" />
+  </Text>
+</>"	[]

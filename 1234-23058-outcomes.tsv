@@ -1,0 +1,13 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23058	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	1	True	Students must substitute and manipulate formulas to calculate and compare volumes; algebraic fluency is an immediate prerequisite.
+1234	23058	LanternOutcome-26864	AC9M6A01	Create and describe rational number patterns	2	False	Pattern rules with rational numbers not essential for computing volumes, units, nets or formula manipulation
+1234	23058	LanternOutcome-26891	AC9M7M01	Area of triangles and parallelograms	1	True	Volume of prisms requires base area; knowing triangle and parallelogram area is directly needed to compute volumes and identify nets.
+1234	23058	LanternOutcome-26888	AC9M7A04	Interpret graphs	1	True	Understanding how to read and describe variable relationships on graphs underpins creating and analyzing tables/graphs of volume, area, and other formula-based investigations in the objectives.
+1234	23058	LanternOutcome-26871	AC9M6SP01	Cross-sections	1	True	Knowing parallel cross-sections defines right prisms, enabling layer-based volume reasoning and supports visualising solids for nets, views, and composite volume tasks.
+1234	23058	LanternOutcome-26868	AC9M6M02	Formula for area of rectangle	2	True	Area of base (rectangle) underpins V = base area × height for prisms; essential foundational knowledge.
+1234	23058	LanternOutcome-26865	AC9M6A02	Find unknowns with multiple operations	2	True	Solving for unknowns underpins rearranging volume formulas and investigating variable changes; essential algebraic skill for listed objectives.
+1234	23058	LanternOutcome-26900	AC9M7ST01	Range, median, mean and mode	2	False	Data statistics not required for volume, nets, or 3-D visualisation objectives.
+1234	23058	LanternOutcome-26849	AC9M5SP01	Connect nets to their 3D objects	2	True	Identifying nets in objectives requires prior skill in linking nets to 3-D shapes; this spatial reasoning underpins later volume and visualisation tasks.
+1234	23058	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	2	True	Understanding line graphs underpins creating/analysing variable graphs, crucial for objectives on tables, graphs, and relationships between variables.
+1234	23058	LanternOutcome-26886	AC9M7A02	Write algebraic expressions	2	True	Algebraic expression fluency underpins forming and manipulating volume, area, and speed formulas, essential for objectives involving variable changes and graphical analysis.
+1234	23058	LanternOutcome-26889	AC9M7A05	Plot points from a table of values	2	True	Graphing variable relationships objective demands plotting points from tables; this foundational skill is essential for producing and interpreting the required graphs.

@@ -1,0 +1,301 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23047	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	1	dbda6515-55d0-4dd6-9dbd-441acc35466c	True	Subtopic 2.05 Powers of ten: LO—identify the value of any power of ten and rewrite numbers using powers of ten. Question tests prerequisite skill of dividing whole numbers by 10ⁿ, ensuring place-value understanding needed before introducing powers notation.	"<Text>
+  {/* equivalentExpressionsMultDivAU */}What is{' '}
+  <Latex expression=""3600\div 100"" />?
+</Text>"	"{""<Text>
+  <Latex expression=\""3.6\"" />
+  {/*Divided by 1000 instead of 100*/}
+</Text>"",""<Text>
+  <Latex expression=\""36\"" />
+  {/*Correct answer*/}
+</Text>"",""<Text>
+  <Latex expression=\""360\"" />
+  {/*Divided by 10 instead of 100*/}
+</Text>"",""<Text>
+  <Latex expression=\""36000\"" />
+  {/* Multiplied by 10 instead of dividing by 100*/}
+</Text>""}"
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	77f6b6dc-e50b-4975-bfbf-9643f32934cd	True	Subtopic 2.01 Number operation properties; LO: apply commutative/associative laws for mental calculations. Knowing that 3×8 equals 6×4 checks recall of basic 0-10 multiplication facts, a prerequisite for manipulating products using these laws.	"<Text>{/* equivalentExpressionsMultDivAU */}Which one of these is the same as <Latex expression=""3\times 8"" />?</Text>"	"{""<Text><Latex expression=\""4\\times 7\"" />{/* Misunderstanding of how to get an equivalent multiplication */}</Text>"",""<Text><Latex expression=\""4\\times 9\"" />{/* Misunderstanding of how to get an equivalent multiplication */}</Text>"",""<Text><Latex expression=\""5\\times 6\"" />{/* Misunderstanding of how to get an equivalent multiplication */}</Text>"",""<Text><Latex expression=\""6\\times 4\"" />{/* Correct response */}</Text>""}"
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	0bc14159-7601-4977-810d-59bf0f690c75	True	Topic Powers, factors & multiples (e.g., LO 2.06 find factors, 2.08 HCF/LCM) requires fluent recall of basic multiplication/division facts. Question checks that prerequisite computational fluency, enabling later factor/multiple work.	"<>{/* multiplyBy6AU */}<Text>What is <Latex expression=""30\div 6 "" />?</Text></>"	{}
+1234	23047	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	1	b5785bed-f73e-42e5-aa83-2a4c8d91aa8b	True	For subtopic 2.05 Powers of ten, LO: “identify the value of any power of ten.” Students must already multiply whole numbers by 10; 42×10 assesses this basic place-value skill needed before tackling powers of ten concepts.	"<Text>
+  {/* equivalentExpressionsMultDivAU */}What is{' '}
+  <Latex expression=""42\times 10"" />?
+</Text>"	"{""<Text>
+  <Latex expression=\""4.2\"" />
+  {/*Divided by 10 instead of multiplying*/}
+</Text>"",""<Text>
+  <Latex expression=\""420\"" />
+  {/*Correct answer*/}
+</Text>"",""<Text>
+  <Latex expression=\""4,200\"" />
+  {/* Multiplied by 100 instead of 10*/}
+</Text>"",""<Text>
+  <Latex expression=\""42,000\"" />
+  {/* Multiplied by 1000 instead of 10*/}
+</Text>""}"
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	e3f9f4c3-b86f-4ff7-b5a1-5c2e20607f68	True	Topic Powers, factors and multiples (e.g. 2.01 use laws, 2.02 identify squares) needs fluent basic multiplication/division. Item checks recall of 4×8=32, a core prerequisite fact for mental calculations when applying associative/commutative laws and recognising squares or factors.	"<>{/* multiplyBy4AU */}<Text>What number goes in the box?</Text><Text>If <Latex expression=""⬚"" /> is divided into <Latex expression=""4"" /> groups, there will be <Latex expression=""8"" /> in each group.</Text></>"	{}
+1234	23047	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	1	60818123-7fc3-40f7-ab73-2d38ecdadb7f	False	Multiplying by 1 000 is itself part of sub-topic 2.05 (powers of ten), so it tests the objective rather than prior knowledge.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""527 \times 1,000"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	ca0131b5-2b4c-4afd-b4e2-e5e260f18e20	True	Topic Powers, factors & multiples (e.g. 2.01 apply associative/commutative laws, 2.02 identify perfect squares) requires rapid recall of basic multiplication facts. Question checks prerequisite skill: mental recall of 0–10 multiplication (4 × 8) before applying laws or finding squares.	"<>{/* multiplyBy4AU */}<Text>What is <Latex expression=""4 \times 8"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	1	91aff3f5-ba01-4c6d-a241-9368c5c7ae08	True	Powers of Ten subtopic: To “identify the value of any power of ten” and rewrite numbers with powers, students must already multiply numbers by 10ⁿ. Question checks that prerequisite place-value skill (multiplying 75 by 10²).	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""75 \times 100"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	704d86e9-eddb-404e-93ce-cea37891415c	True	Number operation properties subtopic: applying operation laws for mental calculation. Objective: rearrange numbers to ease calculations. Question checks prerequisite instant recall of basic multiplication facts (3×5) and addition equivalence, essential before using commutative/distributive strategies.	"<Text>{/* equivalentExpressionsMultDivAU */}What number goes in the box? <Latex displayMode expression=""8 + 7 =  3 \times ⬚"" /></Text>"	{}
+1234	23047	LanternOutcome-26817	AC9M4N05	Multiply and divide by multiples of 10	1	7b11b6f3-aa28-47a9-8edc-07860b01cc14	True	Subtopic 2.05 Powers of ten: to ‘identify the value of any power of ten’, students must already divide numbers by 10ⁿ. The item checks that prerequisite place-value skill (48 000 ÷ 1 000 = 48) without addressing higher objectives.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""48,000 \div 1,000"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	1	63e0231c-68d7-4af7-af4a-8f8e4e846d3c	True	Subtopic 2.07 Prime factorisations requires students to “express a given number as a product of its prime factors.” Recognising prime numbers is the prerequisite skill being checked, so this item validly assesses readiness for the forthcoming topic.	<>{/* primeCompositeNumbersAU */}<Text>Select the two prime numbers.</Text></>	"{""<Text><Latex expression=\""2\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""4\"" />{/* Misunderstanding of what a prime number is */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""6\"" />{/* Misunderstanding of what a prime number is */}</Text>"",""<Text><Latex expression=\""8\"" />{/* Misunderstanding of what a prime number is */}</Text>""}"
+1234	23047	LanternOutcome-26842	AC9M5N10	Algorithms using factors and divisibility	1	b388a81d-b589-4610-996f-f8e88e618a4c	False	Item directly asks about generating multiples, which is an explicit learning objective of the upcoming Factors and Multiples subtopic, so it tests the topic itself, not prerequisite knowledge.	"<>
+  <Text>
+    Here are two algorithms to generate a list of multiples of{' '}
+    <LatexTextAtom expression=""4"" text="":"" />
+  </Text>
+  <Text>Algorithm A:</Text>
+  <List type=""numbered"">
+    <ListItem>
+      Start with the number <LatexTextAtom expression=""3"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Add <Latex expression=""4"" /> to the previous number.
+    </ListItem>
+    <ListItem>
+      Repeat step <Latex expression=""2"" /> until you have{' '}
+      <Latex expression=""10"" /> numbers.
+    </ListItem>
+  </List>
+
+  <Text>Algorithm B:</Text>
+  <List type=""numbered"">
+    <ListItem>
+      Start with the number <LatexTextAtom expression=""1"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Multiply the current number by <LatexTextAtom expression=""4"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Repeat step <Latex expression=""2"" /> until you have{' '}
+      <Latex expression=""10"" /> numbers.
+    </ListItem>
+  </List>
+  <Text>
+    Which algorithm would generate a list of multiples of{' '}
+    <LatexTextAtom expression=""4"" text=""?"" />
+  </Text>
+</>"	"{""<>
+  <Text>Algorithm A</Text>
+  {/*Algorithm A could have worked if the starting number is 0.*/}
+</>"",""<>
+  <Text>Algorithm B</Text> {/* Correct answer */}
+</>"",""<>
+  <Text>Both algorithms would generate the same list.</Text>
+  {/*Algorithm A could have worked if the starting number is 0. Only algorithm B can generate multiples of 4.*/}
+</>"",""<>
+  <Text>
+    Neither algorithm would generate multiples of{' '}
+    <LatexTextAtom expression=\""4\"" text=\"".\"" />
+  </Text>
+  {/*Algorithm B can generate multiples of 4.*/}
+</>""}"
+1234	23047	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	1	27733647-da65-4b1b-8c53-218eea6f3c6b	True	Subtopic 2.07 Prime factorisations (LO: express a number as a product of its prime factors) requires recognising primes; this item checks the prerequisite skill of identifying prime numbers, so it validly assesses readiness for the powers, factors and multiples topic.	<>{/* primeCompositeNumbersAU */}<Text>Select the three prime numbers.</Text></>	"{""<Text><Latex expression=\""1\"" />{/* Misunderstanding that 1 is a prime number */}</Text>"",""<Text><Latex expression=\""3\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""11\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""13\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""27\"" />{/* Misunderstanding of what a prime number is */}</Text>"",""<Text><Latex expression=\""99\"" />{/* Misunderstanding of what a prime number is */}</Text>""}"
+1234	23047	LanternOutcome-26842	AC9M5N10	Algorithms using factors and divisibility	1	55f7d21b-0765-4d7c-8227-26b461d0b62a	True	Subtopic 2.06 Factors & multiples; LO: find factors and multiples. The item checks prerequisite skill: recognising divisibility rule for 5 (assessing factors), foundational before learning systematic factor/multiple methods.	"<>
+  <Text>
+    Follow this algorithm to test for divisibility by{' '}
+    <LatexTextAtom expression=""5"" text="":"" />
+  </Text>
+  <List type=""numbered"">
+    <ListItem>Start with the number.</ListItem>
+    <ListItem> </ListItem>
+    <ListItem>
+      If the last digit is <Latex expression=""0"" /> or{' '}
+      <LatexTextAtom expression=""5"" text="","" /> then output “The number is
+      divisible by <Latex expression=""5"" />
+      .” Otherwise output “The number is not divisible by{' '}
+      <Latex expression=""5"" />
+      .""
+    </ListItem>
+  </List>
+  <Text>What is the missing line in the algorithm?</Text>
+</>"	"{""<>
+  <Text>
+    Multiply the number by <LatexTextAtom expression=\""5\"" text=\"".\"" />
+  </Text>
+  {/*Multiplying by 5 makes the number divisible by 5, which can confuse some.*/}
+</>"",""<>
+  <Text>
+    Check if the last digit of the number is <Latex expression=\""0\"" /> or{' '}
+    <LatexTextAtom expression=\""5\"" text=\"".\"" />
+  </Text>{' '}
+  {/* Correct answer */}
+</>"",""<>
+  <Text>
+    Add <Latex expression=\""5\"" /> to the number.
+  </Text>
+  {/*Adding 5 is not a relevant step in testing for divisibility by 5.*/}
+</>"",""<>
+  <Text>
+    Subtract <Latex expression=\""5\"" /> from the number.
+  </Text>
+  {/*Subtracting 5 is not a relevant step in testing for divisibility by 5.*/}
+</>""}"
+1234	23047	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	1	44bd8564-3eeb-42ac-8aec-d4198e875caa	False	Item tests the upcoming subtopic’s goal—identifying perfect squares—not prior foundational skill, so it is not a prerequisite readiness check.	<>{/* squareTriangularNumbersAU */}<Text>Select the three perfect square numbers:</Text></>	"{""<Text><Latex expression=\""6\"" />{/* Unable to identify a perfect square */}</Text>"",""<Text><Latex expression=\""25\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""49\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""44\"" />{/* Unable to identify a perfect square */}</Text>"",""<Text><Latex expression=\""18\"" />{/* Unable to identify a perfect square */}</Text>"",""<Text><Latex expression=\""144\"" />{/* Correct response */}</Text>""}"
+1234	23047	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	1	7631331b-296a-442b-bcda-67f8dda0840f	True	Powers, factors and multiples – subtopics 2.06–2.08 need LO ‘express numbers as product of prime factors’ and ‘find HCF’. Question checks prerequisite skill of identifying common prime factors of given numbers.	"<>{/* compositeProductPrimesAU */}<Text>What prime number is a factor of <Latex expression=""36, 28"" />, and <Latex expression=""40"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	1	edff16a9-dc21-49f8-87c6-eba6b77136d4	True	For Powers, factors and multiples, students must quickly recall basic multiplication facts to apply distributive/associative laws and recognise factors (e.g., 8×7=56). Question checks that prerequisite multiplication fluency before learning objectives like ‘rearrange numbers’ or ‘find factors’.	"<>{/* multiplyBy8AU */}<Text>What is <Latex expression=""8 \times 7"" />?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	df2db45b-d8b9-445a-81a4-0fb6fc2add35	True	Topic Factors & multiples: LOs include “find factors/multiples” and “determine HCF/LCM”. These require confidently dividing whole numbers. Problem checks prerequisite skill: basic one- and two-digit division (80÷10), essential before learning those objectives.	"<>{/* answerMultDivProblemsAU */}<Text>There are <Latex expression=""80"" /> students at an athletics carnival. They are divided into <Latex expression=""10"" /> teams.</Text><Text>How many players are in each team?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	6bb3ba22-a816-449c-83a2-835820fd9f0d	True	Topic Powers, factors and multiples (e.g., LO: identify and calculate perfect squares, simplify powers) requires fluent single-digit multiplication; this item checks that prerequisite multiplication fact skill (3×6) before introducing squares, indices, factors or multiples.	"<>{/* answerMultDivProblemsAU */}<Text>Georgia has <Latex expression=""3"" /> dogs. She feeds each of them <Latex expression=""6"" /> dog biscuits.</Text> <Text>How many biscuits did Georgia feed her dogs?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	527dc985-777d-4a3a-a6ee-c1a8c6054de0	True	Topic Powers, factors and multiples – LO: find factors and multiples, use prime factorisation. Question checks prerequisite skill of basic division (40÷5), needed to recognise factors and perform calculations when determining factors, HCF, LCM, or simplifying powers.	"<><Text>{/* answerMultDivProblemsAU */}Maddox had <Latex expression=""40"" /> jellybeans to share equally between himself and <Latex expression=""4"" /> of his friends. How many jellybeans will they each get?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	6e5d7f67-d6ee-4d62-8559-c306b123acfd	True	Powers, factors and multiples topic—objectives like 2.06 ‘find factors and multiples’ and 2.02 ‘identify perfect squares’ require fluent basic multiplication/division. Problem tests that prerequisite fact-recall skill (35 ÷ 5), confirming readiness.	"<>{/* answerMultDivProblemsAU */}<Text>Rachael earns <Latex expression=""\$5"" /> for each hour that she babysits. Last week she was paid <Latex expression=""\$35"" />.  </Text><Text>How many hours did she babysit for?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	b85e5bf3-f8cf-48e0-8ea2-afdee6e67f44	True	Subtopics 2.06 Factors and multiples and 2.07 Prime factorisations require finding factors, i.e. knowing that 40 ÷ 5 = 8. Question checks prerequisite skill: basic single-step division of whole numbers before applying it to factors/LCM/HCF objectives.	"<>{/* solveDivStoryAU */}<Text>Hayley divides <Latex expression=""40"" /> carrots evenly between some children and each child gets <Latex expression=""5"" /> carrots.</Text><Text>How many children were given carrots?</Text></>"	{}
+1234	23047	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	1	846eb30f-a228-44d5-b4b5-f3ebc33e2e32	False	Directly tests prime factorisation, which is one of the target learning objectives rather than a prerequisite skill.	"<>{/* compositeProductPrimesAU */}<Text>Enter all the prime factors of <Latex expression=""14"" />.</Text><Text>Separate each factor with a comma.</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	48efdf5f-ab6b-4eea-97ae-6fcb443f1518	True	Topic Powers & factors: objectives include calculating perfect squares and evaluating expressions with powers. Fluent one-digit multiplication (e.g., 6 × 8) checks the prerequisite skill of basic multiplication required for understanding repeated multiplication in powers.	"<>{/* solveMultStoryAU */}<Text>Max divides his marble collection into <Latex expression=""6"" /> equal groups. Each group has <Latex expression=""8"" /> marbles. </Text><Text>How many marbles does he have altogether?</Text></>"	{}
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	06d886f1-4694-41f8-bd16-7f90f9c49280	True	Topic Number operation properties; objective: use distributive/associative laws for mental calculations. Correctly multiplying 49×40 checks foundational multi-digit multiplication fluency, a prerequisite arithmetic skill needed before applying those laws.	"<>
+  <Text>
+    {/* multiply2digitAU */}What is <Latex expression=""49\times 40"" />?
+  </Text>
+</>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	904c8908-2a02-4faf-be2c-b59934c8c9bc	True	Subtopic 2.01 (number-operation properties) needs learners to apply distributive and other laws for mental multiplication; later topics require computing squares, factors and multiples. Correctly multiplying 8×66 checks the prerequisite skill of accurate one-by-two-digit multiplication.	"<>{/* prodSingleMultiUS */}<Text>What is <Latex expression=""8\times 66""/>?</Text></>"	{}
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	37bf605c-6f8c-4ad4-87ba-180f1c9104b8	True	For subtopics like 2.06 Factors & multiples and 2.04 Powers of whole numbers, LOs require finding multiples, evaluating powers. This question checks basic single-digit × multi-digit multiplication, a prerequisite arithmetic skill for those calculations.	"<>
+  {/* prodSingleMultiUS */}
+  <Text>
+    What is <Latex expression=""2\times 7253"" />?
+  </Text>
+</>"	[]
+1234	23047	LanternOutcome-26842	AC9M5N10	Algorithms using factors and divisibility	1	26c02502-04f6-486e-af74-367b90ffbbaf	False	Divisibility-by-10 test directly asks whether 10 is a factor of 450, overlapping subtopic 2.06 objective “find factors and multiples”, so it assesses the target content rather than prerequisite knowledge.	"<>
+  <Text>
+    Follow this algorithm to test for divisibility by{' '}
+    <LatexTextAtom expression=""10"" text="":"" />
+  </Text>
+  <List type=""numbered"">
+    <ListItem>Start with the number INPUT.</ListItem>
+    <ListItem>
+      Check if the last digit of the number is{' '}
+      <LatexTextAtom expression=""0"" text=""."" />
+    </ListItem>
+    <ListItem>
+      If the last digit is <LatexTextAtom expression=""0"" text="","" /> then output
+      “The number is divisible by <Latex expression=""10"" />. ”. Otherwise output
+      “The number is not divisible by <Latex expression=""10"" />
+      .""
+    </ListItem>
+  </List>
+  <Text>
+    If the input number is <LatexTextAtom expression=""450"" text="","" /> what is
+    the output of this algorithm?
+  </Text>
+</>"	"{""<>
+  <Text>
+    The number is not divisible by <LatexTextAtom expression=\""10\"" text=\"".\"" />
+  </Text>
+  {/*Confused with the if-then statement.*/}
+</>"",""<>
+  <Text>
+    The number is divisible by <LatexTextAtom expression=\""10\"" text=\"".\"" />
+  </Text>
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>The algorithm is missing a step.</Text>
+  {/*Unable to follow the algorithm.*/}
+</>"",""<>
+  <Text>
+    The algorithm cannot be used to test for divisibility by{' '}
+    <LatexTextAtom expression=\""10\"" text=\"".\"" />
+  </Text>
+  {/*Misunderstand the whole point of the algortihm.*/}
+</>""}"
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	b2ed9e06-af2b-4efb-af56-7c56e6e75a59	True	For Powers, factors and multiples (e.g., LO: ‘find factors and multiples’), students need fluent single-digit multiplication. This word problem checks the prerequisite skill of interpreting a context and computing 3 × 4 accurately.	"<>{/* solveMultStoryAU */}<Text>Alice has <Latex expression=""3"" /> cars and each car has <Latex expression=""5"" /> seats. <Latex expression=""4"" /> of the seats in each car have headrests.</Text><Text>How many headrests does Alice have?</Text></>"	{}
+1234	23047	LanternOutcome-26842	AC9M5N10	Algorithms using factors and divisibility	1	bf3e69e8-b7b7-472b-b698-c7feaccec734	True	Powers, factors and multiples: To meet LO 2.01 (use associative/commutative laws in mental calculation) and LO 2.06 (find factors, multiples) students first need fluent whole-number multiplication/addition and pattern spotting. The algorithm task checks those prerequisite computation skills.	"<>
+  <Text>Follow this algorithm:</Text>
+  <List type=""numbered"">
+    <ListItem>
+      Start with the number <LatexTextAtom expression=""2"" text=""."" />{' '}
+    </ListItem>
+    <ListItem>
+      Multiply the current number by <LatexTextAtom expression=""5"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Add <Latex expression=""3"" /> to the result.
+    </ListItem>
+    <ListItem>
+      Repeat steps <Latex expression=""2-3"" /> for the next{' '}
+      <Latex expression=""4"" /> numbers{' '}
+      <LatexTextAtom expression=""(4, 6, 8, 10)"" text=""."" />
+    </ListItem>
+  </List>
+  <Text>What pattern is created by the output of this algorithm?</Text>
+</>"	"{""<>
+  <Text>
+    The numbers are increasing by <Latex expression=\""8\"" /> each time.
+  </Text>
+  {/*Added 5+3=8 and incorrectly used it as the increment.*/}
+</>"",""<>
+  <Text>The numbers are doubling each time.</Text>
+  {/*Unable to follow the algorithm.*/}
+</>"",""<>
+  <Text>The numbers are alternating between odd and even.</Text>
+  {/*The product of even x odd is even, and then an odd number is added so that the final answers are all odd.*/}
+</>"",""<>
+  <Text>
+    The numbers are increasing by <Latex expression=\""10\"" /> each time.
+  </Text>{' '}
+  {/* Correct answer */}
+</>""}"
+1234	23047	LanternOutcome-26795	AC9M3N04	Multiply and divide one- and two-digit numbers	2	0ef79ef2-00e6-41be-b014-f18347465678	True	Powers, factors and multiples topic; objectives like ‘find factors and multiples’ and ‘apply commutative law’. Question checks the prerequisite skill of recognising repeated equal groups and translating them into a multiplication sentence, essential before using properties of multiplication.	"<> {/* writeNumberSentenceMultiplicationAU*/} <Text>Each day, for <Latex expression=""3"" /> days, Dave picked <Latex expression=""4"" /> apples from his tree.</Text><Text>Which number sentence matches the total number of apples Dave picked?</Text></>"	"{""<Text><Latex expression=\""3 \\times 4\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""4-3\"" />{/* Subtraction instead of multiplication */}</Text>"",""<Text><Latex expression=\""3 + 4\"" />{/* Addition instead of multiplication */}</Text>"",""<Text><Latex expression=\""3 \\div 4\"" />{/* Division instead of multiplication */}</Text>""}"
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	eb046dfc-eaa1-471c-8dc7-32828976efc2	False	Place-value decomposition of 78 305 is not fundamental to learning laws of operation, powers or factorisation; it assesses basic addition/subtraction, not required as a specific prerequisite for these objectives.	"<>
+  {/* partition5DigitAU */}
+  <Text>
+    What number goes in the box?{' '}
+    <Latex displayMode expression=""78305 = ⬚ + 300 + 5"" />
+  </Text>{' '}
+</>"	[]
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	04597a4e-46a1-45eb-832d-d5122d6340af	True	Subtopic 2.01 Number operation properties requires using commutative/associative laws for mental calculation. The item tests prerequisite fluency in multi-digit addition and subtraction, a basic four-operations skill essential before rearranging numbers mentally.	<>{/* partition5DigitAU */}<Text>Which number is the largest?</Text></>	"{""<Latex expression=\""65\\,000 - 1000\"" />"",""<Latex expression=\""64\\,000 + 1000\"" />"",""<Latex expression=\""75\\,000 - 100\"" />"",""<Latex expression=\""74\\,000 + 100\"" />""}"
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	fe80d21e-a83f-46f6-9690-c6bad2f000e0	True	Subtopic 2.01 Number-operation properties: to apply associative, commutative and distributive laws for mental calculations, students must already multiply and add whole numbers (e.g., 0.50×6, 15+3). Question checks that prerequisite arithmetic skill.	"<>{/* purchaseTotalAU */}<Text>Alberto bought a pack of <Latex expression=""6""/> ping pong balls and a new bat.</Text><Text>If the bat costs <Latex expression=""\$15""/> and the ping pong balls cost <Latex expression=""50""/> cents each, how much did Alberto pay in total?</Text></>"	{}
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	3a36308f-6168-4424-973c-93082dfdbcad	True	For subtopic Powers of ten, objectives include rewriting numbers using powers of ten. Decomposing 92 927 into place-value parts uses the prerequisite skill of place-value understanding and addition, confirming readiness to tackle powers and index notation.	"<>
+  {/* partition5DigitAU */}{' '}
+  <Text>
+    What number goes in the box?{' '}
+    <Latex expression=""92927 = 90000 + ⬚ + 900 + 20 + 7"" />
+  </Text>
+</>"	[]
+1234	23047	LanternOutcome-26842	AC9M5N10	Algorithms using factors and divisibility	1	6de56d20-b5b7-437e-a000-15cde5be8d5f	True	Subtopic 2.06 Factors and multiples; LO: find factors and multiples of a given number. The item checks prerequisite skills of executing simple multiplication/division and spotting multiples/odd-even patterns, ensuring readiness for analysing factors, multiples and further power relationships.	"<>
+  <Text>Follow this algorithm:</Text>
+  <List type=""numbered"">
+    <ListItem>
+      Start with the number <LatexTextAtom expression=""1"" text=""."" />{' '}
+    </ListItem>
+    <ListItem>
+      Multiply the current number by <LatexTextAtom expression=""10"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Divide the result by <LatexTextAtom expression=""2"" text=""."" />
+    </ListItem>
+    <ListItem>
+      Repeat steps <Latex expression=""2-3"" /> for the next{' '}
+      <Latex expression=""4"" /> numbers{' '}
+      <LatexTextAtom expression=""(2, 3, 4, 5)"" text=""."" />
+    </ListItem>
+  </List>
+  <Text>
+    What patterns are created by the output of this algorithm? Select{' '}
+    <Bold>two</Bold> correct answers.
+  </Text>
+</>"	"{""<>
+  <Text>
+    The numbers are increasing by <Latex expression=\""5\"" /> each time.
+  </Text>
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>The numbers are doubling each time.</Text>
+  {/*Incorrectly skips 2nd step and multiplies by 2 instead of divide.*/}
+</>"",""<>
+  <Text>The numbers are alternating between odd and even.</Text>{' '}
+  {/* Correct answer */}
+</>"",""<>
+  <Text>
+    The numbers are decreasing by <Latex expression=\""2\"" /> each time.
+  </Text>
+  {/*Unable to follow the algorithm correctly.*/}
+</>""}"
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	ee7fe897-57a2-4d02-ba7e-a2f7421b40ca	True	Topic Powers, factors & multiples: to calculate perfect squares (LO 2.02) or evaluate powers (LO 2.04), students must fluently multiply whole numbers. 4 × 23 tests this foundational single-digit × two-digit multiplication skill.	"<Text>{/* multiply2digit1digitAU */}What is <Latex expression=""4\times 23""/>?</Text>"	{}
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	5208bd35-6a2b-4629-9e8d-7b903e693164	True	Assesses ability to use basic multiplication facts to identify factor combinations equal to 100, underpinning 2.06 Factors and multiples / 2.07 Prime factorisations (LO: find factors, express a number as product of prime factors).	"<Text>{/* multiply3SingleDigitsAU */}Which one of these is equal to <Latex expression=""100"" />?</Text>"	"{""<Text><Latex expression=\""10\\times 1\\times 10\\times 2\"" />{/* Misconception between 10^2 and 10 * 2 */}</Text>"",""<Text><Latex expression=\""2\\times 10\\times 5\\times 2\"" />{/* Misconception of how to double a multiplication */}</Text>"",""<Text><Latex expression=\""2\\times 5\\times 5\\times 2\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""10\\times 5\\times 2\\times 5\"" />{/* Extra multiplication */}</Text>""}"
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	60d05802-599d-4cea-8925-1489a3462357	True	Subtopic 2.01 needs fluent addition/subtraction to apply associative & commutative laws in mental calculations. The item checks that prerequisite arithmetic skill by requiring multi-step addition and subtraction to find the budget overrun.	"<>{/* financialPlansAU */}<Text>Phillipa was given a budget of <Latex expression=""\$400"" /> to buy everything the director needed for a school play. She spent <Latex expression=""\$180"" /> on lights, <Latex expression=""\$230"" /> on costumes, and <Latex expression=""\$130"" /> on props.</Text><Text>By how much was Phillipa over budget?</Text></>"	"{""<Latex expression=\""\\$40\"" />"",""<Latex expression=\""\\$140\"" />"",""<Latex expression=\""\\$440\"" />"",""<Latex expression=\""\\$540\"" />""}"
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	699c2b80-8ec8-4bcf-8f9d-07c3136ed1c5	True	For Powers, factors and multiples, eg 2.01 requires rearranging numbers for mental calculations and 2.02 identifying perfect squares; both assume fluent whole-number multiplication. 31×8 checks that prerequisite computational skill without testing the new objectives themselves.	"<Text>{/* multiply2digit1digitAU */}What is <Latex expression=""31\times 8"" />?</Text>"	{}
+1234	23047	LanternOutcome-26840	AC9M5N07	Division and interpreting remainders	2	282d6b7a-f438-4b97-b825-240ee0a9150c	True	For Powers, factors and multiples, students must find factors and multiples (e.g., LO 2.06). Correctly dividing 40 by 8 checks the prerequisite skill of basic whole-number division, needed before identifying factors, HCF or LCM.	"<>{/* solveDivProblemsAU */}<Text>Christa wants to put <Latex expression=""8"" /> prizes in her party bags. How many party bags can she make with <Latex expression=""40"" /> prizes?</Text></>"	{}
+1234	23047	LanternOutcome-26840	AC9M5N07	Division and interpreting remainders	2	5639f6c2-30a3-468d-9a34-68da5f8ad8ac	True	For subtopic 2.06 Factors and multiples (LO: find factors and multiples), students need divisibility concepts; determining 19 ÷ 5 and its remainder checks the prerequisite skill of performing whole-number division and interpreting remainders.	"<>{/* interpretRemainderAU */}<Text>Jacinda divides <Latex expression=""19"" /> biscuits into <Latex expression=""5"" /> equal groups, and there are some that are left over.</Text><Text>How many biscuits does Jacinda have left over?</Text></>"	{}
+1234	23047	LanternOutcome-26840	AC9M5N07	Division and interpreting remainders	2	04684858-1151-46c4-a831-03e1e804b641	True	For 2.06 Factors and multiples (LO: find factors and multiples), students need fluent whole-number division; this item checks the prerequisite skill of evenly dividing 40 by 5, showing understanding of equal groups before identifying factors or common multiples.	"<>{/* solveDivProblemsAU */}<Text> Noah drives a total of <Latex expression=""40"" /> bus trips over <Latex expression=""5"" /> days. He drives the same number of trips each day.</Text><Text>How many bus trips does he drive in one day?</Text></>"	{}
+1234	23047	LanternOutcome-26840	AC9M5N07	Division and interpreting remainders	2	1e1d48f9-c52a-47d6-8c06-68279a91a67e	True	For subtopic 2.06 Factors and multiples (LO: find factors of a number), students must use basic division to identify factors. The item checks the prerequisite skill of inverse multiplication/division of whole numbers, essential before tackling factor-related tasks.	"<Text>{/* divide4DigitBy1DigitAU */}What number goes in the box? <Latex displayMode expression=""4\times ⬚ = 124"" /></Text>"	{}
+1234	23047	LanternOutcome-26840	AC9M5N07	Division and interpreting remainders	2	cf074715-cc17-4299-8915-f2de023420d8	True	Division competence underpins topic Powers, factors and multiples, especially LOs: find factors/multiples and determine HCF/LCM. This item checks prerequisite skill of dividing with remainders and contextual rounding, ensuring students grasp what it means for one number to divide another exactly.	"<>{/* solveDivProblemsAU */}<Text>There are <Latex expression=""53"" /> students going on an excursion to the museum. A group of parents have volunteered to drive the students in their cars. Each car can take up to <Latex expression=""4"" /> students. </Text><Text>How many cars are needed to get the students to the museum?</Text></>"	{}
+1234	23047	LanternOutcome-26818	AC9M4N06	Four operations with no remainders	2	f43992c6-58db-48b2-a1d1-d12dafd93252	True	Topic Powers, factors & multiples (e.g. evaluate powers, find HCF/LCM) requires fluent multi-step use of addition, multiplication and division. Problem checks this prerequisite four-operations skill before tackling objectives like simplifying powers or determining factors.	"<>{/* solveFourOpsStoryAU */}<Text>Tucker found <Latex expression=""6"" /> marbles to add to his collection of <Latex expression=""12"" /> marbles. He then played a game with his friends and won which tripled his collection of marbles. Then he went home and gave half his marbles to his younger brother. </Text><Text>How many marbles does Tucker have now?</Text></>"	{}

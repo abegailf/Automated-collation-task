@@ -1,0 +1,3 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1235	23071	LanternOutcome-26876	AC9M6P01	Recognise that probability lies between 0 and 1	2	True	Understanding the 0–1 probability scale and common representations is fundamental for computing, interpreting and comparing all subsequent probability, Venn-diagram and table problems.
+1235	23071	LanternOutcome-26902	AC9M7P01	Identify sample space	1	True	Understanding sample spaces and basic probabilities underpins unions, intersections, complements, mutually exclusive events, and tree/ Venn diagram analyses.

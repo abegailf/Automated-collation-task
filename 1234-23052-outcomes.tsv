@@ -1,0 +1,4 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23052	LanternOutcome-26881	AC9M7N05	Round decimals	2	False	Ratio concepts need integer operations; decimal rounding is useful but not foundational for learning equivalent or simplified ratios.
+1234	23052	LanternOutcome-26880	AC9M7N04	Convert between forms of rational numbers	2	False	Rational-number forms and number-line placement are useful but not essential foundations for simplifying and comparing ratios.
+1234	23052	LanternOutcome-26882	AC9M7N06	Fractions, decimals and percentages	1	True	Calculating and simplifying ratios requires fluent operations with fractions/decimals/percentages to find common factors, convert forms, and compute shares accurately.

@@ -1,0 +1,98 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	e20b01d3-bf11-4287-a255-816f4778c505	False	Directly assesses subtopic 16.08 objective of interpreting line graphs, not a prerequisite skill.	"<>
+  <Text>
+    A line graph shows a company's sales over a year, with a noticeable dip in
+    November followed by a sharp rise in December.
+  </Text>
+  <Text>What conclusion can be drawn from this pattern?</Text>
+</>"	"{""<>
+  <Text>The company had a new product launch in November.</Text>
+  {/* Misinterprets the timing of the product launch. */}
+</>"",""<>
+  <Text>The company might have had a sale or promotion in December.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The company experienced a steady decline throughout the year.</Text>
+  {/* Incorrect as the graph shows recovery after a dip. */}
+</>"",""<>
+  <Text>The company's sales were unaffected by the time of year.</Text>
+  {/* Incorrect as the graph shows changes over time. */}
+</>""}"
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	27fc9cb6-b380-406c-bc32-bc6a2ec6b0e4	False	Directly assesses the upcoming subtopic 16.08 objective of interpreting line graphs, not a prerequisite skill.	"<> {/* rateChangeScatterAU*/} <Text>The following graph shows Australia's population over time.</Text><Image path=""/owl-dq-images/8e992062-d838-4600-97ff-f218241a8485.svg?versionId=SqvG8TUkNidTQtEqwPyYuY6cu_z05xQZ"" width={260} height={260} accessibilityDescription=""A graph titled Australia's Population left parenthesis in millions right parenthesis. The y-axis is marked with 20.0, 20.4, 20.8, 21.0, 21.2 and 21.4. The x-axis is labelled with Years from 2004 to 2009. Points connected by lines are located at 2004, near 20.0; 2005, near 20.4; 2006, 20.8; 2007, near a little over 20.8; 2008, a little above 21.0; 2009; above 21.4.  "" /><Text>Which of the following statements is true:</Text></>"	"{""<Text>The population of Australia was increasing at an increasing rate.</Text>"",""<Text>The population of Australia was increasing at a constant rate.</Text>"",""<Text>The population of Australia was increasing at a decreasing rate.</Text>"",""<Text>The population of Australia was not increasing.</Text>""}"
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	8ea65531-4362-4262-a541-9c6d072a7caa	False	Interpreting line graphs is itself a listed learning objective (16.08); it tests the new content, not prerequisite skills.	"<> {/* rateChangeScatterAU*/} <Text>The graph shows energy usage in two countries over several years.</Text><Image path=""/owl-dq-images/d2f2f59f-7805-4db9-a28a-8d79d462b99a.svg?versionId=r_mQlXc_FHqJpbcdo9ey644yRzvOljYr"" width={260} height={260}accessibilityDescription=""A graph showing the energy usage of Australia and United Kingdom from 2004 to 2012. The y-axis has a scale with values from 125000 to 225000 with step of 25000. The x-axis shows the data for each year from 2004 to 2012. Speak to your teacher for more information."" /><Text>From 2004 to 2012, did the United Kingdom's usage decrease by approximately as much as Australia's usage increased?</Text></>"	{<Text>Yes</Text>,<Text>No</Text>}
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	fd761bfb-6992-4a01-9d38-20ebf861fcb3	False	Interpreting a steady, flat line on a line graph is itself a learning objective (16.08). The question assesses the upcoming content, not prerequisite knowledge, so it is unsuitable as a readiness check.	"<>
+  <Text>A line graph shows the number of books read each month. </Text>
+  <Text>If the line is steady and flat, what does that indicate?</Text>
+</>"	"{""<>
+  <Text>More books are read each month.</Text>
+  {/*  Incorrect as a rising line indicates more books. */}
+</>"",""<>
+  <Text>Fewer books are read each month.</Text>
+  {/* Misinterprets the flat line trend. */}
+</>"",""<>
+  <Text>The number of books read each month is consistent.</Text>
+  {/* Correct answer*/}
+</>"",""<>
+  <Text>The number of books read each month is decreasing.</Text>
+  {/* Incorrect as a falling line indicates a decrease. */}
+</>""}"
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	0e91287e-55c0-4aba-b169-9e26443d2973	False	Directly tests interpreting line graphs, which is an upcoming learning objective, not a prerequisite skill.	"<>
+  <Text>
+    A line graph shows the number of visitors to a museum each month. The line
+    rises sharply in July.
+  </Text>
+  <Text>Which of the following might explain this increase?</Text>
+</>"	"{""<>
+  <Text>The museum was closed in July.</Text>
+  {/* Incorrect as the line shows an increase. */}
+</>"",""<>
+  <Text>A popular exhibit opened in July.</Text>
+  {/* Correct answer*/}
+</>"",""<>
+  <Text>The museum had fewer visitors in July.</Text>
+  {/* Opposite of what the graph indicates. */}
+</>"",""<>
+  <Text>The weather was bad in July.</Text>
+  {/* Misinterprets the reason for an increase. */}
+</>""}"
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	bfd94339-7651-4625-a6bf-e51f4b9fa5e3	False	"Assesses upcoming objective ""interpret line graphs"" rather than prior skill; not foundational but on-topic content."	"<>
+  <Text>A line graph shows the temperature each day over a week. </Text>
+  <Text>
+    If the line is going up, what does that mean about the temperature?
+  </Text>
+</>"	"{""<>
+  <Text>The temperature is getting colder.</Text>
+  {/* Misinterprets the direction of the line. */}
+</>"",""<>
+  <Text>The temperature is staying the same.</Text>
+  {/* Incorrect as the line is not flat. */}
+</>"",""<>
+  <Text>The temperature is getting warmer.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The temperature is unpredictable.</Text>
+  {/* Fails to recognise the trend shown. */}
+</>""}"
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	5a6afc02-8864-4fb2-bd9d-573c847dc9a2	False	Question directly tests upcoming objective 16.08: interpreting line graphs, not prior skills; thus unsuitable as prerequisite readiness check.	"<> {/* interpretBivariateTimeAU*/} <Text>Examine the following graph:</Text><Image path=""/owl-dq-images/929793f8-68d1-4ff0-9086-68f4b0760c67.svg?versionId=73BKmU2EjKY7gOf2ybkB99mfrVDounHn"" width={260} height={260} accessibilityDescription=""A graph titled Connection Responses with y-axis labelled Number of responses and x- axis labelled May 2014. The x-axis has a scale from 0 to 5000 with a step of 1000. The values on the x-axis are 21, 28, 5, 12 and 19. Speak to your teacher for more information. "" /> <Text>Source: endgame.com</Text><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	8185c233-48f4-46b7-bf07-6392a35876b8	False	Item directly assesses upcoming objective (interpret line graphs) rather than prerequisite knowledge.	"<> {/* interpretBivariateTimeAU */} <Text>The following graph shows the number of US dollars that one Australian dollar could buy over a 5 year period.</Text><Image path=""/owl-dq-images/eebcb487-dc27-4285-8de4-ef0d5b923f7b.svg?versionId=9nIhnuaKXAHGu7fnnEJXRzynzlYvTWrH"" width={260} height={260} accessibilityDescription=""A graph showing the scales of the y-axis from 0.65 to 1.15 with a step of 0.10 and the x-axis labelled 2012, 2013, 2014, and 2015. Speak to your teacher for more information.""/> <Text>Source: XE.com</Text><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	d36a3dbd-16e6-4413-9472-ef4c12109b99	False	Directly assesses the upcoming objective (interpreting line graphs), not a prerequisite skill.	"<> {/* interpretBivariateTimeAU */} <Text>Use the graph attached to answer the following questions. Note, temperature is in degrees celsius.</Text> <Image path=""/owl-dq-images/3388fa61-1c0d-49bb-80b0-71a4dac4a5f6.svg?versionId=SJ3wwivrBNZKRINWobCgM2iU8Smp8OGg"" width={260} height={260}  accessibilityDescription=""A graph with y-axis labelled Temperature and x-axis labelled Time. The scale on the y-axis is from 0 to 35 with steps of 5. The x-axis are marked at 6 A M to 11 A M and 12 P M to 3 P M. The data plotted on the graph resembles a line that starts from 6 A M that goes with a temperature of 15 to 3 P M that goes with an approximate temperature of 28. Speak to your teacher for more information."" /><Text>Describe the trend of the data:</Text></>"	{<Text>Increasing</Text>,<Text>Decreasing</Text>,<Text>Constant</Text>}
+1234	23061	LanternOutcome-26853	AC9M5ST02	Interpret line graphs	1	210f3fd5-9158-4447-a38e-c78e956226c3	False	Interpreting a dip in a line graph is itself a target objective (16.08 interpret line graphs), so the item assesses the upcoming content rather than foundational prerequisite skills.	"<>
+  <Text>
+    {' '}
+    In a line graph showing a student's weekly test scores, the line dips down
+    in the third week.
+  </Text>
+  <Text>What might this indicate?</Text>
+</>"	"{""<>
+  <Text>The student scored higher than usual.</Text>
+  {/* Opposite of what a dip indicates. */}
+</>"",""<>
+  <Text>The student scored lower than usual.</Text>
+  {/* Correct answer */}
+</>"",""<>
+  <Text>The student's scores stayed the same.</Text>
+  {/* Incorrect as a dip shows a change. */}
+</>"",""<>
+  <Text>The student's scores were perfect.</Text>
+  {/* Misinterprets what a dip signifies. */}
+</>""}"

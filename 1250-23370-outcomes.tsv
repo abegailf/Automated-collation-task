@@ -1,0 +1,8 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23370	LanternOutcome-26955	AC9M10ST01	Statistics in the media	2	False	Media-report critique skills are not foundational for calculating probabilities; independence, conditionality, and combinatorial reasoning suffice.
+1250	23370	LanternOutcome-26810	AC9M3ST02	Display data using lists, tables, graphs	2	False	Graphing data helpful but not essential; conditional probability lessons can teach needed table skills directly.
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	True	Representation of events with Venn/tables/tree underpin interpreting, converting and calculating probabilities in nearly all listed objectives.
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	True	Building two-way tables is foundational for interpreting them, converting to Venn diagrams, and calculating conditional probabilities and independence, which pervade the listed objectives.
+1250	23370	LanternOutcome-26957	AC9M10ST03	Scatterplots	2	False	Scatterplots/statistical association are not fundamental to calculating probabilities, conditional probability, or using Venn/two-way tables.
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	True	Requires understanding intersections/unions and basic probability computation, foundational for conditional probability, independence analysis, and using formulas/diagrams in listed objectives.
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	True	Enumerating two-step outcomes and assigning probabilities underpins tree diagrams, independence, replacement and combined/conditional probability calculations required for all listed objectives.

@@ -1,0 +1,296 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	a166e3db-3ebf-45d5-801c-157d018ba58a	True	Subtopic 5.02 Graphs and features of quadratics aims to identify intercepts of parabolas. Finding a y-intercept for a simple linear equation checks the prerequisite skill of evaluating y when x=0, foundational for quadratic graphs.	"<>{/* yInterceptAU */}<Text>Consider the equation of the line <Latex expression=""y =  9 x+3"" />.</Text><Text>What is the value of the <Latex expression=""y"" />-intercept?</Text></>"	{}
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	1e052ae3-4c8c-4508-a943-b7946c4ae007	True	Quadratics – Objective 5.10 “solve quadratic equations using algebraic methods” requires competent algebraic manipulation. Solving a two-step linear inequality checks the prerequisite skill of isolating a variable and handling inequalities, foundational before tackling quadratic equations.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x + 9}{8} \geq 9"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\geq  63\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\geq  \\dfrac{63}{8}\"" />{/*Subtracted 9/8 at the start to isolate x*/}</Text>"",""<Text><Latex expression=\""x \\geq  -\\dfrac{63}{8}\"" />{/*Divided the RHS by 8, instead of multiplying*/}</Text>"",""<Text><Latex expression=\""x \\geq  8\"" />{/*Subtracted 8 from the RHS, instead of multiplying*/}</Text>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	b137daa2-c077-426f-b1e4-fd8f2bd597f6	True	Quadratic topic 5.01 needs students to determine if data are linear vs quadratic. This item checks prerequisite skill of recognising a direct-proportion (linear) relationship from a table, supporting LO “determine whether a relationship is linear, quadratic, or neither.”	"<> {/*identifyProportionTableAU   */}<Text>Consider the values in each table. Which of them could represent a directly proportional relationship between <Latex expression=""x"" /> and <Latex expression=""y"" />?</Text></>"	"{""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['20', '16', '12', '8']]} rowDataAs=\""latex\"" />{/*This is linear but is decreasing and does not pass through the origin.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '3', '5', '7'], ['5', '10', '15', '20']]} rowDataAs=\""latex\"" />{/*This appears proportional if you don't notice the x values increase by 2 and not 1.*/}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '8', '18', '32']]} rowDataAs=\""latex\"" />{/*This passes through the origin but is quadratic not linear */}</>"",""<><TabularData rowTitles={[\""x\"", \""y\""]} rowTitlesAs=\""latex\"" rowData={[['1', '2', '3', '4'], ['2', '4', '6', '8']]} rowDataAs=\""latex\"" />{/*Correct Response   */}</>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	fa51c122-318a-4a25-8d8e-2b13d62f0eff	True	Quadratics – Subtopic 5.10 Solve algebraically (LO: apply algebraic manipulation to solve quadratic equations) requires rearranging and isolating terms. Solving a one-variable linear equation assesses that foundational manipulation skill, verifying readiness.	"<>{/* linEqnBothSidesAU */}<Text>Solve the equation <LatexTextAtom expression=""5 x - 3 =  -  4 x  + 33"" text="".""/></Text></>"	{}
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	c5db14ac-a8b3-47e5-a82c-e1ea758d16d1	True	For 5.01 Quadratic relationships (LO: decide if a relation is linear, quadratic, or neither), students must already recognise and graph linear equations. This item tests that prerequisite linear-graph interpretation skill without addressing quadratic content.	"<>{/* graphsProportionAU*/}<Text>Yuri is building robots, and can make <Latex expression=""3"" /> robots every hour. This can be represented by the equation <Latex expression=""r=3h"" />, where <Latex expression=""r"" /> is the number of robots made and <Latex expression=""h"" /> is the number of hours.</Text><Text>Which graph shows this relationship?</Text></>"	"{""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => x/3} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 3+3*x} /></CartesianPlane>"",""<CartesianPlane width={260} height={260} xAxis={{min: 0, max: 10, interval: 1, intervalSubdivisions: 1, label: \""h\""}} yAxis={{min: 0, max: 36, interval: 3, intervalSubdivisions: 1, label: \""r\""}}><FunctionPlot f={x => 6*x} /></CartesianPlane>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	9b4e9015-8244-4110-8390-845607f9731d	True	Subtopic 5.01 Quadratic relationships: LO – determine whether a relationship is linear, quadratic or neither. Prerequisite skill: identify the gradient in y = mx + b, i.e., recognise linear form to contrast with quadratic form.	"<>{/* gradientLineAU */}<Text>What is the gradient of the line with equation <Latex expression=""y =  -  7 x  + 5"" />?</Text></>"	"{""<Text><Latex expression=\""-7\"" />{/* Correct response */}</Text>"",""<Text><Latex expression=\""7\"" />{/* Misunderstands the negative belongs with the gradient */}</Text>"",""<Text><Latex expression=\""5\"" />{/* Confuses the y intercept with the gradient */}</Text>"",""<Text><Latex expression=\""-5\"" />{/* Distractor value */}</Text>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	7b56e2f1-6ee5-47b5-824b-4bfae0bc7cdb	True	Quadratics 5.10 (solve algebraically) requires manipulating equations to isolate x. This item checks the prerequisite skill of simplifying fractions and solving a one-variable linear inequality, foundational algebra needed before tackling quadratic equations.	"<>{/*twoStepLinInequalitiesAU*/}<Text>Solve the inequality: <LatexTextAtom expression=""\dfrac{x}{9} - \dfrac{x}{7} < 0"" text="".""/></Text></>"	"{""<Text><Latex expression=\""x \\lt  0\"" />{/*Didn't cross multiply, getting the sign wrong*/}</Text>"",""<Text><Latex expression=\""x \\gt  0\"" />{/*Correct response*/}</Text>"",""<Text><Latex expression=\""x \\lt  63\"" />{/*Multiplied 9 and 7 on both sides*/}</Text>"",""<Text><Latex expression=\""x \\gt  63\"" />{/*Multiplied 9 and 7 on both sides and got the sign wrong*/}</Text>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	ec34bae2-d8c7-440b-af31-02d28a3f50cc	True	Quadratic relationships (5.01) ask students to classify relations; LO: decide if a relation is linear, quadratic, or neither. This item checks the prerequisite linear skill of recognising direct proportionality (zero intercept) versus non-proportional linear forms.	"<> {/* proportionProblemsAU*/}<Text>A mobile phone company is offering a new plan that costs <Latex expression=""\$ 30"" /> on sign-up and a monthly cost of <Latex expression=""\$10"" />. Is the cost of the plan directly proportional to the number of months?</Text></>"	"{""<Text>Yes, the relationship is directly proportional.</Text>"",""<Text>No, the relationship is not directly proportional</Text>"",""<Text>There is not enough information to tell.</Text>""}"
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	282afbf4-7e2f-405e-9691-6c6bf454c504	True	Subtopic 5.01 Quadratic relationships: objective – determine whether a relationship is linear, quadratic, or neither. Recognising gradient m in y=mx+b checks prerequisite skill of interpreting linear equations, needed to contrast linear with quadratic forms.	"<>
+  <Text>
+    What is the gradient of the line represented by the equation{' '}
+    <Latex expression=""{y=-3x+5}"" /> ?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	3e402f8f-9bda-4ef8-9333-131a9320cb69	True	Quadratics topic: graphing parabolas and locating axis of symmetry (5.02 LO). Requires knowing equations of horizontal/vertical lines on Cartesian plane. Question checks that prerequisite coordinate-geometry skill before tackling quadratic graphs.	"<>{/* equationHorizVertLineAU */}<Text>Write the equation of a line that is perpendicular to the <Latex expression=""y"" />-axis and passes through <Latex expression=""\left( - 8 ,  - 8 \right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	67fd0437-2e45-4d4b-8ed3-35840ba2973d	True	Quadratics 5.01 needs students to decide if a relation is linear or quadratic. LO: “determine whether a relationship is linear, quadratic, or neither.” This item checks the prerequisite skill of recognising linear equations and interpreting slope sign.	"<>
+  <Text>
+    Which of these equations represents a line that has a downward gradient from
+    left to right?
+  </Text>
+</>"	"{""<>
+  <Latex expression=\"" y = -4x + 1 \"" /> {/*Correct answer */}
+</>"",""<>
+  <Latex expression=\""y = 2x - 3 \"" />{' '}
+  {/*Students might not recognise that positive coefficients create upward gradient */}
+</>"",""<>
+  <Latex expression=\""y = 4x + 1 \"" />{' '}
+  {/*Students might not understand the relationship between coefficient sign and gradient direction */}
+</>"",""<>
+  <Latex expression=\""y = x + 5 \"" />{' '}
+  {/* Students might select this as it's the simplest expression
+   */}
+</>""}"
+1240	23144	LanternOutcome-26908	AC9M8A02	Graph and solve linear equations	1	dd6e8de8-63f7-4e2a-a71c-ce7680a11ade	True	Quadratics – e.g., LO 5.10 “solve quadratic equations algebraically” – requires expanding binomials and rearranging equations. This item checks the prerequisite skill of cross-multiplying, expanding (x+5)(x+6), and solving a resulting linear equation.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x + 5}{x + 2} = \dfrac{x + 8}{x + 6}"" /></Text></>"	{}
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	9736a4fb-5db6-47e0-9d01-54dd031fb4ca	True	Quadratics 5.02 requires “identify the key features of a parabola: intercepts…”. Determining an x-intercept for a linear equation checks the prerequisite skill of calculating and interpreting intercepts on Cartesian graphs.	"<>
+  <Text>When using graphing software to investigate the equation <Latex expression=""3x + 2y = 12""/>, what is the <Latex expression=""x""/>-intercept of the graph? </Text>
+  <Text>Write your answer in the form <Latex expression=""(x,y)""/>.</Text>
+</>"	{}
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	3cebdeeb-a4a1-4cb5-b60a-5a544c47a480	True	Transforms of quadratics – LO: describe effects of vertical translations on quadratic graphs. Question tests prerequisite ability to recognise that adding a constant to y=mx translates a linear graph vertically, foundational for understanding similar translations of quadratic functions.	"<>
+  <Text>
+    If the equation of a line changes from <Latex expression=""{y = 7x}"" /> to{' '}
+    <Latex expression=""{y = 7x+4}"" />, what happens to the graph of the line?
+  </Text>
+</>"	"{""<>
+  <Text>
+    The gradient becomes steeper.
+    {/* Incorrect because the gradient remains the same. */}
+  </Text>
+</>"",""<>
+  <Text>The line shifts upward.</Text> {/* Correct answer */}
+</>"",""<>
+  <Text>
+    The line shifts downward.{' '}
+    {/*s Incorrect because subtracting a constant would shift the line downward.*/}{' '}
+  </Text>
+</>"",""<>
+  <Text>
+    The line becomes horizontal.{' '}
+    {/* Incorrect because the gradient is not zero.*/}
+  </Text>
+</>""}"
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	d19de4cd-cb84-4880-a26e-c45426785fe4	False	Identifying the region for a linear inequality is not a fundamental prerequisite for recognising, graphing, or analysing quadratic equations and their features.	"<>
+  <Text>
+    Using a graphing software, observe the graphs of{' '}
+    <Latex expression=""{y = -3x + 6}"" /> and <Latex expression=""y > -3x + 6"" />.
+  </Text>
+  <Text>
+    Which of the following best describes the area representing{' '}
+    <Latex expression=""y > -3x + 6"" />?
+  </Text>
+</>"	"{""<>
+  <Text>
+    Below the line <Latex expression=\""y = -3x + 6\"" />
+  </Text>{' '}
+  {/*Incorrect as this describes y < -3x + 6*/}
+</>"",""<>
+  <Text>
+    Above the line <Latex expression=\""y = -3x + 6\"" />
+  </Text>
+  {/*correct answer */}
+</>"",""<>
+  <Text>
+    On the line <Latex expression=\""y = -3x + 6\"" />
+  </Text>{' '}
+  {/* Incorrect because equalities are represented on the line.*/}
+</>"",""<>
+  <Text>
+    The same as the line <Latex expression=\""y = -3x + 6\"" />
+  </Text>{' '}
+  {/* Incorrect as this would imply no inequality.*/}
+</>""}"
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	35204cf1-858c-4ac5-b80d-5244486efc99	True	Quadratics (e.g., 5.10 Solve algebraically) require rearranging expressions when isolating variables and checking roots. Learning objective: “solve quadratic equations using algebraic methods.” Prerequisite skill assessed: solving single-variable linear equations with fractional coefficients.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{x}{6} = \dfrac{5}{3}"" /></Text></>"	{}
+1240	23144	LanternOutcome-26909	AC9M8A04	Parameters in linear relations	1	93c6cd1d-2f5d-481d-824c-645f8c3a36c9	True	Quadratics – to distinguish quadratic equations from linear non-examples (LO: classify relationships) students must already interpret the linear form y = mx + c. This item checks that prerequisite: recognising the common gradient (slope) in y = -2x + c.	"<>
+  <Text>
+    The graphs of <Latex expression=""{y=-2x+3}"" />,{' '}
+    <Latex expression=""{y=-2x}"" />
+    , and <Latex expression=""{y=-2x-1}"" /> are shown.{' '}
+  </Text>
+
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -5, max: 5 }}
+    yAxis={{ min: -5, max: 5 }}
+  >
+    <FunctionPlot f={(x) => -2 * x + 3} />
+    <FunctionPlot f={(x) => -2 * x} />
+    <FunctionPlot f={(x) => -2 * x - 1} />
+  </CartesianPlane>
+
+  <Text>
+    Which conclusion about lines of the form <Latex expression=""y=-2x+c"" /> is
+    true?
+  </Text>
+</>"	"{""<>
+  <Text>
+    The lines all have a gradient of <Latex expression=\""-2\"" />.{' '}
+    {/*Correct answer*/}
+  </Text>
+</>"",""<>
+  <Text>
+    The lines all have <Latex expression=\""y\"" />
+    -intercepts that differ by <Latex expression=\""2\"" /> units.{' '}
+    {/*Students might notice a pattern in y-intercepts but miscalculate the difference*/}
+  </Text>
+</>"",""<>
+  <Text>
+    The lines all have a gradient of <Latex expression=\""2\"" />.{' '}
+    {/*Students might confuse the negative gradient with a positive one*/}
+  </Text>
+</>"",""<>
+  <Text>
+    The lines all have the same <Latex expression=\""y\"" />
+    -intercept.
+  </Text>{' '}
+  {/* Students might misinterpret what the +c term means in the general form*/}
+</>""}"
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	ad861823-1ccb-4dc4-b2e2-98be770ad628	True	Quadratics (5.10 Solve algebraically) requires manipulating equations to isolate variables. Solving 5−k=−19 checks the prerequisite skill of rearranging and solving a basic one-step linear equation.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""5-k = -19"" />What value for <Latex expression=""k"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	89a75d9f-9022-43e3-aae5-b90fbc6af506	True	Quadratics unit needs algebraic manipulation (e.g., isolate x in ax²+bx+c=0). Solving a one-variable linear equation with fractions checks the prerequisite skill of rearranging equations, supporting LO “solve quadratic equations.”	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{7}{9} = \dfrac{8}{x}"" /></Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	971a475d-31dd-435b-8d48-5997a26206dd	True	Quadratics subtopic 5.10 Solve algebraically expects students to solve quadratic equations; isolating x in simple linear equations with fractions checks core algebraic manipulation needed to rearrange and solve quadratics.	"<>{/*solveRangeLinEqwithFractionsAU*/}<Text>Solve the equation: <Latex expression=""\dfrac{3 x}{2} + \dfrac{7 x}{5} = 5"" /></Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	3021659b-b4ca-409a-97ad-6154e7344bb1	True	Quadratics topic (subtopic 5.10 Solve algebraically) requires manipulating equations to isolate variables and solve quadratic equations; solving the two-step linear equation checks the prerequisite algebra skill of basic equation manipulation needed for those objectives.	"<>{/*solveTwoStepAU*/}<Text>Solve the equation <LatexTextAtom expression=""12 q + 8 = 26"" text="".""/></Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	19a928f7-1ff8-416b-8a7d-7ac00b04d73a	True	Quadratics – LO ‘solve quadratic equations using factorisation’. To apply the null-factor law, students must isolate x in simple linear equations; this item checks that foundational algebraic manipulation skill.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""28 - x = 21"" />What value for <Latex expression=""x"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	7b5eb826-3bc2-49a3-8ff5-91fc61fa748d	True	Quadratics – subtopic 5.10 ‘Solve algebraically’ requires manipulating equations to isolate x when solving quadratics. Solving 8x = 96 checks the prerequisite skill of basic one-step equation solving, foundational for later algebraic manipulations.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""8 x = 96"" />What value for <Latex expression=""x"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	4080d8a2-3598-4a4e-b2f6-aa8352fc6907	True	Topic Quadratics – LO: 'solve quadratic equations using algebraic methods'. Requires prerequisite skill of isolating a variable; this one-step linear equation checks that foundational algebra manipulation.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""12 + m = 25"" />What value for <Latex expression=""m"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	99b67ff2-de39-4d30-9dad-075fa4b8f768	True	Quadratics – Subtopics 5.10/5.11 require students to ‘apply algebraic manipulation to solve quadratic equations’. Being able to isolate a variable in m/12=4 checks the prerequisite skill of inverse operations for solving equations.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""\dfrac{m}{12} = 4"" />What value for <Latex expression=""m"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26887	AC9M7A03	One and two step linear equations	2	2f8d554a-6359-4882-9f89-445b53f45282	True	Quadratics topic (e.g., 5.10 Solve algebraically) expects students to rearrange terms when solving quadratic equations; solving the one-step linear equation s−7=14 tests the prerequisite variable-isolation skill fundamental to that algebraic manipulation.	"<>{/*solveOneStepAU*/}<Text><Latex displayMode expression=""s - 7 = 14"" />What value for <Latex expression=""s"" /> will make the equation true?</Text></>"	{}
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	cee3c9ec-f9dc-41a2-838e-ee6342188f53	False	Item directly tests the upcoming objective of distinguishing linear vs quadratic graphs, rather than a prerequisite skill.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={-2} y={6} />
+    <Point x={0} y={6} />
+    <Point x={2} y={6} />
+    <Point x={4} y={6} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	88bd6f04-0dc7-4818-a295-f9b79acdccad	False	Question directly targets upcoming objective of distinguishing linear vs quadratic graphs, not a prerequisite skill.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={-4} y={8} />
+    <Point x={-1} y={9} />
+    <Point x={0} y={6} />
+    <Point x={2} y={5} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	153fa72a-9c70-447e-80a5-6248cc24c1bb	False	Multiplying dimensions in a volume formula checks basic substitution and multiplication, but does not assess necessary skills (exponents, recognising x² terms) essential for upcoming quadratic objectives.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a rectangular prism is given by the
+    formula: <Latex displayMode expression=""V = l \times w \times h"" />
+  </Text>
+  <Text>
+    {' '}
+    Let <LatexTextAtom expression=""l = 3 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""w = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 2 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 24 \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""l"" /> is tripled (making{' '}
+    <Latex expression=""l = 9 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""w"" /> and <Latex expression=""h"" /> stay the same, what is
+    the new volume?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	95a72b88-f537-49d3-a3bc-1d01b6433f9a	False	Directly tests recognising linear vs non-linear, an upcoming LO (5.01), not a prerequisite skill alone.	"<>
+  {/*investigateInterpretAnalyseGraphsAU*/}
+  <CartesianPlane
+    width={260}
+    height={260}
+    xAxis={{ min: -10, max: 10 }}
+    yAxis={{ min: -10, max: 10 }}
+  >
+    <Point x={3} y={3} />
+    <Point x={5} y={5} />
+    <Point x={7} y={7} />
+    <Point x={9} y={9} />
+  </CartesianPlane>
+  <Text>Do the points on the plane form a linear relationship?</Text>
+</>"	{<Text>Yes</Text>,<Text>No</Text>}
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	e2aacf28-9e1b-421a-9b45-9b24ff43289f	True	Quadratics 5.01 needs students to classify graphs as linear or quadratic; 5.02 analyses graph features. Interpreting a straight-line graph and extracting its slope (rate per minute) checks the prerequisite graph-reading skill essential for those objectives.	"<>{/*investigateInterpretAnalyseGraphsAU*/}<Text>Let the volume of water in a tank be <Latex expression=""V"" /> litres and the time taken be <Latex expression=""t"" /> minutes while the tank is being filled up. The relationship between the volume and time in shown on the graph.</Text><CartesianPlane width={260} height={260} xAxis={{ min: 0, max: 10, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""improperFraction"", label: ""t"", }} yAxis={{ min: 0, max: 10, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""V"", }} ><FunctionPlot f={x => 2*x} /></CartesianPlane><Text>How much water enters the tank each minute?</Text></>"	{}
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	bdd4551c-d464-4995-a88e-1d9138894382	True	Quadratics topic (5.03) asks students to analyse effects of changing coefficients; this needs skill at substituting values in multi-variable formulas and seeing resulting change. The trapezium problem checks exactly that prerequisite manipulation and evaluation ability.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a trapezium is given by:
+    <Latex displayMode expression="" A =\dfrac{1}{2} \times (a + b) \times h"" />
+    where <Latex expression=""a"" /> and <Latex expression=""b"" /> are the lengths
+    of the parallel sides, and <Latex expression=""h"" /> is the vertical height.
+    Suppose <LatexTextAtom expression=""a = 6 \operatorname{cm}"" text="","" />{' '}
+    <LatexTextAtom expression=""b = 4 \operatorname{cm}"" text="","" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 25 \operatorname{cm}^2"" text=""."" />
+  </Text>
+  <Text>
+    {' '}
+    If <Latex expression=""b"" /> is increased by <Latex expression=""2"" /> (making{' '}
+    <Latex expression=""b = 6 \operatorname{cm}"" />) while{' '}
+    <Latex expression=""a"" /> and <Latex expression=""h"" /> remain the same, what
+    is the new area?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	87b189cd-b8be-4d28-bc2a-05ac5efbe59b	True	Subtopics 5.01/5.02 require recognising and graphing expressions containing a squared term (e.g., ax^2). Computing V=πr^2h tests the prerequisite skill of substituting numbers and evaluating a squared variable, foundational before identifying and manipulating quadratic equations.	"<>
+  <Text>
+    The volume, <Latex expression=""V"" />, of a cylinder is given by:
+    <Latex displayMode expression=""V = \pi r^2 h"" />
+  </Text>
+  <Text>
+    Let <Latex expression=""r = 3 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""V = 45 \pi \operatorname{cm}^3"" text=""."" />
+  </Text>
+  <Text>
+    If <Latex expression=""r"" /> is doubled to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> and <Latex expression=""h"" /> is
+    reduced to <LatexTextAtom expression=""4 \operatorname{cm}"" text="","" /> what
+    is the new volume rounded to two decimal places?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26888	AC9M7A04	Interpret graphs	2	c64723ed-4a8d-4273-8712-19f8e1c9a386	True	Quadratics require identifying parabolas from graphs (LO: recognise quadratic graphs, key features). This item checks the prerequisite skill of interpreting a simple graph to describe the relationship between variables, foundational for analysing more complex quadratic graphs.	"<>{/*investigateInterpretAnalyseGraphsAU*/}<Text>The graph shows the height <Latex expression=""h""/> in metres of a dead tree over <Latex expression=""t""/> years.</Text><CartesianPlane width={260} height={260} xAxis={{ min: 0, max: 15, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""improperFraction"", label: ""t"", }} yAxis={{ min: -3, max: 12, scale: 1, interval: 1, intervalSubdivisions: 1, unit: """", numberFormat: ""decimal"", label: ""h"", }} ><FunctionPlot f={x => 7} /></CartesianPlane><Text>Which option accurately describes the situation?</Text></>"	"{""<Text> The tree's height changes by <Latex expression=\""7\\operatorname{m}\""/> each year.</Text>"",""<Text>The tree's height changes from <Latex expression=\""1\\operatorname{m}\""/> to <Latex expression=\""14\\operatorname{m}\""/></Text>"",""<Text> The height does not change over time.</Text>""}"
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	b96c5619-cd64-486a-899a-6289b69bbab9	True	Quadratic graphs (5.02) require evaluating y = ax²+bx+c for chosen x when building tables; this item checks the prerequisite skill of substituting numbers into a multi-variable formula and computing the resulting value.	"<>
+  <Text>
+    The perimeter, <Latex expression=""P"" />, of a rectangle is given by the
+    formula:
+    <Latex displayMode expression=""P = 2(L + W)"" />
+  </Text>
+  <Text>
+    Initially, let <Latex expression=""L = 5 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""W = 3 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression="" P = 16 \operatorname{cm}"" text=""."" />
+  </Text>
+
+  <Text>
+    If <Latex expression=""L"" /> increases to{' '}
+    <Latex expression=""6 \operatorname{cm}"" /> while <Latex expression=""W"" />{' '}
+    remains at <LatexTextAtom expression=""3 \operatorname{cm}"" text="","" /> what
+    is the new perimeter?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	57e37103-b8f1-4ea7-872c-260de6fccb0b	True	Quadratics topic (e.g., identifying standard form or rearranging to turning-point form) requires manipulating algebraic expressions; simplifying like-terms such as 3c+4c+7c checks that prerequisite skill.	"<> {/* rewriteExpressionsAU */}<Text>Fully simplify the expression: <Latex expression=""3 c +  4 c +  7 c"" /></Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	5e8957dc-549b-4a2f-8b32-d7ce87fa5c46	True	Quadratics work (e.g., writing ax²+bx+c in standard form, LO 5.08) requires reliable expansion using distributive property. Item checks prerequisite skill: expand and simplify expressions, a foundation before tackling quadratic expansions like (x+3)(x−2).	"<> {/* distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""4 a \left( 4 b +  6 c\right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	86d190ea-75ba-489b-9b01-3211306075b1	True	Quadratics – to write y = (x+2)(x−3) in standard form (LO: recognise/graph quadratics in standard form) students must expand and simplify. Item checks prerequisite distributive-property expansion and combining like terms.	"<> {/* bracketsSimplifyAU*/}<Text>Expand and simplify the expression <Latex expression=""34 +  9 \left( 4 x - 5\right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	45cc67a6-a11e-479c-976f-fe36ea5c375d	True	Quadratics unit (e.g. 5.07 Factorised form: “write quadratic equations in factorised form”) requires expanding binomial products. Item checks prerequisite distributive-property expansion of 6m(2n+3), ensuring students can manipulate expressions before tackling quadratic expansions.	"<> {/*distributiveExpansionAU */}<Text>Expand and simplify the expression <Latex expression=""6 m \left( 2 n + 3\right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	09ff77cc-d84d-4193-8b1e-6958afbfbdf0	True	Quadratics work (e.g. standard or factorised form) needs combining like terms when rewriting ax^2+bx+c. Item checks prerequisite algebra skill: simplify expressions using commutative property to combine coefficients, ensuring readiness for LO ‘understand the standard form of a quadratic equation’.	"<> {/*rewriteExpressionsAU */}<Text>Simplify the expression: <Latex expression=""9 x y +  12 y x"" /></Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	4590a7c5-98c4-4a0c-9bd9-23be61283e55	True	Quadratics topics require rewriting expressions into standard form (LO: recognise/graph quadratics). This demands algebraic expansion; the question checks the prerequisite skill of using the distributive property to expand brackets, fundamental before expanding quadratic expressions like (x−3)(x+4).	"<> {/* distributiveExpansionAU*/}<Text>Expand and simplify the expression <Latex expression=""  2 \left( 5 x - 3\right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	9db47148-4e9e-47b1-b5ea-b3283e1d9a55	True	Quadratics – subtopic 5.07 Factorised form requires writing quadratics in factorised form and solving via factorisation. Extracting a common factor, as in 14y+4w, checks the prerequisite skill of GCF factorisation of simpler expressions.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""14 y +  4 w"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	1ea35e8e-46e2-48a4-bb9a-3ee8ed3db2c3	True	Quadratics topic (e.g. 5.11 Solve by factorisation) expects students to factorise and simplify quadratic expressions; combining like terms in 8x+6y-2y-4x tests the prerequisite algebraic simplification skill needed.	"<> {/*rewriteExpressionsAU  */}<Text>Simplify the expression: <Latex expression=""8 x +  6 y -  2 y -  4 x"" /></Text></>"	{}
+1240	23144	LanternOutcome-26890	AC9M7A06	Identify effects of variables in a formula	2	f993ddbe-c720-4b1d-9f6b-78322f6690e2	True	Quadratics—Graphs & features (5.02) learning objective “graph quadratic relationships using a table of values” needs students to substitute numbers into y = ax²+bx+c. Question tests prerequisite skill: substituting given values into a multi-variable formula and calculating the result.	"<>
+  <Text>
+    The area, <Latex expression=""A"" />, of a triangle is given by the formula:{' '}
+  </Text>
+  <Latex displayMode expression=""A = \dfrac{1}{2} \times b \times h"" />
+  <Text>
+    First, let <Latex expression=""b = 8 \operatorname{cm}"" /> and{' '}
+    <LatexTextAtom expression=""h = 5 \operatorname{cm}"" text="","" /> so{' '}
+    <LatexTextAtom expression=""A = 20 \operatorname{cm}^2"" text=""."" />{' '}
+  </Text>
+  <Text>
+    If <Latex expression=""b"" /> is doubled from{' '}
+    <Latex expression=""8 \operatorname{cm}"" /> to{' '}
+    <Latex expression=""16 \operatorname{cm}"" /> while <Latex expression=""h"" />{' '}
+    remains <LatexTextAtom expression=""5 \operatorname{cm}"" text="","" /> what is
+    the new area?
+  </Text>
+</>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	fbe6bd4a-eb0e-4dd6-b397-105eb83f7dc2	True	Quadratics subtopics (e.g., 5.07 Factorised form, 5.10 Solve algebraically) require expanding and simplifying products when factorising or solving. This item checks the prerequisite skill of multiplying coefficients/variables with negatives, essential for those objectives.	"<> {/*simplifyAlgebraicExpressionsAU */}<Text>Fully simplify the expression <Latex expression=""10 \times \left( - r \right) \times s \times \left( - 5 \right)"" />.</Text></>"	{}
+1240	23144	LanternOutcome-26907	AC9M8A01	Manipulate algebraic expressions	2	19352a59-3e10-49d6-a911-2005f98aa803	True	Quadratics topic; LO: “solve quadratic equations using factorisation.”  Factoring quadratics always starts by removing any common factor; this item checks prerequisite skill of extracting the highest common factor from a multi-term algebraic expression.	"<> {/* factoriseHCFAU */}<Text>Fully factorise <Latex expression=""-  8 w  -  18 y -  10 z"" />.</Text></>"	{}

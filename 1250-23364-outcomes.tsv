@@ -1,0 +1,4 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23364	LanternOutcome-26932	AC9M9M02	Scientific notation	1	True	Fluency with scientific notation links powers of ten to orders of magnitude, enabling conversion between exponential and logarithmic forms, fundamental before studying logarithm properties and applications.
+1250	23364	LanternOutcome-26925	AC9M9N01	Rational and irrational numbers	2	False	Knowing rational vs. irrational is useful background but not essential for manipulating logarithms, proving their laws, or solving logarithmic equations.
+1250	23364	LanternOutcome-26926	AC9M9A01	Algebra with exponents	2	True	Mastery of exponent laws is essential for defining logs, converting forms, and proving log laws; without it, objectives on logarithms cannot be met.

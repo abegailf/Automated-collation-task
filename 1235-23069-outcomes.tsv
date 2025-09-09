@@ -1,0 +1,7 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1235	23069	LanternOutcome-26877	AC9M7N01	Squares and square roots	1	True	Squaring sides and extracting square roots are core steps in applying Pythagoras’ theorem; mastery of perfect squares/roots directly underpins all listed objectives.
+1235	23069	LanternOutcome-26895	AC9M7M05	Angle sums of triangles and quadrilaterals	1	False	Knowing angle sums isn’t required for identifying right angle or using side-length formula; Pythagoras relies on right-angle recognition, squares, roots, not interior-angle calculations.
+1235	23069	LanternOutcome-26885	AC9M7A01	Use variables to represent formulas	2	True	Need to substitute side lengths into a²+b²=c² to solve for unknown sides.
+1235	23069	LanternOutcome-26857	AC9M6N02	Prime, composite and square numbers	2	False	Prime/composite aspects irrelevant; recognising square numbers alone suffices and is already immediate, so this broader outcome not essential for readiness.
+1235	23069	LanternOutcome-26870	AC9M6M04	Angles on lines, at a point, vertically opposite	2	False	Angle-relationship facts are not required to compute side lengths with Pythagoras; knowing right angle definition suffices, so this outcome is not a foundational prerequisite.
+1235	23069	LanternOutcome-26822	AC9M4A02	Multiplication facts up to 10 x 10	2	True	Quick squaring of small side lengths (e.g. 3², 8²) relies on instant 1-digit multiplication; essential for manual Pythagoras calculations.

@@ -1,0 +1,424 @@
+textbook_id	topic_id	prereq_outcome_id	outcome_code	outcome_title	distance	question_id	readiness	explanation	text	options
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	7aa70c96-be71-4271-af2e-8395ef01f7e6	True	Subtopic 12.01 (intersections/unions); LO: apply intersections and unions when solving probability problems. Item checks prerequisite skill: counting favourable outcomes and computing P(A∩B)=favourable/total, foundational before Venn‐diagram and conditional probability work.	"<>{/* probabilityCompoundAndAU */}<Text>A number is selected at random from the following list of numbers:</Text><Text><Latex displayMode expression=""9,\enspace 3,\enspace 9,\enspace 6,\enspace 5,\enspace 3,\enspace 5,\enspace 6,\enspace 5,\enspace 8,\enspace 2,\enspace 7"" /></Text><Text>What is the probability the selected number is odd and less than <Latex expression=""7"" />? Give your answer as a fraction.</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	68f802ae-168b-4146-894f-70d149bab2bc	True	Subtopic 12.01 Review Venn Diagrams LO: “use the probability formula to calculate the likelihood of events.” The item checks the prerequisite skill of computing a simple single-event probability on a uniform six-sided die, essential before unions, intersections, or conditional work.	"<>
+  {/* probabilityAtLeastAU */}
+  <Text>
+    {' '}
+    A six-sided die is rolled. Find the probability of rolling a value of at
+    least <Latex expression=""4"" />.
+  </Text>
+</>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	f3a8a6ff-f8c3-4f28-860f-b3dd2004cbef	False	Computing an intersection probability from a two-way table is exactly covered in subtopic 12.01; it tests the target learning objective itself rather than prerequisite knowledge, so it is not suitable as a readiness item.	"<>{/* probabilityCompoundAndAU */}<Text>At a local university, <Latex expression=""488"" /> students were asked what their favourite subject at high school was and what they have decided to major in at university.  The results are in the table below. </Text><TabularData columnTitles={['Favoured Mathematics', 'Favoured Science', 'Favoured Music']} columnTitlesAs=""text"" rowTitles={['Mathematics major', 'Science major', 'Music major']} rowTitlesAs=""text"" rowData={[['70', '63', '14'], ['63', '66', '62'], ['23', '61', '66']]} rowDataAs=""latex"" /><Text>One student is chosen at random. What is the probability that the student's major is Mathematics and their favourite subject was Music?</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	669a2b49-7e09-403c-b753-12dd421644b6	True	Subtopic 12.01 Review Venn diagrams & two-way tables; LO: “use the probability formula to calculate the likelihood of events.” Question tests prerequisite skill: extracting counts from a frequency table and computing relative-frequency probability, needed before tackling two-way tables, unions, and intersections.	"<>{/* probabilityCompoundAndAU */}<Text>The following frequency table shows the number of people that came to donate blood and their respective weights.</Text><TabularData columnTitles={['Weight in kg', 'Frequency']} columnTitlesAs=""text"" rowData={[['40 - 44', '4'], ['45 - 49', '1'], ['50 - 54', '1'], ['55 - 59', '3'], ['60 - 64', '10'], ['65 - 69', '8'], ['70 - 74', '2']]} rowDataAs=""latex"" /><Text>What is the probability that someone weighed between <Latex expression=""60"" /> and <Latex expression=""69"" /> kg inclusive?</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	40b529ae-62c4-44af-a6ab-a539b04c8399	False	Question directly applies intersection (‘and’) probability, an explicit learning objective of 12.01, rather than a prerequisite skill that precedes it.	"<>{/* probabilityCompoundAndVIC */}<Text>A number is selected at random from the following list of numbers:</Text><Text><Latex displayMode expression=""9,\enspace 3,\enspace 9,\enspace 6,\enspace 5,\enspace 3,\enspace 5,\enspace 6,\enspace 5,\enspace 8,\enspace 2,\enspace 7"" /></Text><Text>What is the probability the selected number is odd and less than <Latex expression=""7"" />? Give your answer as a fraction.</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	7d79c408-cf03-4f5a-b248-5b9647040132	False	It requires computing an “and” probability, which is exactly the forthcoming learning objective, not a prerequisite skill that underpins it.	"<>{/* probabilityCompoundAndAU */}<Text>What is the probability that a card randomly selected from the set below is a spade with a number printed on it?</Text><Image path=""/diagnostic-questions/7.SP.C.8.1.svg?versionId=dqQAiUe4tMGe4oloUIZFt31q1nCs53x9"" width={260} height={360} accessibilityDescription="" A set of playing cards, the first three on top from the left is a 6 of red diamonds, a 9 of black spades and a 5 of black spades. The second row from the left is an 8 of black spades, a 7 of red hearts and a 4 of black spades. The last row from the left is a 9 of red hearts, a 6 of black spades and the last card is a Jack of black spades."" /></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	705138f1-795b-4195-8447-b17f29723dbd	False	Item directly requires using union–intersection counts, which is the same skill taught in LO “apply the concepts of intersections and unions,” so it tests the target content, not prior readiness.	"<>{/* probabilityCompoundOrAU */}<Text>In a class <Latex expression=""5"" /> people play both football and tennis, <Latex expression=""13"" /> people in total play tennis, and <Latex expression=""11"" /> in total play football.</Text><Text>How many people play football or tennis but not both?</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	dd7eb6da-37d9-452c-b97a-cb80850e329c	False	Calculating P(tail ∩ B) is itself part of the upcoming objectives on intersections/independent events, rather than a prerequisite skill; it assesses the target content, not foundational knowledge needed beforehand.	"<>{/* probabilityCompoundAndAU */}<Text>A fair coin is tossed and then the following spinner is spun:</Text><Image path=""/owl-dq-images/probabilistic-language-and-or/probabilisticLanguageAndOr-1.svg?versionId=3IUR6R6N4f9yE.Geqv1Oigf5ptfGsoXp"" width={260} height={260} accessibilityDescription="" A spinner divided into 6 equal sectors. One sector has an R on it, one sector has a G on it, two sectors have a B on them, and two sectors have a Y on them. Next to the spinner is a coin. ""/><Text>Find the probability of getting a tail and a B. Write your answer as a fraction.</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	624019db-b356-4902-bd64-3817935855df	False	Question directly assesses constructing/interpreting Venn diagrams and using inclusion–exclusion, which are explicit learning objectives of upcoming subtopic, not a prerequisite skill.	"<>{/* relativeFrequencyAndAU */}<Text>A student is making a Venn diagram from the information gathered from <Latex expression=""27"" /> students:</Text>
+
+<Text><Latex expression=""18"" /> people play cricket, <Latex expression=""15"" /> play softball.</Text><Image path=""/owl-dq-images/2f559228-3bc2-4b97-a191-4a5528afa19c.svg?versionId=iVKqI5F5sdbc8qf8nrAh1f5mI8uMe2tT"" width={260} height={200} accessibilityDescription=""A Venn Diagram representing the relationship between the number of Cricket players and Softball players. A portion of the circle labelled Cricket overlaps with a portion of the circle labelled Softball."" /><Text>How many people play both softball and cricket?</Text></>"	{}
+1250	23370	LanternOutcome-26943	AC9M9P02	And/Or probability events\	1	dac88f12-7831-482a-b8ea-f88aa4dd407d	False	Question directly tests identifying empty intersections, which is itself a sub-topic learning objective, not a prerequisite skill.	"<>{/* probabilityAtLeastAU */}<Text>A constellation is randomly selected from the four shown below.</Text> <Image path=""/owl-dq-images/fa994cf3-c5aa-4273-a416-40497fc0c4f8.svg?versionId=Nj6QyU4L9fx9qDZVHJ_k1wUBSyJxrIGE"" width={260} height={260}  accessibilityDescription=""A constellation of stars namely from top left to bottom right: Phoenix, with 8 stars; Crux, with 5 stars; Triangulum Australe, with 4 stars; and Volans, with 7 stars."" /><Text>Select the two events that have no constellations in common.</Text></>"	"{""<Text>The constellation has at least <Latex expression=\""7\"" /> stars.</Text>"",""<Text>The constellation has at least <Latex expression=\""5\"" /> stars.</Text>"",""<Text>The name of the constellation begins with a C.</Text>"",""<Text>The name of the constellation begins with a consonant.</Text>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	04b0d385-b5b7-4ec7-8a40-414d8ac27c78	True	Subtopic 12.01 (Venn diagrams & two-way tables) needs learners to interpret two-way tables and compute conditional probabilities; this item checks the prerequisite skill of reading a two-way table and finding a category fraction.	"<>
+  <Text>
+    {' '}
+    A survey on smoking was conducted and the results are given in the table
+    below:{' '}
+  </Text>{' '}
+  <TabularData
+    rowTitles={['Men', 'Women']}
+    rowTitlesAs=""text""
+    columnTitles={['Smokers', 'Non-smokers']}
+    columnTitlesAs=""text""
+    rowData={[
+      ['35', '79'],
+      ['56', '139'],
+    ]}
+    rowDataAs=""latex""
+  />
+  <Text>What fraction of women are non-smokers?</Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""\\dfrac{56}{195}\"" />
+  </Text>
+  {/*Used the number of women smokers instead of women non-smokers*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{56}{139}\"" />
+  </Text>
+  {/*Divided the number women smokers and non-smokers*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{139}{218}\"" />
+  </Text>
+  {/*Used the total number of non-smokers instead of total number of women for the denominator*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{139}{195}\"" />
+  </Text>
+  {/*Correct answer*/}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	01dc8820-84e2-4793-a268-5e4329d1a2cf	False	Question directly assesses constructing/interpreting two-way tables, which is an explicit goal of subtopic 12.01, not a prerequisite skill.	"<>
+  <Text>
+    {' '}
+    <Latex expression=""50"" /> students were asked whether or not they are
+    allergic to nuts and dairy.{' '}
+  </Text>{' '}
+  <Text>
+    <Latex expression=""6"" /> of the students said they have an allergy to nuts
+    only, <Latex expression=""11"" /> said they have an allergy to dairy only,{' '}
+    <Latex expression=""6"" /> said they are allergic to both, and{' '}
+    <Latex expression=""27"" /> said they are not allergic to either.
+  </Text>
+  <Text>Which two-way table represents the results of the survey?</Text>
+</>"	"{""<>
+  <TabularData
+    rowTitles={['Allergic to dairy', 'Not allergic to dairy']}
+    rowTitlesAs=\""text\""
+    columnTitles={['Allergic to nuts', 'Not allergic to nuts']}
+    columnTitlesAs=\""text\""
+    rowData={[
+      [' 6', ' 6'],
+      [' 27', ' 11'],
+    ]}
+    rowDataAs=\""latex\""
+  />
+  {/*Only correct about the number of allergic to both.*/}
+</>"",""<>
+  <TabularData
+    rowTitles={['Allergic to Dairy', 'Not Allergic to Dairy']}
+    rowTitlesAs=\""text\""
+    columnTitles={['Allergic to Nuts', 'Not Allergic to Nuts']}
+    columnTitlesAs=\""text\""
+    rowData={[
+      [' 6', ' 11'],
+      [' 6', ' 27'],
+    ]}
+    rowDataAs=\""latex\""
+  />
+  {/*Correct answer*/}
+</>"",""<>
+  <TabularData
+    rowTitles={['Allergic to Dairy', 'Not Allergic to Dairy']}
+    rowTitlesAs=\""text\""
+    columnTitles={['Allergic to Nuts', 'Not Allergic to Nuts']}
+    columnTitlesAs=\""text\""
+    rowData={[
+      [' 27', ' 11'],
+      [' 6', ' 6'],
+    ]}
+    rowDataAs=\""latex\""
+  />
+  {/*Confused about the number of allergic to neither and the number of allergic to both.*/}
+</>"",""<>
+  <TabularData
+    rowTitles={['Allergic to Dairy', 'Not Allergic to Dairy']}
+    rowTitlesAs=\""text\""
+    columnTitles={['Allergic to Nuts', 'Not Allergic to Nuts']}
+    columnTitlesAs=\""text\""
+    rowData={[
+      [' 6', ' 27'],
+      [' 6', ' 11'],
+    ]}
+    rowDataAs=\""latex\""
+  />
+  {/*Confused about the number of allergic to neither and the number of allergic to dairy only*/}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	461961fd-5fa2-4d13-bf18-4e9f102589c6	True	Subtopic 12.01 needs students to interpret two-way tables to later compute probabilities. LO: “interpret and construct Venn diagrams and two-way tables.” Question checks prerequisite skill of reading a two-way table and judging association between categories.	"<>
+  <Text>Based on the data in the table:</Text>
+
+  <TabularData
+    columnTitles={['Left-handed', 'Right-handed', 'Total']}
+    columnTitlesAs=""text""
+    rowTitles={['Male', 'Female', 'Total']}
+    rowTitlesAs=""text""
+    rowData={[
+      ['12', '28', '40'],
+      ['8', '52', '60'],
+      ['20', '80', '100'],
+    ]}
+    rowDataAs=""latex""
+  />
+
+  <Text>
+    Which statement best describes the relationship between gender and
+    handedness?
+  </Text>
+</>"	"{""<>
+  <Text>
+    There is no association because the numbers of left-handed males and females
+    are close.
+  </Text>{' '}
+  {/*Focused on raw numbers instead of proportions.*/}{' '}
+</>"",""<>
+  <Text>
+    There is an association because males are more likely to be left-handed than
+    females.
+  </Text>{' '}
+  {/*Correct answer*/}{' '}
+</>"",""<>
+  <Text>
+    There is no association because left-handed students are a minority in both
+    genders.
+  </Text>{' '}
+  {/*Misinterpreted minority status as lack of association.*/}{' '}
+</>"",""<>
+  <Text>
+    There is an association because more females are right-handed than males.{' '}
+  </Text>{' '}
+  {/*Focused on raw numbers without considering proportions. */}{' '}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	7ab66a86-e198-49fd-8fa6-1d86436caa62	True	Subtopic 12.01: Venn diagrams & two-way tables; LO: interpret and construct two-way tables. Item checks prerequisite skill of locating a category count in a two-way table, essential before converting tables to Venn diagrams or applying probability formulas.	"<>
+  <Text>
+    A survey was conducted among <Latex expression=""100"" /> students about their
+    preferred mode of transport to school. The data is summarised in the
+    following two-way table:
+  </Text>
+
+  <TabularData
+    columnTitles={['Bus', 'Car', 'Bike', 'Total']}
+    columnTitlesAs=""text""
+    rowTitles={['Boys', 'Girls', 'Total']}
+    rowTitlesAs=""text""
+    rowData={[
+      ['20', '10', '10', '40'],
+      ['30', '15', '15', '60'],
+      ['50', '25', '25', '100'],
+    ]}
+    rowDataAs=""latex""
+  />
+
+  <Text>How many girls prefer to come to school by car? </Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""10\"" />
+  </Text>{' '}
+  {/*Confused with the number of boys who prefer Car. */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""15\"" />
+  </Text>{' '}
+  {/* Correct answer */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""25\"" />
+  </Text>{' '}
+  {/*Misread total number of students who prefer Car.*/}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""30\"" />
+  </Text>{' '}
+  {/*Confused with the number of girls who prefer Bus.*/}{' '}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	4f822317-9dbc-4884-bbea-b707382428ee	True	Subtopic 12.01 (Review Venn diagrams & two-way tables) needs students to interpret two-way tables and compute conditional probabilities. Item checks prerequisite skill: extracting row/column counts and finding conditional percentage, supporting LO ‘interpret and construct two-way tables’.	"<>
+  <Text>
+    A survey was conducted among <Latex expression=""100"" /> students about their
+    preferred mode of transport to school. The data is summarised in the
+    following two-way table:
+  </Text>
+
+  <TabularData
+    columnTitles={['Bus', 'Car', 'Bike', 'Total']}
+    columnTitlesAs=""text""
+    rowTitles={['Boys', 'Girls', 'Total']}
+    rowTitlesAs=""text""
+    rowData={[
+      ['20', '10', '10', '40'],
+      ['30', '15', '15', '60'],
+      ['50', '25', '25', '100'],
+    ]}
+    rowDataAs=""latex""
+  />
+
+  <Text>What percentage of students who ride the bus are girls? </Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""30\\%\"" />
+  </Text>{' '}
+  {/* Calculated 30/100 instead of 30/50. */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""60\\%\"" />
+  </Text>{' '}
+  {/*Correct answer */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""50\\%\"" />
+  </Text>{' '}
+  {/* Misinterpreted as half of total students. */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""40\\%\"" />
+  </Text>{' '}
+  {/*Percentage of boys who ride the bus.*/}{' '}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	455dcf1e-78df-45f0-ae53-e5895863e6ca	False	Computing a marginal probability from a two-way table matches LO ‘interpret … two-way tables’ in 12.01; it tests the new content, not prerequisite knowledge, so not suitable as a readiness check.	"<>
+  <Text>
+    {' '}
+    Students in Irene's class were asked if they owned a dog and asked if they
+    owned a snake. The following two-way table shows that information:{' '}
+  </Text>{' '}
+  <TabularData
+    rowTitles={['Owns a snake', ""Doesn't own a snake""]}
+    rowTitlesAs=""text""
+    columnTitles={['Owns a dog', ""Doesn't own a dog""]}
+    columnTitlesAs=""text""
+    rowData={[
+      [' 2', ' 3'],
+      [' 13', ' 11'],
+    ]}
+    rowDataAs=""latex""
+  />{' '}
+  <Text>
+    {' '}
+    Calculate the probability that a randomly selected student owns a dog.{' '}
+  </Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""\\dfrac{2}{3}\"" />
+  </Text>
+  {/*Misunderstood and used the values on the 'owns a snake' row*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{15}{29}\"" />
+  </Text>
+  {/*Correct answer*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{2}{13}\"" />
+  </Text>
+  {/*Misunderstood and used the values on the 'owns a dog' column*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{13}{11}\"" />
+  </Text>
+  {/*Misunderstood and used the values on the 'doesn't own a snake' row*/}
+</>"",""<>
+  <Text>
+    <Latex expression=\""\\dfrac{2}{15}\"" />
+  </Text>
+  {/*Used the number of students who own both a snake and a dog and the total number of students who own a dog.*/}
+</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	38932195-d1c0-4a68-80e7-f0d10422110e	True	Subtopic 12.01 (review of two-way tables); LO: interpret tables and calculate event probabilities. Question tests prerequisite skill of reading a two-way table and computing basic conditional probability, needed before tackling unions, intersections, and later conditional probability topics.	"<>
+  <Text>Consider the following table:</Text>
+
+  <TabularData
+    columnTitles={['Left-handed', 'Right-handed', 'Total']}
+    columnTitlesAs=""text""
+    rowTitles={['Male', 'Female', 'Total']}
+    rowTitlesAs=""text""
+    rowData={[
+      ['12', '28', '40'],
+      ['8', '52', '60'],
+      ['20', '80', '100'],
+    ]}
+    rowDataAs=""latex""
+  />
+
+  <Text>
+    What is the probability that a randomly selected left-handed student is
+    male?
+  </Text>
+</>"	"{""<>
+  <Text>
+    <Latex expression=\""12\\%\"" />
+  </Text>{' '}
+  {/*Divided 12 by total students (12/100). */}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""40\\%\"" />
+  </Text>{' '}
+  {/*Used total males over total students (40/100).*/}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""60\\%\"" />
+  </Text>{' '}
+  {/*Correct answer*/}{' '}
+</>"",""<>
+  <Text>
+    <Latex expression=\""80\\%\"" />
+  </Text>{' '}
+  {/*Misunderstood and took 80/100.*/}{' '}
+</>""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	ccb436f8-c1e4-4af5-8733-35e00947c152	True	Probability subtopic 12.01 needs students to apply unions and recognise event notation; correctly choosing “at least 5” shows prerequisite skill of interpreting verbal event descriptions and inclusive ‘or’, foundational before using Venn or tables.	"<>{/*probabilisticLanguageAndOrAU */}<Text>Lara is playing a game where she wins if she rolls a <Latex expression=""5"" /> or a <Latex expression=""6"" /> on a six-sided die.</Text><Text>Select the description of what she needs to roll to win.</Text></>"	"{""<><Text>Lara needs to roll only a <Latex expression=\""5\"" />.</Text>{/* Left out the other possibility */}</>"",""<><Text>Lara needs to roll at least a <Latex expression=\""5\"" />.</Text>{/* Correct response */}</>"",""<><Text>Lara needs to roll at least a <Latex expression=\""6\"" />.</Text>{/* The starting number is too high */}</>"",""<><Text>Lara needs to roll a <Latex expression=\""5\"" /> and a <Latex expression=\""6\"" />.</Text>{/* Included both events which is not possible */}</>""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	15bd17ac-c479-464d-b2ce-b918bf1f6363	True	Topic: probability Venn diagrams/two-way tables. LO: “interpret and construct Venn diagrams and two-way tables”. Question checks prerequisite skill of reading a cell as the intersection of two categories in a two-way table.	"<>{/* probabilisticLanguageAndOrAU */}<Text>At a local university, <Latex expression=""488"" /> students were asked what their favourite subject at high school was and what they have decided to major in at university.  The results are in the table below. </Text><TabularData columnTitles={['Favoured Mathematics', 'Favoured Science', 'Favoured Music']} columnTitlesAs=""text"" rowTitles={['Mathematics major', 'Science major', 'Music major']} rowTitlesAs=""text"" rowData={[['70', '63', '14'], ['63', '66', '62'], ['23', '61', '66']]} rowDataAs=""latex"" /><Text>What does the <Latex expression=""23"" /> represent?</Text></>"	"{""<><Text>The number of students that favoured mathematics or have a music major.</Text>{/* Used or instead of and. */}</>"",""<><Text>The number of students that favoured mathematics and have a music major.</Text>{/* Correct response */}</>"",""<><Text>The number of students that favoured music and have a mathematics major.</Text>{/* misunderstood table */}</>"",""<><Text>The number of students that favoured music or have a mathematics major.</Text>{/* Used or instead of and, and misunderstood table. */}</>""}"
+1250	23370	LanternOutcome-26958	AC9M10ST04	Two-way tables	1	ed235cc2-af58-4c78-8ea2-6d12ce8b36bd	True	Subtopic 12.01 (Venn diagrams & two-way tables) needs students to “interpret two-way tables.” Recognising association from a contingency table checks the prerequisite skill of reading counts and comparing distributions before applying probability formulas to those tables.	"<>
+  <Text>
+    A survey was conducted among <Latex expression=""100"" /> students about their
+    preferred mode of transport to school. The data is summarised in the
+    following two-way table:
+  </Text>
+
+  <TabularData
+    columnTitles={['Bus', 'Car', 'Bike', 'Total']}
+    columnTitlesAs=""text""
+    rowTitles={['Boys', 'Girls', 'Total']}
+    rowTitlesAs=""text""
+    rowData={[
+      ['30', '5', '5', '40'],
+      ['20', '20', '20', '60'],
+      ['50', '25', '25', '100'],
+    ]}
+    rowDataAs=""latex""
+  />
+
+  <Text>
+    Is there an association between gender and preferred mode of transport?
+  </Text>
+</>"	"{""<>
+  <Text>
+    Yes, because the distributions of preferred modes of transport are different
+    for boys and girls.
+  </Text>{' '}
+  {/*Correct answer*/}{' '}
+</>"",""<>
+  <Text>
+    No, because both boys and girls have students who prefer each mode.
+  </Text>{' '}
+  {/* Ignores differences in proportions.*/}{' '}
+</>"",""<>
+  <Text>Yes, because more girls prefer car than boys.</Text>{' '}
+  {/*Focused only on raw numbers for Car.*/}{' '}
+</>"",""<>
+  <Text>Cannot determine without more information.</Text>{' '}
+  {/*Uncertain about the data needed.*/}{' '}
+</>""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	0faf041b-854a-40af-8c06-227060a8e251	False	Directly assesses upcoming objective (interpreting 3-set Venn diagrams) rather than a prerequisite skill.	"<> {/* interpretVennAU */}<Text>The following diagram is used for sorting shapes according to three categories:</Text>
+
+<Text>Shapes with exactly three sides; Shapes with at least one right angle, and Shapes with sides that are all equal in length</Text><Image path=""/owl-dq-images/94780556-2543-4eb3-8179-691119414a3c.svg?versionId=FNcX1DhuDxrs_BjrFlDK9sCC2HDIWKt."" width={260} height={260}accessibilityDescription=""A venn diagram with 3 sets: Three sides, Right angle and Same sides. The 3 sets overlap. The same sides overlap on the bottom part of the Three sides and Right angle."" /><Text>In which area would you place ""an equilateral triangle""?</Text></>"	"{""<Image path=\""/owl-dq-images/df8fb820-1c2a-4a88-8ad2-ac22fd3db427.svg?versionId=EIXD0c84WrcMouuJpnG.M44a3fS9XCZX\"" width={260} height={260}accessibilityDescription=\""A venn diagram with 3 sets: Three sides, Right angle and Same sides. The 3 sets overlap. The Same sides overlap on the bottom part of the Three sides and Right angle. The shaded part is the center intersection of the 3 sets.\"" />"",""<Image path=\""/owl-dq-images/39663b8c-0a47-47cf-aef2-77b353ce5025.svg?versionId=f7OIqLvnzVi6idDEmT.DDK_DQvlotLNK\"" width={260} height={260} accessibilityDescription=\""A venn diagram with 3 sets: Three sides, Right angle and Same sides. The 3 sets overlap. The Same sides overlap on the bottom part of the Three sides and Right angle. The shaded part is the intersection of the Three sides and Same sides.\"" />"",""<Image path=\""/owl-dq-images/13b09b3a-f4da-4d1a-bece-e473af9007fe.svg?versionId=KoprWnBZDqpV2DeQuuGD1G33BwcdtC1L\"" width={260} height={260} accessibilityDescription=\""A venn diagram with 3 sets: Three sides, Right angle and Same sides. The 3 sets overlap. The Same sides overlap on the bottom part of the Three sides and Right angle. The shaded part is the Three sides.\"" />"",""<Image path=\""/owl-dq-images/546c9033-d7c3-4e66-a2cf-9d8218ac676a.svg?versionId=_brfKWYBKOOb3jAKYE8doAcI0UXrMc.3\"" width={260} height={260} accessibilityDescription=\""A venn diagram with 3 sets: Three sides, Right angle and Same sides. The 3 sets overlap. The Same sides overlap on the bottom part of the Three sides and Right angle. The shaded part is the left side intersection of the 3 sets.\"" />""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	9010e3f3-966c-4592-8afb-bad450cb7284	True	Subtopic 12.01 needs students to “apply the concepts of intersections and unions.” This item checks the prerequisite skill of identifying and counting elements in A, B, A∩B to find an exclusive union (A∪B−A∩B).	"<>{/* probabilisticLanguageAndOrAU */}<Text>A card is randomly selected from the set below. </Text><Image path=""/diagnostic-questions/7.SP.C.8.1.svg?versionId=dqQAiUe4tMGe4oloUIZFt31q1nCs53x9"" width={260} height={360} accessibilityDescription="" A set of playing cards, the first three on top from the left is a 6 of red diamonds, a 9 of black spades and a 5 of black spades. The second row from the left is an 8 of black spades, a 7 of red hearts and a 4 of black spades. The last row from the left is a 9 of red hearts, a 6 of black spades and the last card is a Jack of black spades."" /><Text>How many cards have a <Latex expression=""9"" /> or are hearts, but not both?</Text></>"	{}
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	7ccccf41-3357-4efb-856e-9e9ba721e9ef	True	Subtopic 12.01 (intersections/unions). LO: apply intersections in probability. Question checks prerequisite skill: identify and count elements satisfying two simultaneous conditions (set intersection) before converting counts to probabilities.	"<>{/* probabilisticLanguageAndOrAU */}<Text>A card is randomly selected from the set below. </Text><Image path=""/diagnostic-questions/7.SP.C.8.1.svg?versionId=dqQAiUe4tMGe4oloUIZFt31q1nCs53x9"" width={260} height={360} accessibilityDescription="" A set of playing cards, the first three on top from the left is a 6 of red diamonds, a 9 of black spades and a 5 of black spades. The second row from the left is an 8 of black spades, a 7 of red hearts and a 4 of black spades. The last row from the left is a 9 of red hearts, a 6 of black spades and the last card is a Jack of black spades."" /><Text>How many cards have a number that is at least <Latex expression=""8"" /> and are hearts?</Text></>"	{}
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	16767d3e-3948-4dae-aae8-21c681b7085f	True	Subtopic 12.01 Review Venn diagrams (LO: apply concepts of intersections and unions). Question checks prerequisite skill of listing elements in a union minus intersection (multiples of 2 or 3 but not both), foundational before computing probabilities with Venn diagrams or tables.	"<>{/*probabilisticLanguageAndOrAU */}<Text>A ten-sided die has all the numbers from <Latex expression=""1"" /> to <Latex expression=""10"" /> printed on different faces.</Text><Image path=""/diagnostic-questions/ACMSP205.1.svg?versionId=BSwPDLsPDyM9y1S96j_bJJmD8gxCiOK5"" width={116} height={116} accessibilityDescription="" A ten-sided die with numbers 1 to 10 printed on the sides. "" /><Text>How many faces show a number that is a multiple of <Latex expression=""2"" /> or a multiple of <Latex expression=""3"" /> but not both?</Text></>"	{}
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	82247390-4f15-4c9e-bbfb-713dc2899181	False	Task directly asks to convert a two-way table to a Venn diagram, which is an upcoming objective, not a prerequisite skill.	"<> {/* representVennAU */}<Text>Students in Irene's class were asked if they owned a dog and asked if they owned a snake. The following two way table shows that information.</Text><TabularData columnTitles={['Owns a dog', 'Doesn\'t own a dog']} columnTitlesAs=""text"" rowTitles={['Owns a snake', 'Doesn\'t own a snake']} rowTitlesAs=""text"" rowData={[['2', '3'], ['13', '11']]} rowDataAs=""latex"" /><Text>Which of the following Venn diagrams represents the information provided in the two way table?</Text></>"	"{""<Image path=\""/owl-dq-images/e087fa12-fd9c-4d52-9d29-8d7ce5721eac.svg?versionId=9jyjrV9acgsxF0U.Qpt0U8aTnXlnOV_T\"" width={260} height={200}accessibilityDescription=\""A venn diagram with 2 sets: Dog owners and Snake owners. Dog owners consist of number 13, Snake owners consist of numbers 3, The intersection of 2 sets consist of number 2, and outside the sets is number 11.\"" />"",""<Image path=\""/owl-dq-images/d134ff4d-3daf-4bec-bfa6-e1e1741248b8.svg?versionId=W1kDl9nNzkksSj4oLAJyuKgQuGjCFp.t\"" width={260} height={200} accessibilityDescription=\""A venn diagram with 2 sets: Dog owners and Snake owners. Dog owners consist of number 13, Snake owners consist of numbers 3, The intersection of 2 sets consist of number 2, and outside the sets is number 29.\"" />"",""<Image path=\""/owl-dq-images/57eb3bd2-7388-47e7-90b7-f59f00b29e72.svg?versionId=Q0aHydV22EVithypv_x7CqevrSHwUX1g\"" width={260} height={200} accessibilityDescription=\""A venn diagram with 2 sets: Dog owners and Snake owners. Dog owners consist of number 15, Snake owners consist of numbers 5, The intersection of 2 sets consist of number 2, and outside the sets is number 11.\"" />"",""<Image path=\""/owl-dq-images/1fff6c23-9d4d-492f-8f87-1e86cddc4cf2.svg?versionId=QD.IT4mfI.8vdGVIt.jvS7xjfJNjpxJu\"" width={260} height={200}accessibilityDescription=\""A venn diagram with 2 sets: Dog owners and Snake owners. Dog owners consist of number 15, Snake owners consist of numbers 5, The intersection of 2 sets consist of number 2, and outside the sets is number 29.\"" />""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	212c6dc5-592f-4e66-9afe-25d2d42941b7	False	Completing a two-way table aligns with subtopic 12.01’s objective to interpret and construct such tables, so it assesses the new learning itself, not prior prerequisite knowledge.	"<> {/* representTwoWayAU */}<Text><Latex expression=""170"" /> tennis players were asked whether they would support equal prize money for the women’s and men’s draw.</Text><TabularData columnTitles={['Support', 'Do not support']} columnTitlesAs=""text"" rowTitles={['Males', 'Females']} rowTitlesAs=""text"" rowData={[['', '35'], ['71', '15']]} rowDataAs=""latex"" /><Text>Find the missing value in the table.</Text></>"	{}
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	e8980564-0766-43f6-9d13-f0438d14e680	False	Directly tests converting tables to Venn diagrams, which is an explicit learning objective, not a prerequisite skill.	"<> {/* representVennAU*/}<Text><Latex expression=""100"" /> random people in Australia were surveyed, examining their carbon footprint and the city they lived in. The people were then categorised as living in either an urban or regional location, and whether that person has a high carbon emission or low carbon emission.</Text><TabularData columnTitles={['Urban', 'Regional', 'Total']} columnTitlesAs=""text"" rowTitles={['High emission', 'Low emission', 'Total']} rowTitlesAs=""text"" rowData={[['37', '13', '50'], ['24', '26', '50'], ['61', '39', '100']]} rowDataAs=""latex"" /><Text>Which of the following Venn diagrams represents the information provided in the two way table?</Text></>"	"{""<Image path=\""/owl-dq-images/d514913d-7665-4cc7-a734-806da5170c60.svg?versionId=80tjEMmPAppeGkzen1dmUmcHd.UHrSTF\"" width={260} height={200} accessibilityDescription=\""A venn diagram with 2 sets: High emission and Urban. High emission consist of number 50, Urban consist of numbers 61, The intersection of 2 sets consist of number 37, and outside the sets is number 26.\"" />"",""<Image path=\""/owl-dq-images/932f661e-d51a-4ae8-a05a-292efc06b841.svg?versionId=ry1s8bNLdv9M.j9F9UyTBNWFIc9zX.3m\"" width={260} height={200} accessibilityDescription=\""A venn diagram with 2 sets: High emission and Urban. High emission consist of number 13, Urban consist of numbers 24, The intersection of 2 sets consist of number 37, and outside the sets is number 26.\"" />"",""<Image path=\""/owl-dq-images/2f25edb9-4280-4861-82fb-03424611b622.svg?versionId=Qw51cDLAIizs7kr1lVdfnn3Zsawic6uX\"" width={260} height={200} accessibilityDescription=\""A venn diagram with 2 sets: High emission and Urban. High emission consist of number 50, Urban consist of numbers 61, The intersection of 2 sets consist of number 37, and outside the sets is number 100.\"" />"",""<Image path=\""/owl-dq-images/05e8ef88-7c13-4613-9272-67faf0850e96.svg?versionId=pFoeAP3jjUNhKTUEMbpi0o2orQVzjvsR\"" width={260} height={200}accessibilityDescription=\""A venn diagram with 2 sets: High emission and Urban. High emission consist of number 13, Urban consist of numbers 24, The intersection of 2 sets consist of number 37, and outside the sets is number 100.\"" />""}"
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	41008d55-f958-497a-8ff2-a41cc2de3bce	True	Subtopic 12.02 Independent and dependent events: LO ‘apply mathematical formulas to determine the probability of combined events’. Question checks prerequisite skill of listing sample space and multiplying probabilities for two independent dice rolls.	"<>{/* twoStepProbabilityAU */}<Text>A fair die is rolled twice. Find the probability of rolling a <Latex expression=""3"" /> and a <Latex expression=""6"" /> in any order.</Text></>"	{}
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	ffc3b23e-12f2-4f90-8f8d-a92ca7aed2fc	False	Question directly tests calculating combined probability with replacement and interpreting a tree diagram—core objectives of upcoming subtopic 12.02, not prior foundational skills.	"<>{/* probNoReplacementAU */}<Text>Two marbles are randomly drawn with replacement from a bag containing <Latex expression=""5"" /> red, <Latex expression=""5"" /> yellow and <Latex expression=""5"" /> green marbles.</Text> <Image path=""/owl-dq-images/feac974d-c35e-4978-8447-943fa4ada27f.svg?versionId=1.agL5C.z5j7QMG8QNCxANLt3zdlfBqP"" width={260} height={260}  accessibilityDescription=""A tree diagram with two levels. There are three color choices: green (G), yellow (Y), and red (R), each of which are connected by lines to three colour choices: green (G), yellow (Y), and red (R)."" /><Text>What is the probability that both marbles will be red?</Text></>"	{}
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	edd8d994-3db7-4a70-ade7-f1923a4dc1dc	False	Tests probability of independent sequential events, which is a target objective (12.02) rather than a prerequisite skill, so not suitable as a readiness check.	"<>{/* calculateProbIndependentAU */}<Text>Three cards are to be chosen from a pack of cards numbered <Latex expression=""1"" /> to <Latex expression=""11"" /> with replacement. What is the probability of drawing a <Latex expression=""1, 2"" /> or <Latex expression=""3"" /> first, and then drawing a <Latex expression=""9, 10"" /> or <Latex expression=""11"" />, and lastly drawing a <Latex expression=""5"" /> or <Latex expression=""6"" />? </Text></>"	{}
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	1d91369e-d53b-4885-8a5d-6a6b30e1f84b	True	Probability unit—objectives include using tree diagrams to calculate probabilities (12.02, 12.03). Question checks prerequisite skill of listing the sample space from a two-step tree diagram, foundational before applying formulas for independent, dependent or conditional probabilities.	"<>{/* twoStepSampleSpaceAU */}<Text>Hadyn is looking for a way to randomly choose a prime number between <Latex expression=""1"" /> and <Latex expression=""20"" />.</Text>
+
+<Text>He first flips a coin to decide <Latex expression=""0"" /> or <Latex expression=""1"" /> and depending on the result he then rolls one of two four-sided dice, shown in the tree diagram. He arrives at his number by putting the coin number in front of the dice number.</Text><Image path=""/owl-dq-images/057bfb77-dc10-41e9-bd14-7c9324d3aab0.svg?versionId=NJzHeO96z_jgwFYIMlx30n22.kGHrOcj"" width={260} height={260}  accessibilityDescription=""A tree diagram with two levels. The first level has two choices 0 and 1. 0 is connected by lines to 4 choices: 2, 3, 5, and 7. 1 is connected by lines to choices 1, 3, 7, and 9. "" /><Text>What is the sample space of numbers created?</Text></>"	"{""<Text><Latex expression=\""\\left\\{1, 2, 3, 5, 7, 9\\right\\}\""/></Text>"",""<Text><Latex expression=\""\\left\\{0, 1, 2, 3, 5, 7, 9\\right\\}\""/></Text>"",""<Text><Latex expression=\""\\left\\{2, 3, 5, 7, 11, 13, 17, 19\\right\\}\""/></Text>"",""<Text><Latex expression=\""\\left\\{1, 2, 3, 5, 7, 9, 11, 12, 13, 15, 17, 19\\right\\}\""/></Text>""}"
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	690b29cb-3768-4768-baa5-666f2245300c	True	Subtopics 12.01-12.04 require calculating probabilities (LO: use probability formula, interpret tables). Task tests prerequisite skill: enumerating two-dice outcomes in a table and computing P(sum = 8), confirming ability to list outcomes and apply basic probability formula.	"<>{/* twoStepProbabilityAU */}<Text>A player is rolling <Latex expression=""2"" /> dice and looking at their sum. They draw up a table of all the possible dice rolls for two dice and what they sum to.</Text><TabularData columnTitles={['1', '2', '3', '4', '5', '6']} columnTitlesAs=""latex"" rowTitles={['1', '2', '3', '4', '5', '6']} rowTitlesAs=""latex"" rowData={[['2', '3', '4', '5', '6', '7'], ['3', '4', '5', '6', '7', '8'], ['4', '5', '6', '7', '8', '9'], ['5', '6', '7', '8', '9', '10'], ['6', '7', '8', '9', '10', '11'], ['7', '8', '9', '10', '11', '12']]} rowDataAs=""latex"" /><Text>What is the probability the dice will sum to <Latex expression=""8"" />?</Text></>"	{}
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	153627e5-5821-4f1b-9dcd-478de92817c6	False	Question calculates probability of sequential independent events via tree diagram, which is itself a stated learning objective for subtopic 12.02, so it tests the new content rather than prerequisite knowledge.	"<>
+  {/* calculateProbIndependentAU */}
+  <Text>
+    The proportion of scholarship recipients at a particular university is{' '}
+    <Latex expression=""0.7"" />. The number of students at the university is so
+    large that even if a student is removed, we can say that the proportion of
+    scholarship recipients remains the same. Three students are selected at
+    random and it is recorded whether they are a scholarship recipient (R) or
+    not (N).{' '}
+  </Text>{' '}
+  <Image
+    path=""/owl-dq-images/45a2c182-1654-42d9-9674-abb3c35a49df.svg?versionId=N8elQcEx4nTgYkFWcJ1xpcSrG1rgKBYe""
+    width={260}
+    height={260}
+    accessibilityDescription=""A tree diagram with three levels. In the first level, there are two choices: R which stands for Recipient with an indicated proportion of 0.7 and N for Non-Recipient with an indicated proportion of 0.3. Each choice from the first level is connected by lines to two choices: R and N with indicated probability of 0.7 on R and 0.3 on N. Each choice from the second level is connected by lines to two choices: R and N with indicated probability of 0.7 on R and 0.3 on N.""
+  />
+  <Text>
+    What is the probability that the first two students selected were
+    scholarship recipients, and the third student was not? Write your answer as
+    a decimal.{' '}
+  </Text>
+</>"	[]
+1250	23370	LanternOutcome-26942	AC9M9P01	Two-step chance experiments	2	6b2f87b9-57b8-448b-8b51-09f0dbc6e07e	True	Probability topic needs students to enumerate complete sample spaces before finding unions, intersections or conditional probabilities. This item checks the prerequisite skill of listing outcomes from a two-step experiment using a tree diagram.	"<>{/* twoStepSampleSpaceAU */}<Text>An ice-cream shop offers one flavour of ice-cream at a discounted price each day. There are <Latex expression=""6"" /> flavours for the owner to choose from, that could be discounted. <Latex expression=""3"" /> of the flavours are sorbet (S) and the other <Latex expression=""3"" /> are gelato (G). The three sorbet flavours are raspberry (R), lemon (L) and chocolate (C). The three gelato flavours are vanilla (V), mint (M) and chocolate (C).</Text><Image path=""/owl-dq-images/63335944-99bc-4467-a32f-18ce775dc7a9.svg?versionId=4znlkHdsFO4W7aX4bArwncrBCj5XHxhn"" width={260} height={260}  accessibilityDescription=""A tree diagram with two levels. There are two flavor choices: sorbet (S) and gelato (G), each of which are connected by lines. The sorbet choices are raspberry (R), lemon (L), and chocolate (C). The gelato choices are vanilla (V), mint (M) and chocolate (C). "" /><Text>Select the sample space for which ice-cream type and flavour may be chosen.</Text></>"	"{""<Text>SR, SL, SC, SV, SM, GV, GM, GC, GR, GL</Text>"",""<Text>G, S</Text>"",""<Text>R, L, C, V, M</Text>"",""<Text>SR, SL, SC, GV, GM, GC</Text>""}"
+1250	23370	LanternOutcome-26924	AC9M8P02	Two-way tables and Venn diagrams	2	11539bfa-82d9-4272-9255-4552c78c1b58	False	Item directly tests upcoming objective: interpreting and labelling sets in a Venn diagram, not a prior foundational skill.	"<> {/* representVennAU */}<Text>A student is arranging a list of seven numbers <Latex expression=""\left(3, 4, 8, 9, 13, 30, 31 \right)"" />  into two categories. One category is their lucky numbers.</Text><Image path=""/owl-dq-images/310834b9-2068-4a2c-b6ce-3bdb5afbf167.svg?versionId=FDGH4Y4jMcGrV21.kt1lPsRzYjQwE91M"" width={260} height={200}accessibilityDescription=""A venn diagram with 2 sets: Circle 1 and Lucky numbers. Circle 1 consist of number 3, Lucky number consist of numbers 8 and 4, The intersection of 2 sets consist of numbers 31 and 13, and outside the sets are numbers 9 and 30."" /><Text>What would be an appropriate category name for ""Circle 1"" in the diagram?</Text></>"	"{""<Text>Odd numbers</Text>"",""<Text>Prime numbers</Text>"",""<Text>Numbers containing a <Latex expression=\""3\"" /></Text>"",""<Text>Even numbers</Text>""}"

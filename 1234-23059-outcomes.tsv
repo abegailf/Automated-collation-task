@@ -1,0 +1,6 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23059	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	True	Understanding and using coordinate grids underpins translating, reflecting and rotating shapes on the Cartesian plane, making it essential prerequisite knowledge for these objectives.
+1234	23059	LanternOutcome-26851	AC9M5SP03	Translations, reflections, rotations of 2D shapes	2	False	Outcome matches target skills, not foundational; checks mastery of same content rather than prerequisite knowledge.
+1234	23059	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	True	Understanding coordinates in all quadrants is essential for describing and performing translations, reflections, and rotations on the Cartesian plane.
+1234	23059	LanternOutcome-26873	AC9M6SP03	Combinations of transformations	1	False	Tessellation-level combination work is parallel/advanced, not foundational; readiness needs basic single-transformation skills and symmetry concepts first
+1234	23059	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	True	Transformations use coordinate pairs; students must locate positive and negative integers on axes to plot shapes before applying translations, rotations, and reflections.

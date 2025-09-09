@@ -1,0 +1,4 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1234	23048	LanternOutcome-26872	AC9M6SP02	Four quadrants on Cartesian plane	1	False	Cartesian quadrants not needed for 1-D integer plotting, comparing, or adding/subtracting on number line.
+1234	23048	LanternOutcome-26856	AC9M6N01	Integers on a number line and in everyday context	2	True	Locating/representing integers on number line underpins plotting, comparing, ordering, and number-line operations required by objectives; recognising contexts reinforces integer meaning.
+1234	23048	LanternOutcome-26850	AC9M5SP02	Describe movement and position	2	False	2D coordinate grids and movement language aren't needed for 1-D number-line plotting, comparing, or operating with integers; not a fundamental prerequisite.

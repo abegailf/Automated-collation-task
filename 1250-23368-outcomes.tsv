@@ -1,0 +1,3 @@
+textbook_id	topic_id	outcome_id	code	title	distance	readiness	explanation
+1250	23368	LanternOutcome-26935	AC9M9SP01	Define sine, cosine and tangent ratios	1	False	Trigonometric ratios are not required; objectives rely on geometric similarity/congruence without using sine, cosine or tangent.
+1250	23368	LanternOutcome-26933	AC9M9M03	Right-angled triangle problems 9	2	False	Right-triangle trigonometry/Pythagoras exceed essentials; core objectives need basic similarity and angle reasoning, not full right-triangle problem-solving skillset.
